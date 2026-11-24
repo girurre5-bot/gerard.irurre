@@ -3,11 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nordest Running Club — Branding — Gerard Irurre</title>
+<title>Nordest Running Club | Branding | Gerard Irurre</title>
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Caveat:wght@500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
 <style>
-body{margin:0;background:#EEEBE4}
+/* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Brand Nordest */
+/* critique: the Brand Nordest page keeps its zine layout; tokens, states, motion and copy brought to the floor */
+/* Hallmark · waive 24b · padding and margins in 2px steps (6, 10, 14px) · the Brand Nordest page keeps the fine zine spacing Gerard set by eye */
+/* Hallmark · waive 83 · photographs of real work fill most of the Brand Nordest page · a design portfolio shows the printed and photographed pieces themselves */
+/* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Brand Nordest page · each card opens a project, it is a picture you click, not a form control */
+/* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Brand Nordest breadcrumb names the poster, folder and number, all three are kept */
+/* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
+:root{--c-000000-a4:rgba(0,0,0,0.4);--faint:#6B655B;--ink:#0E0E0E;--ink-a14:rgba(14,14,14,0.14);--ink-a16:rgba(14,14,14,.16);--ink-a18:rgba(14,14,14,.18);--ink-a35:rgba(14,14,14,.35);--ink-a55:rgba(14,14,14,.55);--muted:#6A645A;--night:#2A2A2A;--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--sheet-a92:rgba(251,250,246,.92);--signal:#C8321E;--white:#FFFEFA;--swatch-white:#FFFFFF;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'Caveat', cursive;--f-space-mono:'Space Mono', monospace;}
+:root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
+html,body{overflow-x:clip}
+button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--signal);outline-offset:4px;transition:none}
+a:active,button:active{opacity:.7}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--paper)}
 a{color:inherit}a:hover{color:inherit}
 .grain{position:absolute;inset:0;pointer-events:none;background-image:url(assets/e985e5adb271.png);background-repeat:repeat;opacity:.55;mix-blend-mode:multiply}
 .t1{background:url(assets/0f13f55e5321.png) center/100% 100% no-repeat}
@@ -16,23 +30,23 @@ a{color:inherit}a:hover{color:inherit}
 .tape2{background:url(assets/e5c109c687ad.png) center/100% 100% no-repeat}
 .nav a{text-decoration:none;padding:12px 0}
 .nav a:hover,.nav a:focus,.nav a.on{text-decoration:underline;text-underline-offset:4px}
-.lined{background-color:#FBFAF6;background-image:repeating-linear-gradient(to bottom,transparent 0 46px,rgba(14,14,14,.55) 46px 47px)}
-.sheet{position:relative;box-sizing:border-box;background:#FBFAF6;padding:clamp(24px,3vw,40px);box-shadow:0 12px 30px rgba(14,14,14,.16)}
-.mono{font-family:'Space Mono',monospace;font-size:11px;text-transform:uppercase}
-.hand{font-family:'Caveat',cursive;font-weight:700;color:#C8321E}
-.ph{font-family:'Caveat',cursive;font-weight:700;color:#8A8478}
-.row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #0E0E0E}
-.prow{display:grid;grid-template-columns:minmax(90px,140px) 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #0E0E0E}
-.print{position:relative;display:block;margin:0;background:#FFFFFF;padding:10px 10px 30px;box-shadow:0 10px 26px rgba(14,14,14,.18)}
-.print figcaption{position:absolute;left:12px;bottom:8px;font-family:'Space Mono',monospace;font-size:10px;text-transform:uppercase}
-.empty{display:flex;align-items:center;justify-content:center;background:#F4F1EA;border:1px dashed rgba(14,14,14,.35);font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#8A8478;text-align:center}
-.stamp{display:inline-block;padding:6px 14px;border:3px solid #C8321E;background:rgba(251,250,246,.92);color:#C8321E;font-family:'Space Mono',monospace;font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;transform:rotate(-6deg)}
+.lined{background-color:var(--sheet);background-image:repeating-linear-gradient(to bottom,transparent 0 46px,var(--ink-a55) 46px 47px)}
+.sheet{position:relative;box-sizing:border-box;background:var(--sheet);padding:clamp(24px,3vw,40px);box-shadow:0 12px 30px var(--ink-a16)}
+.mono{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
+.hand{font-family:var(--f-caveat);font-weight:700;color:var(--signal)}
+.ph{font-family:var(--f-caveat);font-weight:700;color:var(--faint)}
+.row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--ink)}
+.prow{display:grid;grid-template-columns:minmax(90px,140px) minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--ink)}
+.print{position:relative;display:block;margin:0;background:var(--white);padding:10px 10px 30px;box-shadow:0 10px 26px var(--ink-a18)}
+.print figcaption{position:absolute;left:12px;bottom:8px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
+.empty{display:flex;align-items:center;justify-content:center;background:var(--sheet-2);border:1px dashed var(--ink-a35);font-family:var(--f-caveat);font-weight:700;font-size:26px;color:var(--faint);text-align:center}
+.stamp{display:inline-block;padding:6px 14px;border:3px solid var(--signal);background:var(--sheet-a92);color:var(--signal);font-family:var(--f-space-mono);font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;transform:rotate(-6deg)}
 .id4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:1100px){.id4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .next:hover .next-t,.next:focus .next-t{text-decoration:underline;text-decoration-thickness:4px}
-.vmeta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid #0E0E0E;border-bottom:2px solid #0E0E0E;margin:0}
+.vmeta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);margin:0}
 .vmeta div{padding:12px 14px 14px 0}
-.vmeta dt{font-family:'Space Mono',monospace;font-size:10px;text-transform:uppercase;color:#6A645A}
+.vmeta dt{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
 .vmeta dd{margin:6px 0 0;font-weight:700;font-size:15px;text-transform:uppercase;line-height:1.25}
 @media (max-width:900px){.vmeta{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 </style>
@@ -40,19 +54,19 @@ a{color:inherit}a:hover{color:inherit}
 </head>
 <body>
 <template id="dc-template">
-<div style="position: relative; background: #EEEBE4; color: #0E0E0E; font-family: 'Archivo', system-ui, sans-serif; overflow: hidden;">
+<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo); overflow: hidden;">
 
-<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
-<a href="brand.html" style="text-decoration: none; padding: 12px 0;">← Poster 01 Brand &#160;▸ A. Branding &#160;▸ 03</a>
+<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
+<a href="brand.html" style="text-decoration: none; padding: 12px 0;"> Poster 01 Brand &#160;▸ A. Branding &#160;▸ 03</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a class="on" href="brand.html">Brand</a><a href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
 </header>
 
 <!-- HERO -->
-<section aria-label="Nordest Running Club" style="position: relative; height: clamp(560px, 56vw, 840px); overflow: hidden; background: #2A2A2A;">
-<img src="assets/9c9891842634.jpg" alt="Nordest Not Only Running Club poster" style="position: absolute; left: 50%; top: 6%; height: 88%; transform: translateX(-50%) rotate(2deg); box-shadow: 0 16px 40px rgba(0,0,0,0.4);">
-<div class="t2" style="position: absolute; left: -2%; right: -2%; top: 52%; height: clamp(220px, 24vw, 350px); display: flex; flex-direction: column; justify-content: center; padding: 0 clamp(24px, 5vw, 72px);">
+<section aria-label="Nordest Running Club" style="position: relative; height: clamp(560px, 56vw, 840px); overflow: hidden; background: var(--night);">
+<img src="assets/9c9891842634.jpg" alt="Nordest Not Only Running Club poster" style="position: absolute; left: 50%; top: 6%; height: 88%; transform: translateX(-50%) rotate(2deg); box-shadow: 0 16px 40px var(--c-000000-a4);">
+<div class="t2" style="position: absolute; left: -2%; right: -2%; top: 52%; height: clamp(220px, 24vw, 350px); display: flex; flex-direction: column; justify-content: center; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
 <h1 style="margin: 0; font-weight: 900; font-size: clamp(72px, 12vw, 190px); line-height: 0.8; letter-spacing: -0.05em; text-transform: uppercase;">Nordest</h1>
 <p class="mono" style="margin: 14px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px;"><span>Branding</span><span>Private running club</span><span>2026</span></p>
 </div>
@@ -61,20 +75,20 @@ a{color:inherit}a:hover{color:inherit}
 <!-- INTRO -->
 <section class="pw-intro" style="position: relative; max-width: 1440px; margin: 0 auto; padding: clamp(40px, 5vw, 72px) clamp(16px, 4vw, 56px) clamp(56px, 7vw, 96px);">
 <div class="grain" aria-hidden="true"></div>
-<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>Private club — my friends</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Tags</dt><dd>Naming · platform · tee &amp; shorts</dd></div></dl>
+<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>Private club, my friends</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Tags</dt><dd>Naming, platform, tee &amp; shorts</dd></div></dl>
 <p style="position: relative; margin: clamp(28px, 3vw, 44px) 0 0; max-width: 820px; font-weight: 600; font-size: clamp(19px, 1.8vw, 25px); line-height: 1.4;">A private running club with my friends. That Christmas, instead of buying commercial clothes for the Secret Santa, I designed our own collection: a tee and a pair of shorts.</p>
 </section>
 
 <!-- CHALLENGE / IDEA -->
 <section style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); border-top: 2px solid #0E0E0E; border-bottom: 2px solid #0E0E0E;">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink);">
 <div style="padding: 20px clamp(0px, 2vw, 32px) 28px 0;">
 <p class="mono" style="margin: 0 0 12px;">The challenge</p>
 <p style="margin: 0; font-weight: 900; font-size: clamp(30px, 3.2vw, 48px); line-height: 0.95; letter-spacing: -0.03em; text-transform: uppercase;">Running clubs are too serious and too competitive.</p>
 </div>
 <div style="padding: 20px 0 28px clamp(0px, 2vw, 32px);">
 <p class="mono" style="margin: 0 0 12px;">The idea</p>
-<p style="margin: 0; font-weight: 900; font-size: clamp(30px, 3.2vw, 48px); line-height: 0.95; letter-spacing: -0.03em; text-transform: uppercase;">Running as an excuse — to meet your mates midweek.</p>
+<p style="margin: 0; font-weight: 900; font-size: clamp(30px, 3.2vw, 48px); line-height: 0.95; letter-spacing: -0.03em; text-transform: uppercase;">Running as an excuse, to meet your mates midweek.</p>
 </div>
 </div>
 </section>
@@ -85,15 +99,15 @@ a{color:inherit}a:hover{color:inherit}
 <span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -16px; width: 120px; height: 34px; margin-left: -60px; transform: rotate(-3deg);"></span>
 <p class="mono" style="margin: 0; display: flex; justify-content: space-between;"><span>Sheet 01</span><span>Naming</span></p>
 <div style="margin-top: clamp(40px, 5vw, 64px); font-weight: 900; font-size: clamp(56px, 6.4vw, 100px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Nordest</div>
-<p style="margin: 22px 0 0; font-weight: 600; font-size: 17px; line-height: 1.45;">Named after the <b style="font-weight: 900;">nordest</b> — the wind that blows across the Maresme from the north and the east. And a line under it: <i>not only running club</i> — not just for runners who only talk about running, but for anyone who wants an excuse to move.</p>
-<p class="hand" style="margin: 28px 0 0; padding-top: 14px; border-top: 1px solid #0E0E0E; font-size: 28px; transform: rotate(-1.5deg);">no plan B — it was always Nordest</p>
+<p style="margin: 22px 0 0; font-weight: 600; font-size: 17px; line-height: 1.45;">Named after the<b style="font-weight: 900;">nordest</b>, the wind that blows across the Maresme from the north and the east. And a line under it:<i>not only running club</i>, not just for runners who only talk about running, but for anyone who wants an excuse to move.</p>
+<p class="hand" style="margin: 28px 0 0; padding-top: 14px; border-top: 1px solid var(--ink); font-size: 28px; transform: rotate(-1.5deg);">no plan B: it was always Nordest</p>
 </article>
 <article class="sheet" style="flex: 1 1 480px; min-width: 0; margin-top: clamp(0px, 6vw, 96px); transform: rotate(1.4deg);">
 <span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -16px; width: 120px; height: 34px; margin-left: -60px; transform: rotate(3deg);"></span>
 <p class="mono" style="margin: 0; display: flex; justify-content: space-between;"><span>Sheet 02</span><span>Brand platform</span></p>
-<h2 style="margin: 28px 0 18px; font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(48px, 4.6vw, 68px); line-height: 0.9;">What Nordest is</h2>
-<div style="border-top: 2px solid #0E0E0E; border-bottom: 2px solid #0E0E0E; font-weight: 600; font-size: 17px; line-height: 1.35;">
-<div class="prow"><span class="mono" style="padding-top: 3px;">For</span><span>18 — 30, sporty, a mid-level runner.</span></div><div class="prow"><span class="mono" style="padding-top: 3px;">Purpose</span><span>Laughing with your mates.</span></div><div class="prow"><span class="mono" style="padding-top: 3px;">Why join</span><span>You can’t — it’s a private running club.</span></div><div class="prow"><span class="mono" style="padding-top: 3px;">Values</span><span style="font-weight: 900; text-transform: uppercase; letter-spacing: -0.01em;">Friendship · Competition</span></div><div class="prow"><span class="mono" style="padding-top: 3px;">Personality</span><span>Passive-aggressive. Runs at your pace the whole way — then sprints the last kilometre.</span></div><div class="prow" style="border-bottom: 0;"><span class="mono" style="padding-top: 3px;">Not</span><span>Chill.</span></div>
+<h2 style="margin: 28px 0 18px; font-family: var(--f-caveat); font-weight: 700; font-size: clamp(48px, 4.6vw, 68px); line-height: 0.9;">What Nordest is</h2>
+<div style="border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); font-weight: 600; font-size: 17px; line-height: 1.35;">
+<div class="prow"><span class="mono" style="padding-top: 3px;">For</span><span>18: 30, sporty, a mid-level runner.</span></div><div class="prow"><span class="mono" style="padding-top: 3px;">Purpose</span><span>Laughing with your mates.</span></div><div class="prow"><span class="mono" style="padding-top: 3px;">Why join</span><span>You can’t: it’s a private running club.</span></div><div class="prow"><span class="mono" style="padding-top: 3px;">Values</span><span style="font-weight: 900; text-transform: uppercase; letter-spacing: -0.01em;">Friendship, Competition</span></div><div class="prow"><span class="mono" style="padding-top: 3px;">Personality</span><span>Passive-aggressive. Runs at your pace the whole way, then sprints the last kilometre.</span></div><div class="prow" style="border-bottom: 0;"><span class="mono" style="padding-top: 3px;">Not</span><span>Chill.</span></div>
 </div>
 </article>
 </section>
@@ -103,70 +117,70 @@ a{color:inherit}a:hover{color:inherit}
 <figure class="print" style="flex: 0 1 460px; min-width: 0; transform: rotate(-2.5deg);">
 <span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 100px; height: 30px; margin-left: -50px; z-index: 1;"></span>
 <img src="assets/9c9891842634.jpg" alt="Nordest Not Only Running Club poster" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover;">
-<p class="hand" style="margin: 14px 6px 4px; font-size: 24px; line-height: 1.1; transform: rotate(-1deg);">every running club says “not only running”. we’re a joke running club — so we had to say it too.</p>
-<figcaption>Sheet 03 — Poster</figcaption>
+<p class="hand" style="margin: 14px 6px 4px; font-size: 24px; line-height: 1.1; transform: rotate(-1deg);">every running club says “not only running”. we’re a joke running club, so we had to say it too.</p>
+<figcaption>Sheet 03: Poster</figcaption>
 </figure>
 <div style="flex: 1 1 480px; min-width: 0;">
-<p class="mono" style="margin: 0 0 8px; display: flex; justify-content: space-between; border-bottom: 2px solid #0E0E0E; padding-bottom: 8px;"><span>Sheet 04</span><span>Tone of voice</span></p>
-<div class="lined" style="position: relative; box-sizing: border-box; margin-top: 28px; padding: 0 clamp(18px, 2.4vw, 28px) 4px; transform: rotate(-1.5deg); box-shadow: 0 10px 24px rgba(14,14,14,0.14);">
+<p class="mono" style="margin: 0 0 8px; display: flex; justify-content: space-between; border-bottom: 2px solid var(--ink); padding-bottom: 8px;"><span>Sheet 04</span><span>Tone of voice</span></p>
+<div class="lined" style="position: relative; box-sizing: border-box; margin-top: 28px; padding: 0 clamp(18px, 2.4vw, 28px) 4px; transform: rotate(-1.5deg); box-shadow: 0 10px 24px var(--ink-a14);">
 <span class="tape1" aria-hidden="true" style="position: absolute; left: 24px; top: -12px; width: 84px; height: 24px; transform: rotate(-4deg);"></span>
-<p style="margin: 0; padding-top: 10px; font-weight: 900; font-size: 30px; line-height: 47px; letter-spacing: -0.02em; text-transform: uppercase;">Cheeky <span style="font-family: 'Caveat', cursive; font-weight: 500; font-size: 26px; text-transform: none; letter-spacing: 0; color: #6A645A;">— the friend who wins and won’t shut up about it</span></p>
-<p style="margin: 0; font-family: 'Caveat', cursive; font-weight: 500; font-size: 25px; line-height: 47px;"><b style="font-weight: 700;">We say:</b> <span style="color: #0E0E0E;">“see you at the last kilometre.”</span></p>
-<p style="margin: 0; font-family: 'Caveat', cursive; font-weight: 500; font-size: 25px; line-height: 47px;"><b style="font-weight: 700; color: #C8321E;">Never:</b> <span style="color: #6A645A; text-decoration: line-through; text-decoration-color: #C8321E; text-decoration-thickness: 2px;">“Every runner is a winner.”</span></p>
+<p style="margin: 0; padding-top: 10px; font-weight: 900; font-size: 30px; line-height: 47px; letter-spacing: -0.02em; text-transform: uppercase;">Cheeky<span style="font-family: var(--f-caveat); font-weight: 500; font-size: 26px; text-transform: none; letter-spacing: 0; color: var(--muted);">,  the friend who wins and won’t shut up about it</span></p>
+<p style="margin: 0; font-family: var(--f-caveat); font-weight: 500; font-size: 25px; line-height: 47px;"><b style="font-weight: 700;">We say:</b> <span style="color: var(--ink);">“see you at the last kilometre.”</span></p>
+<p style="margin: 0; font-family: var(--f-caveat); font-weight: 500; font-size: 25px; line-height: 47px;"><b style="font-weight: 700; color: var(--signal);">Never:</b> <span style="color: var(--muted); text-decoration: line-through; text-decoration-color: var(--signal); text-decoration-thickness: 2px;">“Every runner is a winner.”</span></p>
 </div>
-<div class="lined" style="position: relative; box-sizing: border-box; margin-top: 40px; padding: 0 clamp(18px, 2.4vw, 28px) 4px; transform: rotate(1.2deg); box-shadow: 0 10px 24px rgba(14,14,14,0.14);">
+<div class="lined" style="position: relative; box-sizing: border-box; margin-top: 40px; padding: 0 clamp(18px, 2.4vw, 28px) 4px; transform: rotate(1.2deg); box-shadow: 0 10px 24px var(--ink-a14);">
 <span class="tape2" aria-hidden="true" style="position: absolute; left: 24px; top: -12px; width: 84px; height: 24px; transform: rotate(-4deg);"></span>
-<p style="margin: 0; padding-top: 10px; font-weight: 900; font-size: 30px; line-height: 47px; letter-spacing: -0.02em; text-transform: uppercase;">Mates first <span style="font-family: 'Caveat', cursive; font-weight: 500; font-size: 26px; text-transform: none; letter-spacing: 0; color: #6A645A;">— the run is the excuse, the bar is the plan</span></p>
-<p style="margin: 0; font-family: 'Caveat', cursive; font-weight: 500; font-size: 25px; line-height: 47px;"><b style="font-weight: 700;">We say:</b> <span style="color: #0E0E0E;">“5k, then the bar.”</span></p>
-<p style="margin: 0; font-family: 'Caveat', cursive; font-weight: 500; font-size: 25px; line-height: 47px;"><b style="font-weight: 700; color: #C8321E;">Never:</b> <span style="color: #6A645A; text-decoration: line-through; text-decoration-color: #C8321E; text-decoration-thickness: 2px;">“Push your limits. Beat your PB.”</span></p>
+<p style="margin: 0; padding-top: 10px; font-weight: 900; font-size: 30px; line-height: 47px; letter-spacing: -0.02em; text-transform: uppercase;">Mates first<span style="font-family: var(--f-caveat); font-weight: 500; font-size: 26px; text-transform: none; letter-spacing: 0; color: var(--muted);">,  the run is the excuse, the bar is the plan</span></p>
+<p style="margin: 0; font-family: var(--f-caveat); font-weight: 500; font-size: 25px; line-height: 47px;"><b style="font-weight: 700;">We say:</b> <span style="color: var(--ink);">“5k, then the bar.”</span></p>
+<p style="margin: 0; font-family: var(--f-caveat); font-weight: 500; font-size: 25px; line-height: 47px;"><b style="font-weight: 700; color: var(--signal);">Never:</b> <span style="color: var(--muted); text-decoration: line-through; text-decoration-color: var(--signal); text-decoration-thickness: 2px;">“Push your limits. Beat your PB.”</span></p>
 </div>
-<div class="lined" style="position: relative; box-sizing: border-box; margin-top: 40px; padding: 0 clamp(18px, 2.4vw, 28px) 4px; transform: rotate(-0.8deg); box-shadow: 0 10px 24px rgba(14,14,14,0.14);">
+<div class="lined" style="position: relative; box-sizing: border-box; margin-top: 40px; padding: 0 clamp(18px, 2.4vw, 28px) 4px; transform: rotate(-0.8deg); box-shadow: 0 10px 24px var(--ink-a14);">
 <span class="tape1" aria-hidden="true" style="position: absolute; left: 24px; top: -12px; width: 84px; height: 24px; transform: rotate(-4deg);"></span>
-<p style="margin: 0; padding-top: 10px; font-weight: 900; font-size: 30px; line-height: 47px; letter-spacing: -0.02em; text-transform: uppercase;">Secretly competitive <span style="font-family: 'Caveat', cursive; font-weight: 500; font-size: 26px; text-transform: none; letter-spacing: 0; color: #6A645A;">— a joke club that takes winning very seriously</span></p>
-<p style="margin: 0; font-family: 'Caveat', cursive; font-weight: 500; font-size: 25px; line-height: 47px;"><b style="font-weight: 700;">We say:</b> <span style="color: #0E0E0E;">“not a race. obviously.”</span></p>
-<p style="margin: 0; font-family: 'Caveat', cursive; font-weight: 500; font-size: 25px; line-height: 47px;"><b style="font-weight: 700; color: #C8321E;">Never:</b> <span style="color: #6A645A; text-decoration: line-through; text-decoration-color: #C8321E; text-decoration-thickness: 2px;">“Listen to your body and take it easy.”</span></p>
+<p style="margin: 0; padding-top: 10px; font-weight: 900; font-size: 30px; line-height: 47px; letter-spacing: -0.02em; text-transform: uppercase;">Secretly competitive<span style="font-family: var(--f-caveat); font-weight: 500; font-size: 26px; text-transform: none; letter-spacing: 0; color: var(--muted);">,  a joke club that takes winning very seriously</span></p>
+<p style="margin: 0; font-family: var(--f-caveat); font-weight: 500; font-size: 25px; line-height: 47px;"><b style="font-weight: 700;">We say:</b> <span style="color: var(--ink);">“not a race. obviously.”</span></p>
+<p style="margin: 0; font-family: var(--f-caveat); font-weight: 500; font-size: 25px; line-height: 47px;"><b style="font-weight: 700; color: var(--signal);">Never:</b> <span style="color: var(--muted); text-decoration: line-through; text-decoration-color: var(--signal); text-decoration-thickness: 2px;">“Listen to your body and take it easy.”</span></p>
 </div>
 </div>
 </section>
 <section aria-label="The identity" style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
 <div class="grain" aria-hidden="true"></div>
-<p class="mono" style="position: relative; margin: 0 0 40px; padding: 8px 0; border-top: 2px solid #0E0E0E; border-bottom: 1px solid #0E0E0E; display: flex; justify-content: space-between;"><span>Sheet 05 — The identity</span><span>Logo · wordmark · horse · compass</span></p>
+<p class="mono" style="position: relative; margin: 0 0 40px; padding: 8px 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); display: flex; justify-content: space-between;"><span>Sheet 05: The identity</span><span>Logo, wordmark, horse, compass</span></p>
 <div class="id4" style="position: relative; align-items: start; gap: clamp(32px, 4vw, 56px) clamp(24px, 3vw, 44px);">
 <figure class="print" style="min-width: 0; transform: rotate(-2deg); margin-top: 0;"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span>
-<img src="assets/94b2fd21295f.png" alt="Nordest logo: running horse with the wordmark across it" style="display: block; width: 100%; aspect-ratio: 14 / 9; object-fit: contain; background: #FFFFFF;">
+<img src="assets/94b2fd21295f.png" alt="Nordest logo: running horse with the wordmark across it" style="display: block; width: 100%; aspect-ratio: 14 / 9; object-fit: contain; background: var(--white);">
 <figcaption>Logo</figcaption></figure>
 <figure class="print" style="min-width: 0; transform: rotate(1.8deg); margin-top: clamp(0px, 3vw, 48px);"><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span>
-<img src="assets/884793801d8d.jpg" alt="Nordest wordmark, cream on black" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #0E0E0E;">
-<p class="hand" style="margin: 12px 6px 4px; font-size: 22px; line-height: 1.1; transform: rotate(-1deg);">wide, flat, fast — and a full stop. no plan B.</p>
+<img src="assets/884793801d8d.jpg" alt="Nordest wordmark, cream on black" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: var(--ink);">
+<p class="hand" style="margin: 12px 6px 4px; font-size: 22px; line-height: 1.1; transform: rotate(-1deg);">wide, flat, fast, and a full stop. no plan B.</p>
 <figcaption>Wordmark</figcaption></figure>
 <figure class="print" style="min-width: 0; transform: rotate(2.5deg); margin-top: 0;"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span>
-<img src="assets/0d25cb9f811a.jpg" alt="The Nordest horse" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: #FFFFFF;">
-<p class="hand" style="margin: 12px 6px 4px; font-size: 22px; line-height: 1.1; transform: rotate(-1deg);">a horse — they move in a herd and love to run free.</p>
+<img src="assets/0d25cb9f811a.jpg" alt="The Nordest horse" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: var(--white);">
+<p class="hand" style="margin: 12px 6px 4px; font-size: 22px; line-height: 1.1; transform: rotate(-1deg);">a horse: they move in a herd and love to run free.</p>
 <figcaption>The horse</figcaption></figure>
 <figure class="print" style="min-width: 0; transform: rotate(-1.5deg); margin-top: clamp(0px, 4vw, 64px);"><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span>
-<img src="assets/235ec20f576c.jpg" alt="Compass printed on the tee sleeve" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: #FFFFFF;">
+<img src="assets/235ec20f576c.jpg" alt="Compass printed on the tee sleeve" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: var(--white);">
 <p class="hand" style="margin: 12px 6px 4px; font-size: 22px; line-height: 1.1; transform: rotate(-1deg);">north + east = nordest.</p>
-<figcaption>Sleeve — the compass</figcaption></figure>
+<figcaption>Sleeve, the compass</figcaption></figure>
 </div>
 </section>
 
 <!-- CLOSING -->
 <section aria-label="Closing" style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
 <div class="grain" aria-hidden="true"></div>
-<p style="position: relative; margin: 0; padding-top: 14px; border-top: 2px solid #0E0E0E; font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(30px, 3vw, 44px); line-height: 1.1; color: #C8321E;">It started as a Secret Santa gift — it ended up as a club with its own kit.</p>
+<p style="position: relative; margin: 0; padding-top: 14px; border-top: 2px solid var(--ink); font-family: var(--f-caveat); font-weight: 700; font-size: clamp(30px, 3vw, 44px); line-height: 1.1; color: var(--signal);">It started as a Secret Santa gift: it ended up as a club with its own kit.</p>
 </section>
 
 <a class="next" href="identity-kalihu.html" style="position: relative; display: block; height: clamp(150px, 15vw, 220px); margin: 0 -2%; text-decoration: none;">
-<span class="t1" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 clamp(24px, 5vw, 72px);">
-<span class="mono">Next — Folder B</span>
-<span class="next-t" style="font-weight: 900; font-size: clamp(44px, 7vw, 108px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">Visual identity →</span>
+<span class="t1" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
+<span class="mono">Next: Folder B</span>
+<span class="next-t" style="font-weight: 900; font-size: clamp(44px, 7vw, 108px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">Visual identity</span>
 </span>
 </a>
 
-<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase;">
-<a href="brand.html" style="text-decoration: none; padding: 12px 0;">← All branding</a>
+<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">
+<a href="brand.html" style="text-decoration: none; padding: 12px 0;"> All branding</a>
 <a href="mailto:girurre5@gmail.com" style="text-decoration: none; padding: 12px 0;">girurre5@gmail.com</a>
-<span style="padding: 12px 0;">Brand &amp; Creative Designer — Barcelona</span>
+<span style="padding: 12px 0;">Brand &amp; Creative Designer, Barcelona</span>
 </footer>
 </div>
 </template>

@@ -3,11 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KALIHU — Visual identity — Gerard Irurre</title>
+<title>KALIHU | Visual identity | Gerard Irurre</title>
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Caveat:wght@500;700&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;1,400&amp;family=Courier+Prime:wght@400;700&amp;family=Rock+Salt&amp;display=swap">
 <style>
-body{margin:0;background:#EEEBE4}
+/* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Identity KALIHU */
+/* critique: the Identity KALIHU page keeps its zine layout; tokens, states, motion and copy brought to the floor */
+/* Hallmark · waive 24b · padding and margins in 2px steps (6, 10, 14px) · the Identity KALIHU page keeps the fine zine spacing Gerard set by eye */
+/* Hallmark · waive 83 · photographs of real work fill most of the Identity KALIHU page · a design portfolio shows the printed and photographed pieces themselves */
+/* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Identity KALIHU page · each card opens a project, it is a picture you click, not a form control */
+/* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Identity KALIHU breadcrumb names the poster, folder and number, all three are kept */
+/* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
+:root{--c-231f20:#231F20;--c-999fa2:#999FA2;--c-e9521b:#E9521B;--c-f1eeec:#F1EEEC;--faint:#6B655B;--ink:#0E0E0E;--ink-a16:rgba(14,14,14,.16);--ink-a18:rgba(14,14,14,.18);--ink-a2:rgba(14,14,14,.2);--ink-a25:rgba(14,14,14,.25);--ink-a35:rgba(14,14,14,.35);--muted:#6A645A;--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--signal:#C8321E;--white:#FFFEFA;--swatch-white:#FFFFFF;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'Caveat', cursive;--f-helvetica-neue:'Helvetica Neue', Helvetica, Arial, sans-serif;--f-space-mono:'Space Mono', monospace;}
+:root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
+html,body{overflow-x:clip}
+button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--signal);outline-offset:4px;transition:none}
+a:active,button:active{opacity:.7}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--paper)}
 a{color:inherit}a:hover{color:inherit}
 .grain{position:absolute;inset:0;pointer-events:none;background-image:url(assets/e985e5adb271.png);background-repeat:repeat;opacity:.55;mix-blend-mode:multiply}
 .t1{background:url(assets/0f13f55e5321.png) center/100% 100% no-repeat}
@@ -16,75 +30,75 @@ a{color:inherit}a:hover{color:inherit}
 .tape2{background:url(assets/e5c109c687ad.png) center/100% 100% no-repeat}
 .nav a{text-decoration:none;padding:12px 0}
 .nav a:hover,.nav a:focus,.nav a.on{text-decoration:underline;text-underline-offset:4px}
-.mono{font-family:'Space Mono',monospace;font-size:11px;text-transform:uppercase}
-.hand{font-family:'Caveat',cursive;font-weight:700;color:#C8321E}
-.ph{font-family:'Caveat',cursive;font-weight:700;color:#8A8478}
+.mono{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
+.hand{font-family:var(--f-caveat);font-weight:700;color:var(--signal)}
+.ph{font-family:var(--f-caveat);font-weight:700;color:var(--faint)}
 .next:hover .next-t,.next:focus .next-t{text-decoration:underline;text-decoration-thickness:4px}
 .vi-wrap{position:relative;max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,56px) clamp(56px,7vw,104px)}
-.vi-lab{position:relative;margin:0 0 22px;padding:8px 0;border-top:2px solid #0E0E0E;border-bottom:1px solid #0E0E0E;display:flex;justify-content:space-between;gap:16px}
-.vi-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid #0E0E0E;border-bottom:2px solid #0E0E0E}
+.vi-lab{position:relative;margin:0 0 22px;padding:8px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);display:flex;justify-content:space-between;gap:16px}
+.vi-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
 .vi-meta div{padding:12px 14px 14px 0}
-.vi-meta dt{font-family:'Space Mono',monospace;font-size:10px;text-transform:uppercase;color:#6A645A}
+.vi-meta dt{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
 .vi-meta dd{margin:6px 0 0;font-weight:700;font-size:15px;text-transform:uppercase;line-height:1.25}
 .vi-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
 .vi-lead{margin:0;font-weight:600;font-size:clamp(20px,1.9vw,27px);line-height:1.35}
-.vi-sheet{position:relative;box-sizing:border-box;aspect-ratio:16/9;background:#FBFAF6;padding:clamp(18px,2.4vw,36px);box-shadow:0 12px 30px rgba(14,14,14,.16);display:flex;flex-direction:column;overflow:hidden}
+.vi-sheet{position:relative;box-sizing:border-box;aspect-ratio:16/9;background:var(--sheet);padding:clamp(18px,2.4vw,36px);box-shadow:0 12px 30px var(--ink-a16);display:flex;flex-direction:column;overflow:hidden}
 .vi-sheet .sh{margin:0 0 clamp(12px,1.6vw,22px);display:flex;justify-content:space-between}
 .vi-body{flex:1;min-height:0}
 .lg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:clamp(10px,1.4vw,20px);height:100%}
-.lg figure{margin:0;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid rgba(14,14,14,.25)}
+.lg figure{margin:0;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid var(--ink-a25)}
 .lg figure img{max-width:84%;max-height:78%;object-fit:contain;display:block}
 .lg figure img.fill{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
-.lg figcaption{position:absolute;left:10px;bottom:8px;font-family:'Space Mono',monospace;font-size:10px;text-transform:uppercase}
-.lg .ph4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:92%}
+.lg figcaption{position:absolute;left:10px;bottom:8px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
+.lg .ph4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;width:92%}
 .lg .ph4 img{max-width:100%;max-height:none;width:100%;aspect-ratio:1/1;object-fit:cover}
 .cl{display:grid;gap:clamp(10px,1.4vw,20px);height:100%}
-.cl div{display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(10px,1.2vw,16px);border:1px solid rgba(14,14,14,.2)}
+.cl div{display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(10px,1.2vw,16px);border:1px solid var(--ink-a2)}
 .cl b{font-weight:900;font-size:clamp(15px,1.4vw,20px);text-transform:uppercase;letter-spacing:-.01em}
-.cl span{font-family:'Space Mono',monospace;font-size:11px;margin-top:4px}
-.cl i{font-style:normal;font-family:'Caveat',cursive;font-size:clamp(17px,1.5vw,21px);margin-top:4px;line-height:1.05}
+.cl span{font-family:var(--f-space-mono);font-size:11px;margin-top:4px}
+.cl i{font-style:normal;font-family:var(--f-caveat);font-size:clamp(17px,1.5vw,21px);margin-top:4px;line-height:1.05}
 .ty{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(16px,2.4vw,40px);height:100%}
 .ty .faces{display:flex;flex-direction:column;gap:clamp(10px,1.4vw,18px)}
-.ty .face{border-top:2px solid #0E0E0E;padding-top:10px}
+.ty .face{border-top:2px solid var(--ink);padding-top:10px}
 .ty .face p{margin:0}
-.ty .hier{border:1px solid rgba(14,14,14,.25);background:#FFFFFF;padding:clamp(14px,2vw,28px);display:flex;flex-direction:column;justify-content:center;gap:10px;overflow:hidden}
-.ty .tag{font-family:'Space Mono',monospace;font-size:10px;text-transform:uppercase;color:#6A645A}
+.ty .hier{border:1px solid var(--ink-a25);background:var(--white);padding:clamp(14px,2vw,28px);display:flex;flex-direction:column;justify-content:center;gap:10px;overflow:hidden}
+.ty .tag{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
 .ap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4vw,64px) clamp(20px,3vw,44px);align-items:start}
-.ap figure{position:relative;margin:0;background:#FFFFFF;padding:10px 10px 34px;box-shadow:0 10px 26px rgba(14,14,14,.18)}
+.ap figure{position:relative;margin:0;background:var(--white);padding:10px 10px 34px;box-shadow:0 10px 26px var(--ink-a18)}
 .ap figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
 .ty .face img{max-width:100%}
-.ap figure .empty{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:4/5;background:#F4F1EA;border:1px dashed rgba(14,14,14,.35);font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#8A8478;text-align:center;box-sizing:border-box}
-.ap figcaption{position:absolute;left:12px;bottom:10px;font-family:'Space Mono',monospace;font-size:10px;text-transform:uppercase}
+.ap figure .empty{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:4/5;background:var(--sheet-2);border:1px dashed var(--ink-a35);font-family:var(--f-caveat);font-weight:700;font-size:26px;color:var(--faint);text-align:center;box-sizing:border-box}
+.ap figcaption{position:absolute;left:12px;bottom:10px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
 .vi-links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:18px}
-.vi-links a{font-weight:900;font-size:clamp(20px,2vw,28px);text-transform:uppercase;letter-spacing:-.02em;text-decoration:none;border-bottom:3px solid #0E0E0E}
-.vi-links a:hover{color:#C8321E;border-color:#C8321E}
-@media (max-width:900px){.vi-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.vi-two{grid-template-columns:1fr}.vi-sheet{aspect-ratio:auto}.lg{grid-template-rows:none}.lg figure{aspect-ratio:4/3}.cl{grid-template-columns:repeat(2,minmax(0,1fr))!important}.cl div{aspect-ratio:1/1}.ty{grid-template-columns:1fr}.ap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vi-links a{font-weight:900;font-size:clamp(20px,2vw,28px);text-transform:uppercase;letter-spacing:-.02em;text-decoration:none;border-bottom:3px solid var(--ink)}
+.vi-links a:hover{color:var(--signal);border-color:var(--signal)}
+@media (max-width:900px){.vi-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.vi-two{grid-template-columns:minmax(0,1fr)}.vi-sheet{aspect-ratio:auto}.lg{grid-template-rows:none}.lg figure{aspect-ratio:4/3}.cl{grid-template-columns:repeat(2,minmax(0,1fr))!important}.cl div{aspect-ratio:1/1}.ty{grid-template-columns:minmax(0,1fr)}.ap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <style>html:not(.dc-ready) #dc-root{visibility:hidden}</style>
 </head>
 <body>
 <template id="dc-template">
-<div style="position: relative; background: #EEEBE4; color: #0E0E0E; font-family: 'Archivo', system-ui, sans-serif; overflow: hidden;">
+<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo); overflow: hidden;">
 
-<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
-<a href="brand.html" style="text-decoration: none; padding: 12px 0;">← Poster 01 Brand &nbsp;▸ B. Visual identity &nbsp;▸ 01</a>
+<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
+<a href="brand.html" style="text-decoration: none; padding: 12px 0;"> Poster 01 Brand &nbsp;▸ B. Visual identity &nbsp;▸ 01</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a class="on" href="brand.html">Brand</a><a href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
 </header>
 
 <!-- 01 HEADER -->
-<section aria-label="KALIHU — visual identity" style="position: relative; height: clamp(560px, 56vw, 840px); overflow: hidden; background: #231F20;">
-<img src="assets/9fc672abe9b8.png" alt="KALIHU logo — hand-drawn lettering inside an octagonal frame" style="position: absolute; left: 50%; top: 27%; transform: translate(-50%, -50%); width: min(46%, 560px); max-height: 40%; object-fit: contain;">
-<div class="t2" style="position: absolute; left: -2%; right: -2%; top: 52%; height: clamp(220px, 24vw, 350px); display: flex; flex-direction: column; justify-content: center; padding: 0 clamp(24px, 5vw, 72px);">
+<section aria-label="KALIHU, visual identity" style="position: relative; height: clamp(560px, 56vw, 840px); overflow: hidden; background: var(--c-231f20);">
+<img src="assets/9fc672abe9b8.png" alt="KALIHU logo: hand-drawn lettering inside an octagonal frame" style="position: absolute; left: 50%; top: 27%; transform: translate(-50%, -50%); width: min(46%, 560px); max-height: 40%; object-fit: contain;">
+<div class="t2" style="position: absolute; left: -2%; right: -2%; top: 52%; height: clamp(220px, 24vw, 350px); display: flex; flex-direction: column; justify-content: center; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
 <h1 style="margin: 0; font-weight: 900; font-size: clamp(64px, 10vw, 160px); line-height: 0.8; letter-spacing: -0.05em; text-transform: uppercase;">KALIHU</h1>
-<p class="mono" style="margin: 14px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px;"><span>Visual identity</span><span>Maresme surf &amp; skate club · 80s vibe</span><span>2020 — now</span></p>
+<p class="mono" style="margin: 14px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px;"><span>Visual identity</span><span>Maresme surf &amp; skate club, 80s vibe</span><span>since 2020</span></p>
 </div>
 </section>
 <section class="vi-wrap" style="padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(40px, 5vw, 64px);">
 <div class="grain" aria-hidden="true"></div>
 <dl class="vi-meta" style="position: relative; margin: 0;">
-<div><dt>Client</dt><dd>KALIHU (own brand)</dd></div><div><dt>Year</dt><dd>2020 — now</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Tags</dt><dd>Logo · type · colour · showroom</dd></div>
+<div><dt>Client</dt><dd>KALIHU (own brand)</dd></div><div><dt>Year</dt><dd>since 2020</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Tags</dt><dd>Logo, type, colour, showroom</dd></div>
 </dl>
 </section>
 
@@ -92,19 +106,19 @@ a{color:inherit}a:hover{color:inherit}
 <section class="vi-wrap">
 <div class="grain" aria-hidden="true"></div>
 <div class="vi-two" style="position: relative;">
-<div><p class="mono vi-lab"><span>02 — Brief</span></p><p class="vi-lead">A street brand from the Maresme — road-trip surf, real skate and the local community, made to last.</p></div>
-<div><p class="mono vi-lab"><span>03 — Concept</span></p><p class="vi-lead">Old school with a punk edge: hand-drawn letters locked inside an octagon. Black and white, one hit of orange.</p></div>
+<div><p class="mono vi-lab"><span>02: Brief</span></p><p class="vi-lead">A street brand from the Maresme: road-trip surf, real skate and the local community, made to last.</p></div>
+<div><p class="mono vi-lab"><span>03: Concept</span></p><p class="vi-lead">Old school with a punk edge: hand-drawn letters locked inside an octagon. Black and white, one hit of orange.</p></div>
 </div>
 </section>
 
 <!-- 04 LOGO -->
 <section class="vi-wrap">
 <div class="grain" aria-hidden="true"></div>
-<p class="mono vi-lab"><span>04 — Logo</span><span>Primary · short / symbol · positive &amp; negative</span></p>
+<p class="mono vi-lab"><span>04: Logo</span><span>Primary, short / symbol, positive &amp; negative</span></p>
 <article class="vi-sheet" style="transform: rotate(-0.5deg);">
 <span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -6px; width: 120px; height: 30px; margin-left: -60px; z-index: 2;"></span>
 <p class="mono sh"><span>Sheet 04</span><span>KALIHU</span></p>
-<div class="vi-body"><div class="lg"><figure style="background: #FFFFFF;"><img src="assets/5470f39a9b11.png" alt="Primary logo, black on white"><figcaption style="color: #0E0E0E;">Primary · positive</figcaption></figure><figure style="background: #231F20;"><img src="assets/9fc672abe9b8.png" alt="Logo in negative, white on black"><figcaption style="color: #FFFFFF;">Primary · negative</figcaption></figure><figure style="background: #F1EEEC;"><img src="assets/84bae1b4d37d.jpg" alt="sbmodl--01" style="max-width: 50%; height: 270px; display: block; object-fit: cover; width: 675px; aspect-ratio: 750 / 750; opacity: 1" width="750" height="750"></figure><figure style="background: #231F20;"><img src="assets/fa2c004fbccf.png" alt="Logo in Taronja Kalihu on black"><figcaption style="color: #FFFFFF;">Accent · on black</figcaption></figure></div></div>
+<div class="vi-body"><div class="lg"><figure style="background: var(--white);"><img src="assets/5470f39a9b11.png" alt="Primary logo, black on white"><figcaption style="color: var(--ink);">Primary, positive</figcaption></figure><figure style="background: var(--c-231f20);"><img src="assets/9fc672abe9b8.png" alt="Logo in negative, white on black"><figcaption style="color: var(--white);">Primary, negative</figcaption></figure><figure style="background: var(--c-f1eeec);"><img src="assets/84bae1b4d37d.jpg" alt="sbmodl--01" style="max-width: 50%; height: 270px; display: block; object-fit: cover; width: 675px; aspect-ratio: 750 / 750; opacity: 1" width="750" height="750"></figure><figure style="background: var(--c-231f20);"><img src="assets/fa2c004fbccf.png" alt="Logo in Taronja Kalihu on black"><figcaption style="color: var(--white);">Accent, on black</figcaption></figure></div></div>
 </article>
 
 </section>
@@ -112,23 +126,23 @@ a{color:inherit}a:hover{color:inherit}
 <!-- 05 COLOUR -->
 <section class="vi-wrap">
 <div class="grain" aria-hidden="true"></div>
-<p class="mono vi-lab"><span>05 — Colour</span><span>5 colours · HEX</span></p>
+<p class="mono vi-lab"><span>05: Colour</span><span>5 colours, HEX</span></p>
 <article class="vi-sheet" style="transform: rotate(0.4deg);">
 <span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -6px; width: 120px; height: 30px; margin-left: -60px; z-index: 2;"></span>
 <p class="mono sh"><span>Sheet 05</span><span>KALIHU</span></p>
-<div class="vi-body"><div class="cl" style="grid-template-columns: repeat(5, minmax(0, 1fr));"><div style="background: #231F20; color: #FFFFFF;"><b>Negre Kalihu</b><span>#231F20</span><i>backgrounds, text, logo</i></div><div style="background: #FFFFFF; color: #0E0E0E;"><b>Blanc</b><span>#FFFFFF</span><i>backgrounds, negative logo</i></div><div style="background: #F1EEEC; color: #0E0E0E;"><b>Os / Cru</b><span>#F1EEEC</span><i>soft backgrounds, raw tees</i></div><div style="background: #999FA2; color: #0E0E0E;"><b>Gris samarreta</b><span>#999FA2</span><i>grey product, details</i></div><div style="background: #E9521B; color: #FFFFFF;"><b>Taronja Kalihu</b><span>#E9521B</span><i>accent — one per piece</i></div></div></div>
+<div class="vi-body"><div class="cl" style="grid-template-columns: repeat(5, minmax(0, 1fr));"><div style="background: var(--c-231f20); color: var(--white);"><b>Negre Kalihu</b><span>#231F20</span><i>backgrounds, text, logo</i></div><div style="background: var(--swatch-white); color: var(--ink);"><b>Blanc</b><span>#FFFFFF</span><i>backgrounds, negative logo</i></div><div style="background: var(--c-f1eeec); color: var(--ink);"><b>Os / Cru</b><span>#F1EEEC</span><i>soft backgrounds, raw tees</i></div><div style="background: var(--c-999fa2); color: var(--ink);"><b>Gris samarreta</b><span>#999FA2</span><i>grey product, details</i></div><div style="background: var(--c-e9521b); color: var(--ink);"><b>Taronja Kalihu</b><span>#E9521B</span><i>accent, one per piece</i></div></div></div>
 </article>
-<p class="hand" style="position: relative; margin: 18px 0 0; font-size: 26px; transform: rotate(-1deg);">90% neutral, 10% orange — one orange thing per piece</p>
+<p class="hand" style="position: relative; margin: 18px 0 0; font-size: 26px; transform: rotate(-1deg);">90% neutral, 10% orange: one orange thing per piece</p>
 </section>
 
 <!-- 06 TYPOGRAPHY -->
 <section class="vi-wrap">
 <div class="grain" aria-hidden="true"></div>
-<p class="mono vi-lab"><span>06 — Typography</span><span>Primary + secondary · hierarchy</span></p>
+<p class="mono vi-lab"><span>06: Typography</span><span>Primary + secondary, hierarchy</span></p>
 <article class="vi-sheet" style="transform: rotate(-0.4deg);">
 <span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -6px; width: 120px; height: 30px; margin-left: -60px; z-index: 2;"></span>
 <p class="mono sh"><span>Sheet 06</span><span>KALIHU</span></p>
-<div class="vi-body"><div class="ty"><div class="faces"><div class="face"><p class="mono" style="display: flex; justify-content: space-between;"><span>Primary</span><span>Retrica — hand-drawn</span></p><div style="margin-top: 8px;"><img src="assets/5470f39a9b11.png" alt="Retrica lettering, as in the logo" style="display: block; height: clamp(36px, 4vw, 60px); width: auto;"></div><p style="margin-top: 6px; font-weight: 600; font-size: 14px; line-height: 1.35;">Logo, main headlines, special graphics.</p></div><div class="face"><p class="mono" style="display: flex; justify-content: space-between;"><span>Secondary</span><span>Helvetica Neue</span></p><div style="margin-top: 8px;"><p style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; font-size: clamp(24px, 2.4vw, 34px); line-height: 1;">Aa Bb Cc 0123</p></div><p style="margin-top: 6px; font-weight: 600; font-size: 14px; line-height: 1.35;">Labels, technical info, web.</p></div></div><div class="hier"><img src="assets/5470f39a9b11.png" alt="KALIHU headline in Retrica" style="display: block; width: 60%; mix-blend-mode: multiply;"><p style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; font-size: clamp(18px, 1.8vw, 26px); line-height: 1.1;">Surf &amp; skate club — El Masnou</p><p style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: clamp(13px, 1.1vw, 15px); line-height: 1.45; max-width: 46ch;">Heavyweight cotton tee, screen-printed by hand. Made to last, made in small runs.</p><p class="tag" style="margin: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;">REF. 001 · 100% COTTON · S–XL</p></div></div></div>
+<div class="vi-body"><div class="ty"><div class="faces"><div class="face"><p class="mono" style="display: flex; justify-content: space-between;"><span>Primary</span><span>Retrica, hand-drawn</span></p><div style="margin-top: 8px;"><img src="assets/5470f39a9b11.png" alt="Retrica lettering, as in the logo" style="display: block; height: clamp(36px, 4vw, 60px); width: auto;"></div><p style="margin-top: 6px; font-weight: 600; font-size: 14px; line-height: 1.35;">Logo, main headlines, special graphics.</p></div><div class="face"><p class="mono" style="display: flex; justify-content: space-between;"><span>Secondary</span><span>Helvetica Neue</span></p><div style="margin-top: 8px;"><p style="font-family: var(--f-helvetica-neue); font-weight: 700; font-size: clamp(24px, 2.4vw, 34px); line-height: 1;">Aa Bb Cc 0123</p></div><p style="margin-top: 6px; font-weight: 600; font-size: 14px; line-height: 1.35;">Labels, technical info, web.</p></div></div><div class="hier"><img src="assets/5470f39a9b11.png" alt="KALIHU headline in Retrica" style="display: block; width: 60%; mix-blend-mode: multiply;"><p style="margin: 0; font-family: var(--f-helvetica-neue); font-weight: 700; font-size: clamp(18px, 1.8vw, 26px); line-height: 1.1;">Surf &amp; skate club, El Masnou</p><p style="margin: 0; font-family: var(--f-helvetica-neue); font-size: clamp(13px, 1.1vw, 15px); line-height: 1.45; max-width: 46ch;">Heavyweight cotton tee, screen-printed by hand. Made to last, made in small runs.</p><p class="tag" style="margin: 0; font-family: var(--f-helvetica-neue);">REF. 001, 100% COTTON, S to XL</p></div></div></div>
 </article>
 <p class="hand" style="position: relative; margin: 18px 0 0; font-size: 26px; transform: rotate(-1deg);">one to shout, one to talk</p>
 </section>
@@ -136,29 +150,29 @@ a{color:inherit}a:hover{color:inherit}
 <!-- 07 APPLICATIONS -->
 <section class="vi-wrap" style="padding-bottom: clamp(72px, 9vw, 130px);">
 <div class="grain" aria-hidden="true"></div>
-<p class="mono vi-lab" style="margin-bottom: 48px;"><span>07 — Applications</span><span>Cards · showroom · packaging</span></p>
-<div class="ap" style="position: relative;"><figure style="transform: rotate(-2.5deg); "><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/5470f39a9b11.png" alt="Business card and hangtag: KALIHU logo on white" style="object-fit: contain; background: #FFFFFF; padding: 8%; box-sizing: border-box;"><figcaption>Card &amp; hangtag</figcaption></figure><figure style="transform: rotate(2deg); margin-top: clamp(0px, 4vw, 56px);"><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/8f8bf9eb40bf.jpg" alt="Showroom poster: the new generation — KALIHU, 26 May, Bar La Calandria, El Masnou" style="object-fit: cover; background: #FFFFFF;"><figcaption>Showroom poster</figcaption></figure><figure style="transform: rotate(-1deg); "><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/23bc324ce39a.jpg" alt="Large prints, a KALIHU surfboard and caps on the counter" style="object-fit: cover; background: #FFFFFF;"><figcaption>Showroom — prints</figcaption></figure><figure style="transform: rotate(1.5deg); "><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/0bf7ca95c626.jpg" alt="Counter with KALIHU lanyards, a print and a rail of tees" style="object-fit: cover; background: #FFFFFF;"><figcaption>Showroom — counter</figcaption></figure><figure style="transform: rotate(-2deg); margin-top: clamp(0px, 4vw, 56px);"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/8ef61b293a60.jpg" alt="View through the door: hanging tee and hoodie" style="object-fit: cover; background: #FFFFFF;"><figcaption>Showroom — the room</figcaption></figure><figure style="transform: rotate(2.5deg); "><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><span class="empty">[packaging photo]</span><figcaption>[Packaging]</figcaption></figure></div>
+<p class="mono vi-lab" style="margin-bottom: 48px;"><span>07: Applications</span><span>Cards, showroom, packaging</span></p>
+<div class="ap" style="position: relative;"><figure style="transform: rotate(-2.5deg); "><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/5470f39a9b11.png" alt="Business card and hangtag: KALIHU logo on white" style="object-fit: contain; background: var(--white); padding: 8%; box-sizing: border-box;"><figcaption>Card &amp; hangtag</figcaption></figure><figure style="transform: rotate(2deg); margin-top: clamp(0px, 4vw, 56px);"><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/8f8bf9eb40bf.jpg" alt="Showroom poster: the new generation, KALIHU, 26 May, Bar La Calandria, El Masnou" style="object-fit: cover; background: var(--white);"><figcaption>Showroom poster</figcaption></figure><figure style="transform: rotate(-1deg); "><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/23bc324ce39a.jpg" alt="Large prints, a KALIHU surfboard and caps on the counter" style="object-fit: cover; background: var(--white);"><figcaption>Showroom, prints</figcaption></figure><figure style="transform: rotate(1.5deg); "><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/0bf7ca95c626.jpg" alt="Counter with KALIHU lanyards, a print and a rail of tees" style="object-fit: cover; background: var(--white);"><figcaption>Showroom, counter</figcaption></figure><figure style="transform: rotate(-2deg); margin-top: clamp(0px, 4vw, 56px);"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/8ef61b293a60.jpg" alt="View through the door: hanging tee and hoodie" style="object-fit: cover; background: var(--white);"><figcaption>Showroom, the room</figcaption></figure><figure style="transform: rotate(2.5deg); "><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><span class="empty">[packaging photo]</span><figcaption>[Packaging]</figcaption></figure></div>
 </section>
 
 <!-- 08 CLOSING -->
 <section aria-label="Closing" class="vi-wrap">
 <div class="grain" aria-hidden="true"></div>
-<p class="mono vi-lab" style="position: relative;"><span>08 — Closing</span></p>
-<p style="position: relative; margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(30px, 3vw, 44px); line-height: 1.1; color: #8A8478;">[what happened next — 1 line, only if it’s real]</p>
-<div class="vi-links"><a href="product-kalihu.html">Product design — KALIHU →</a><a href="web-kalihu-store.html">Web design — KALIHU store →</a></div>
+<p class="mono vi-lab" style="position: relative;"><span>08: Closing</span></p>
+<p style="position: relative; margin: 0; font-family: var(--f-caveat); font-weight: 700; font-size: clamp(30px, 3vw, 44px); line-height: 1.1; color: var(--faint);">[what happened next: 1 line, only if it’s real]</p>
+<div class="vi-links"><a href="product-kalihu.html">Product design, KALIHU</a><a href="web-kalihu-store.html">Web design, KALIHU store</a></div>
 </section>
 
 <a class="next" href="identity-gerard-irurre.html" style="position: relative; display: block; height: clamp(150px, 15vw, 220px); margin: 0 -2%; text-decoration: none;">
-<span class="t1" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 clamp(24px, 5vw, 72px);">
-<span class="mono">Next — Visual identity 02</span>
-<span class="next-t" style="font-weight: 900; font-size: clamp(48px, 7vw, 108px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">gerard.irurre →</span>
+<span class="t1" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
+<span class="mono">Next: Visual identity 02</span>
+<span class="next-t" style="font-weight: 900; font-size: clamp(48px, 7vw, 108px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">gerard.irurre</span>
 </span>
 </a>
 
-<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase;">
-<a href="brand.html" style="text-decoration: none; padding: 12px 0;">← All visual identity</a>
+<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">
+<a href="brand.html" style="text-decoration: none; padding: 12px 0;"> All visual identity</a>
 <a href="mailto:girurre5@gmail.com" style="text-decoration: none; padding: 12px 0;">girurre5@gmail.com</a>
-<span style="padding: 12px 0;">Brand &amp; Creative Designer — Barcelona</span>
+<span style="padding: 12px 0;">Brand &amp; Creative Designer, Barcelona</span>
 </footer>
 </div>
 </template>

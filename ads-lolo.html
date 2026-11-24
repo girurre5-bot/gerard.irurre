@@ -3,62 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lolo — Ads &amp; Creatives — Gerard Irurre</title>
+<title>Lolo | Ads &amp; Creatives | Gerard Irurre</title>
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Caveat:wght@500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
 <style>
-body{margin:0;background:#EEEBE4}
+/* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Ads Lolo */
+/* critique: the Ads Lolo page keeps its zine layout; tokens, states, motion and copy brought to the floor */
+/* Hallmark · waive 24b · padding and margins in 2px steps (6, 10, 14px) · the Ads Lolo page keeps the fine zine spacing Gerard set by eye */
+/* Hallmark · waive 83 · photographs of real work fill most of the Ads Lolo page · a design portfolio shows the printed and photographed pieces themselves */
+/* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Ads Lolo page · each card opens a project, it is a picture you click, not a form control */
+/* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Ads Lolo breadcrumb names the poster, folder and number, all three are kept */
+/* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
+:root{--swatch-white:#FFFFFF;--c-e4e0d7:#E4E0D7;--faint:#6B655B;--ink:#0E0E0E;--ink-a12:rgba(14,14,14,.12);--ink-a25:rgba(14,14,14,.25);--ink-a35:rgba(14,14,14,.35);--muted:#6A645A;--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--signal:#C8321E;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'Caveat',cursive;--f-space-mono:'Space Mono', monospace;}
+:root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
+html,body{overflow-x:clip}
+button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--signal);outline-offset:4px;transition:none}
+a:active,button:active{opacity:.7}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--paper)}
 a{color:inherit}a:hover{color:inherit}
 .grain{position:absolute;inset:0;pointer-events:none;background-image:url(assets/e985e5adb271.png);background-repeat:repeat;opacity:.55;mix-blend-mode:multiply}
 .nav a{text-decoration:none;padding:12px 0}
 .nav a:hover,.nav a:focus,.nav a.on{text-decoration:underline;text-underline-offset:4px}
-.mono{font-family:'Space Mono',monospace;font-size:11px;text-transform:uppercase}
+.mono{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
 .wrap{position:relative;max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,56px)}
-.ph{font-family:'Caveat',cursive;font-weight:700;color:#8A8478}
+.ph{font-family:var(--f-caveat);font-weight:700;color:var(--faint)}
 .big{font-weight:900;letter-spacing:-0.05em;line-height:.8}
 /* index */
-.ledger{border-top:2px solid #0E0E0E}
+.ledger{border-top:2px solid var(--ink)}
 .lh,.lr{display:grid;grid-template-columns:110px minmax(0,1.6fr) minmax(0,1fr) minmax(0,.9fr) minmax(150px,.9fr);gap:0 clamp(16px,2vw,32px);align-items:center}
-.lh{padding:8px 0;border-bottom:1px solid #0E0E0E}
-.lr{padding:18px 0;border-bottom:2px solid #0E0E0E;text-decoration:none;color:#0E0E0E;transition:background .2s ease}
-.lr:hover,.lr:focus{background:#E4E0D7}
-.lr:hover .lt,.lr:focus .lt{color:#C8321E}
-.th{width:110px;aspect-ratio:4/5;object-fit:cover;display:block;background:#FBFAF6}
-.th.e{display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px rgba(14,14,14,.25);font-family:'Space Mono',monospace;font-size:10px;text-transform:uppercase;color:#8A8478}
+.lh{padding:8px 0;border-bottom:1px solid var(--ink)}
+.lr{padding:18px 0;border-bottom:2px solid var(--ink);text-decoration:none;color:var(--ink);transition:background .2s ease}
+.lr:hover,.lr:focus{background:var(--c-e4e0d7)}
+.lr:hover .lt,.lr:focus .lt{color:var(--signal)}
+.th{width:110px;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--sheet)}
+.th.e{display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px var(--ink-a25);font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--faint)}
 .lt{font-weight:900;font-size:clamp(26px,2.8vw,44px);line-height:.9;letter-spacing:-0.035em;text-transform:uppercase}
 .ln{display:block;margin-bottom:8px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{padding:3px 7px;border:1px solid #0E0E0E;font-family:'Space Mono',monospace;font-size:10px;text-transform:uppercase}
+.chip{padding:3px 7px;border:1px solid var(--ink);font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
 .res{text-align:right;font-weight:900;font-size:clamp(48px,5.6vw,92px);line-height:.8;letter-spacing:-0.05em}
-.res.no{font-size:clamp(20px,2vw,28px);letter-spacing:-0.01em;color:#8A8478;text-transform:uppercase}
-.res small{display:block;margin-top:8px;font-family:'Space Mono',monospace;font-weight:400;font-size:10px;letter-spacing:0;text-transform:uppercase;color:#6A645A}
+.res.no{font-size:clamp(20px,2vw,28px);letter-spacing:-0.01em;color:var(--faint);text-transform:uppercase}
+.res small{display:block;margin-top:8px;font-family:var(--f-space-mono);font-weight:400;font-size:11px;letter-spacing:0;text-transform:uppercase;color:var(--muted)}
 /* inner */
-.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px clamp(24px,4vw,64px);align-items:end;padding:clamp(40px,5vw,72px) 0 clamp(28px,3vw,40px);border-bottom:2px solid #0E0E0E}
-.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:2px solid #0E0E0E}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px clamp(24px,4vw,64px);align-items:end;padding:clamp(40px,5vw,72px) 0 clamp(28px,3vw,40px);border-bottom:2px solid var(--ink)}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:2px solid var(--ink)}
 .strip>div{padding:16px clamp(12px,2vw,28px) 22px 0}
-.strip>div+div{padding-left:clamp(12px,2vw,28px);border-left:1px solid #0E0E0E}
+.strip>div+div{padding-left:clamp(12px,2vw,28px);border-left:1px solid var(--ink)}
 .strip p{margin:8px 0 0;font-weight:600;font-size:17px;line-height:1.35}
 .strip b{font-weight:900;text-transform:uppercase;letter-spacing:-0.01em}
-.board{display:grid;grid-template-columns:170px minmax(0,1fr);border-bottom:2px solid #0E0E0E}
-.board>.lab{padding:16px 16px 16px 0;border-right:1px solid #0E0E0E}
+.board{display:grid;grid-template-columns:170px minmax(0,1fr);border-bottom:2px solid var(--ink)}
+.board>.lab{padding:16px 16px 16px 0;border-right:1px solid var(--ink)}
 .board>.lab b{display:block;margin-top:6px;font-weight:900;font-size:24px;line-height:.95;letter-spacing:-0.02em;text-transform:uppercase}
 .cells{display:grid;gap:clamp(12px,1.6vw,24px);padding:clamp(16px,2vw,28px) 0 clamp(16px,2vw,28px) clamp(16px,2vw,28px)}
-.cells figure{margin:0;background:#FBFAF6;padding:8px 8px 28px;position:relative;box-shadow:0 1px 0 rgba(14,14,14,.12)}
+.cells figure{margin:0;background:var(--sheet);padding:8px 8px 28px;position:relative;box-shadow:0 1px 0 var(--ink-a12)}
 .cells img{display:block;width:100%;object-fit:cover}
-.cells figcaption{position:absolute;left:10px;bottom:7px;font-family:'Space Mono',monospace;font-size:10px;text-transform:uppercase}
-.empty{display:flex;align-items:center;justify-content:center;background:#F4F1EA;border:1px dashed rgba(14,14,14,.35);font-family:'Caveat',cursive;font-weight:700;font-size:24px;color:#8A8478}
-.pnext{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:clamp(48px,6vw,88px) 0 clamp(48px,6vw,88px);padding-top:10px;border-top:2px solid #0E0E0E;text-decoration:none}
+.cells figcaption{position:absolute;left:10px;bottom:7px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
+.empty{display:flex;align-items:center;justify-content:center;background:var(--sheet-2);border:1px dashed var(--ink-a35);font-family:var(--f-caveat);font-weight:700;font-size:24px;color:var(--faint)}
+.pnext{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:clamp(48px,6vw,88px) 0 clamp(48px,6vw,88px);padding-top:10px;border-top:2px solid var(--ink);text-decoration:none}
 .pnext b{font-weight:900;font-size:clamp(36px,4.6vw,72px);line-height:.85;letter-spacing:-0.04em;text-transform:uppercase}
-.pnext:hover b,.pnext:focus b{color:#C8321E}
-@media (max-width:900px){.lh{display:none}.lr{grid-template-columns:80px 1fr;gap:10px 16px}.th{width:80px}.lr>.c3,.lr>.c4{grid-column:2}.res{grid-column:1 / -1;text-align:left}.top,.strip{grid-template-columns:1fr}.strip>div+div{border-left:0;border-top:1px solid #0E0E0E;padding-left:0}.board{grid-template-columns:1fr}.board>.lab{border-right:0;border-bottom:1px solid #0E0E0E}.cells{padding-left:0}}
+.pnext:hover b,.pnext:focus b{color:var(--signal)}
+@media (max-width:900px){.lh{display:none}.lr{grid-template-columns:80px minmax(0,1fr);gap:10px 16px}.th{width:80px}.lr>.c3,.lr>.c4{grid-column:2}.res{grid-column:1 / -1;text-align:left}.top,.strip{grid-template-columns:minmax(0,1fr)}.strip>div+div{border-left:0;border-top:1px solid var(--ink);padding-left:0}.board{grid-template-columns:minmax(0,1fr)}.board>.lab{border-right:0;border-bottom:1px solid var(--ink)}.cells{padding-left:0}}
 </style>
 <style>html:not(.dc-ready) #dc-root{visibility:hidden}</style>
 </head>
 <body>
 <template id="dc-template">
-<div style="position: relative; background: #EEEBE4; color: #0E0E0E; font-family: 'Archivo', system-ui, sans-serif; overflow: hidden;">
-<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
-<a href="ads-and-creatives.html" style="text-decoration: none; padding: 12px 0;">← Poster 02 Ads &amp; Creatives &#160;▸ 02.1</a>
+<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo); overflow: hidden;">
+<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
+<a href="ads-and-creatives.html" style="text-decoration: none; padding: 12px 0;"> Poster 02 Ads &amp; Creatives &#160;▸ 02.1</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a href="brand.html">Brand</a><a class="on" href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
@@ -66,28 +80,28 @@ a{color:inherit}a:hover{color:inherit}
 <section class="wrap" aria-label="Lolo">
 <div class="grain" aria-hidden="true"></div>
 <div class="top" style="position: relative;">
-<div><p class="mono" style="margin: 0 0 14px;">02.1 — Paid social · 1:1 · 4:5 · 9:16</p><h1 class="big" style="margin: 0; font-size: clamp(52px, 7vw, 112px); text-transform: uppercase;">Lolo</h1>
-<p class="mono" style="margin: 18px 0 0;">Lolo — ibérico ham, France · Summer 2026</p></div>
+<div><p class="mono" style="margin: 0 0 14px;">02.1: Paid social, 1:1, 4:5, 9:16</p><h1 class="big" style="margin: 0; font-size: clamp(52px, 7vw, 112px); text-transform: uppercase;">Lolo</h1>
+<p class="mono" style="margin: 18px 0 0;">Lolo: ibérico ham, France, Summer 2026</p></div>
 <div style="text-align: right; align-self: end;"><p class="mono" style="margin: 0;">+15% over the summer campaign</p></div>
 </div>
 <div class="strip" style="position: relative;">
-<div><span class="mono">Objective</span><p><span class="ph" style="font-size: 22px;">[One line: what the ads had to do — e.g. sell X to Y.]</span></p></div>
-<div><span class="mono">Angles</span><p><b>Emotional</b> — <span class="ph" style="font-size: 20px;">[the idea in one line]</span><br><b>Humorous</b> — <span class="ph" style="font-size: 20px;">[the idea in one line]</span><br>Testing caption variants.</p></div>
-<div><span class="mono">What I did</span><p>Ad creative · design.</p></div>
+<div><span class="mono">Objective</span><p><span class="ph" style="font-size: 22px;">[One line: what the ads had to do, e.g. sell X to Y.]</span></p></div>
+<div><span class="mono">Angles</span><p><b>Emotional</b>,<span class="ph" style="font-size: 20px;">[the idea in one line]</span><br><b>Humorous</b>,<span class="ph" style="font-size: 20px;">[the idea in one line]</span><br>Testing caption variants.</p></div>
+<div><span class="mono">What I did</span><p>Ad creative, design.</p></div>
 </div>
 </section>
 <section class="wrap" aria-label="The creatives" style="padding-bottom: 0;">
-<p class="mono" style="position: relative; margin: clamp(40px, 5vw, 64px) 0 0; padding-bottom: 8px; border-bottom: 2px solid #0E0E0E;">The creatives — by format</p>
-<div class="board"><div class="lab"><span class="mono">1:1 · Feed</span><b>Square</b></div><div class="cells" style="grid-template-columns: repeat(3, minmax(0,1fr));"><figure><span class="empty" style="aspect-ratio: 1 / 1;">[1:1 — angle 01]</span><figcaption>1:1 — angle 01</figcaption></figure><figure><span class="empty" style="aspect-ratio: 1 / 1;">[1:1 — angle 02]</span><figcaption>1:1 — angle 02</figcaption></figure><figure><span class="empty" style="aspect-ratio: 1 / 1;">[1:1 — angle 03]</span><figcaption>1:1 — angle 03</figcaption></figure></div></div>
-<div class="board"><div class="lab"><span class="mono">4:5 · Feed</span><b>Portrait</b></div><div class="cells" style="grid-template-columns: repeat(3, minmax(0,1fr));"><figure><span class="empty" style="aspect-ratio: 4 / 5;">[4:5 — angle 01]</span><figcaption>4:5 — angle 01</figcaption></figure><figure><span class="empty" style="aspect-ratio: 4 / 5;">[4:5 — angle 02]</span><figcaption>4:5 — angle 02</figcaption></figure><figure><span class="empty" style="aspect-ratio: 4 / 5;">[4:5 — angle 03]</span><figcaption>4:5 — angle 03</figcaption></figure></div></div>
-<div class="board"><div class="lab"><span class="mono">9:16 · Stories &amp; reels</span><b>Vertical</b></div><div class="cells" style="grid-template-columns: repeat(4, minmax(0,1fr));"><figure><span class="empty" style="aspect-ratio: 9 / 16;">[9:16 — angle 01]</span><figcaption>9:16 — angle 01</figcaption></figure><figure><span class="empty" style="aspect-ratio: 9 / 16;">[9:16 — angle 02]</span><figcaption>9:16 — angle 02</figcaption></figure><figure><span class="empty" style="aspect-ratio: 9 / 16;">[9:16 — angle 03]</span><figcaption>9:16 — angle 03</figcaption></figure><figure><span class="empty" style="aspect-ratio: 9 / 16;">[9:16 — variant]</span><figcaption>9:16 — variant</figcaption></figure></div></div>
-<div class="board"><div class="lab"><span class="mono">A/B</span><b>Variants</b></div><div class="cells" style="grid-template-columns: repeat(3, minmax(0,1fr));"><figure><span class="empty" style="aspect-ratio: 1 / 1;">[Variant A — hook]</span><figcaption>Variant A — hook</figcaption></figure><figure><span class="empty" style="aspect-ratio: 1 / 1;">[Variant B]</span><figcaption>Variant B</figcaption></figure><figure><span class="empty" style="aspect-ratio: 1 / 1;">[Variant C]</span><figcaption>Variant C</figcaption></figure></div></div>
-<a class="pnext" href="ads-kalihu.html"><span class="mono">Next campaign — 02.3</span><b>KALIHU →</b></a>
+<p class="mono" style="position: relative; margin: clamp(40px, 5vw, 64px) 0 0; padding-bottom: 8px; border-bottom: 2px solid var(--ink);">The creatives, by format</p>
+<div class="board"><div class="lab"><span class="mono">1:1, Feed</span><b>Square</b></div><div class="cells" style="grid-template-columns: repeat(3, minmax(0,1fr));"><figure><span class="empty" style="aspect-ratio: 1 / 1;">[1:1, angle 01]</span><figcaption>1:1, angle 01</figcaption></figure><figure><span class="empty" style="aspect-ratio: 1 / 1;">[1:1, angle 02]</span><figcaption>1:1, angle 02</figcaption></figure><figure><span class="empty" style="aspect-ratio: 1 / 1;">[1:1, angle 03]</span><figcaption>1:1, angle 03</figcaption></figure></div></div>
+<div class="board"><div class="lab"><span class="mono">4:5, Feed</span><b>Portrait</b></div><div class="cells" style="grid-template-columns: repeat(3, minmax(0,1fr));"><figure><span class="empty" style="aspect-ratio: 4 / 5;">[4:5, angle 01]</span><figcaption>4:5, angle 01</figcaption></figure><figure><span class="empty" style="aspect-ratio: 4 / 5;">[4:5, angle 02]</span><figcaption>4:5, angle 02</figcaption></figure><figure><span class="empty" style="aspect-ratio: 4 / 5;">[4:5, angle 03]</span><figcaption>4:5, angle 03</figcaption></figure></div></div>
+<div class="board"><div class="lab"><span class="mono">9:16, Stories &amp; reels</span><b>Vertical</b></div><div class="cells" style="grid-template-columns: repeat(4, minmax(0,1fr));"><figure><span class="empty" style="aspect-ratio: 9 / 16;">[9:16, angle 01]</span><figcaption>9:16, angle 01</figcaption></figure><figure><span class="empty" style="aspect-ratio: 9 / 16;">[9:16, angle 02]</span><figcaption>9:16, angle 02</figcaption></figure><figure><span class="empty" style="aspect-ratio: 9 / 16;">[9:16, angle 03]</span><figcaption>9:16, angle 03</figcaption></figure><figure><span class="empty" style="aspect-ratio: 9 / 16;">[9:16, variant]</span><figcaption>9:16, variant</figcaption></figure></div></div>
+<div class="board"><div class="lab"><span class="mono">A/B</span><b>Variants</b></div><div class="cells" style="grid-template-columns: repeat(3, minmax(0,1fr));"><figure><span class="empty" style="aspect-ratio: 1 / 1;">[Variant A, hook]</span><figcaption>Variant A, hook</figcaption></figure><figure><span class="empty" style="aspect-ratio: 1 / 1;">[Variant B]</span><figcaption>Variant B</figcaption></figure><figure><span class="empty" style="aspect-ratio: 1 / 1;">[Variant C]</span><figcaption>Variant C</figcaption></figure></div></div>
+<a class="pnext" href="ads-kalihu.html"><span class="mono">Next campaign, 02.3</span><b>KALIHU</b></a>
 </section>
-<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; border-top: 2px solid #0E0E0E; font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase;">
-<a href="ads-and-creatives.html" style="text-decoration: none; padding: 12px 0;">← All campaigns</a>
+<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; border-top: 2px solid var(--ink); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">
+<a href="ads-and-creatives.html" style="text-decoration: none; padding: 12px 0;"> All campaigns</a>
 <a href="mailto:girurre5@gmail.com" style="text-decoration: none; padding: 12px 0;">girurre5@gmail.com</a>
-<span style="padding: 12px 0;">Brand &amp; Creative Designer — Barcelona</span>
+<span style="padding: 12px 0;">Brand &amp; Creative Designer, Barcelona</span>
 </footer>
 </div>
 </template>

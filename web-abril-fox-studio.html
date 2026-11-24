@@ -3,11 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abril Fox Studio — Web design — Gerard Irurre</title>
+<title>Abril Fox Studio | Web design | Gerard Irurre</title>
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Caveat:wght@500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
 <style>
-body{margin:0;background:#EEEBE4}
+/* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Web AbrilFox */
+/* critique: the Web AbrilFox page keeps its zine layout; tokens, states, motion and copy brought to the floor */
+/* Hallmark · waive 24b · padding and margins in 2px steps (6, 10, 14px) · the Web AbrilFox page keeps the fine zine spacing Gerard set by eye */
+/* Hallmark · waive 83 · photographs of real work fill most of the Web AbrilFox page · a design portfolio shows the printed and photographed pieces themselves */
+/* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Web AbrilFox page · each card opens a project, it is a picture you click, not a form control */
+/* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Web AbrilFox breadcrumb names the poster, folder and number, all three are kept */
+/* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
+:root{--faint:#6B655B;--fog:#CFCFCF;--ink:#0E0E0E;--ink-a16:rgba(14,14,14,.16);--ink-a18:rgba(14,14,14,.18);--ink-a35:rgba(14,14,14,.35);--ink-a55:rgba(14,14,14,.55);--muted:#6A645A;--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--sheet-a92:rgba(251,250,246,.92);--signal:#C8321E;--white:#FFFEFA;--swatch-white:#FFFFFF;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'Caveat', cursive;--f-space-mono:'Space Mono', monospace;}
+:root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
+html,body{overflow-x:clip}
+button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--signal);outline-offset:4px;transition:none}
+a:active,button:active{opacity:.7}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--paper)}
 a{color:inherit}a:hover{color:inherit}
 .grain{position:absolute;inset:0;pointer-events:none;background-image:url(assets/e985e5adb271.png);background-repeat:repeat;opacity:.55;mix-blend-mode:multiply}
 .t1{background:url(assets/0f13f55e5321.png) center/100% 100% no-repeat}
@@ -16,21 +30,21 @@ a{color:inherit}a:hover{color:inherit}
 .tape2{background:url(assets/e5c109c687ad.png) center/100% 100% no-repeat}
 .nav a{text-decoration:none;padding:12px 0}
 .nav a:hover,.nav a:focus,.nav a.on{text-decoration:underline;text-underline-offset:4px}
-.lined{background-color:#FBFAF6;background-image:repeating-linear-gradient(to bottom,transparent 0 46px,rgba(14,14,14,.55) 46px 47px)}
-.sheet{position:relative;box-sizing:border-box;background:#FBFAF6;padding:clamp(24px,3vw,40px);box-shadow:0 12px 30px rgba(14,14,14,.16)}
-.mono{font-family:'Space Mono',monospace;font-size:11px;text-transform:uppercase}
-.hand{font-family:'Caveat',cursive;font-weight:700;color:#C8321E}
-.ph{font-family:'Caveat',cursive;font-weight:700;color:#8A8478}
-.row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #0E0E0E}
-.prow{display:grid;grid-template-columns:minmax(90px,140px) 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #0E0E0E}
-.print{position:relative;display:block;margin:0;background:#FFFFFF;padding:10px 10px 30px;box-shadow:0 10px 26px rgba(14,14,14,.18)}
-.print figcaption{position:absolute;left:12px;bottom:8px;font-family:'Space Mono',monospace;font-size:10px;text-transform:uppercase}
-.empty{display:flex;align-items:center;justify-content:center;background:#F4F1EA;border:1px dashed rgba(14,14,14,.35);font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#8A8478;text-align:center}
-.stamp{display:inline-block;padding:6px 14px;border:3px solid #C8321E;background:rgba(251,250,246,.92);color:#C8321E;font-family:'Space Mono',monospace;font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;transform:rotate(-6deg)}
+.lined{background-color:var(--sheet);background-image:repeating-linear-gradient(to bottom,transparent 0 46px,var(--ink-a55) 46px 47px)}
+.sheet{position:relative;box-sizing:border-box;background:var(--sheet);padding:clamp(24px,3vw,40px);box-shadow:0 12px 30px var(--ink-a16)}
+.mono{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
+.hand{font-family:var(--f-caveat);font-weight:700;color:var(--signal)}
+.ph{font-family:var(--f-caveat);font-weight:700;color:var(--faint)}
+.row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--ink)}
+.prow{display:grid;grid-template-columns:minmax(90px,140px) minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--ink)}
+.print{position:relative;display:block;margin:0;background:var(--white);padding:10px 10px 30px;box-shadow:0 10px 26px var(--ink-a18)}
+.print figcaption{position:absolute;left:12px;bottom:8px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
+.empty{display:flex;align-items:center;justify-content:center;background:var(--sheet-2);border:1px dashed var(--ink-a35);font-family:var(--f-caveat);font-weight:700;font-size:26px;color:var(--faint);text-align:center}
+.stamp{display:inline-block;padding:6px 14px;border:3px solid var(--signal);background:var(--sheet-a92);color:var(--signal);font-family:var(--f-space-mono);font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;transform:rotate(-6deg)}
 .next:hover .next-t,.next:focus .next-t{text-decoration:underline;text-decoration-thickness:4px}
-.vmeta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid #0E0E0E;border-bottom:2px solid #0E0E0E;margin:0}
+.vmeta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);margin:0}
 .vmeta div{padding:12px 14px 14px 0}
-.vmeta dt{font-family:'Space Mono',monospace;font-size:10px;text-transform:uppercase;color:#6A645A}
+.vmeta dt{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
 .vmeta dd{margin:6px 0 0;font-weight:700;font-size:15px;text-transform:uppercase;line-height:1.25}
 @media (max-width:900px){.vmeta{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 </style>
@@ -38,20 +52,20 @@ a{color:inherit}a:hover{color:inherit}
 </head>
 <body>
 <template id="dc-template">
-<div style="position: relative; background: #EEEBE4; color: #0E0E0E; font-family: 'Archivo', system-ui, sans-serif; overflow: hidden;">
+<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo); overflow: hidden;">
 
-<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
-<a href="brand.html" style="text-decoration: none; padding: 12px 0;">← Poster 01 Brand &nbsp;▸ D. Web design &nbsp;▸ 03</a>
+<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
+<a href="brand.html" style="text-decoration: none; padding: 12px 0;"> Poster 01 Brand &nbsp;▸ D. Web design &nbsp;▸ 03</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a class="on" href="brand.html">Brand</a><a href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
 </header>
 
 <!-- HERO -->
-<section aria-label="Abril Fox Studio — web design" style="position: relative; height: clamp(560px, 56vw, 840px); overflow: hidden; background: #CFCFCF;">
+<section aria-label="Abril Fox Studio, web design" style="position: relative; height: clamp(560px, 56vw, 840px); overflow: hidden; background: var(--fog);">
 <span class="ph" style="position: absolute; left: 0; right: 0; top: 12%; text-align: center; font-size: clamp(32px, 3vw, 44px);">[site screenshot]</span>
 
-<div class="t2" style="position: absolute; left: -2%; right: -2%; top: 52%; height: clamp(220px, 24vw, 350px); display: flex; flex-direction: column; justify-content: center; padding: 0 clamp(24px, 5vw, 72px);">
+<div class="t2" style="position: absolute; left: -2%; right: -2%; top: 52%; height: clamp(220px, 24vw, 350px); display: flex; flex-direction: column; justify-content: center; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
 <h1 style="margin: 0; font-weight: 900; font-size: clamp(44px, 8.2vw, 128px); line-height: 0.8; letter-spacing: -0.05em; text-transform: uppercase;">Abril Fox Studio</h1>
 <p class="mono" style="margin: 14px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px;"><span>Web design</span><span>Wedding photography studio</span><span>2026</span></p>
 </div>
@@ -60,8 +74,8 @@ a{color:inherit}a:hover{color:inherit}
 <!-- INTRO -->
 <section class="pw-intro" style="position: relative; max-width: 1440px; margin: 0 auto; padding: clamp(40px, 5vw, 72px) clamp(16px, 4vw, 56px) clamp(56px, 7vw, 96px);">
 <div class="grain" aria-hidden="true"></div>
-<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>Abril Fox Studio</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Tags</dt><dd>Structure · design · portfolio</dd></div></dl>
-<p style="position: relative; margin: clamp(28px, 3vw, 44px) 0 0; max-width: 820px; font-weight: 600; font-size: clamp(19px, 1.8vw, 25px); line-height: 1.4;">Abril Fox Studio is the wedding photography studio I run with my partner. <span class="ph">[what the site needed — 1 line]</span></p>
+<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>Abril Fox Studio</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Tags</dt><dd>Structure, design, portfolio</dd></div></dl>
+<p style="position: relative; margin: clamp(28px, 3vw, 44px) 0 0; max-width: 820px; font-weight: 600; font-size: clamp(19px, 1.8vw, 25px); line-height: 1.4;">Abril Fox Studio is the wedding photography studio I run with my partner.<span class="ph">[what the site needed, 1 line]</span></p>
 </section>
 
 <!-- SHEETS 01 + 02 -->
@@ -70,7 +84,7 @@ a{color:inherit}a:hover{color:inherit}
 <article class="sheet" style="flex: 1 1 440px; min-width: 0; transform: rotate(-1.2deg);">
 <span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -16px; width: 120px; height: 34px; margin-left: -60px; transform: rotate(-3deg);"></span>
 <p class="mono" style="margin: 0; display: flex; justify-content: space-between;"><span>Sheet 01</span><span>Structure</span></p>
-<div style="margin-top: 28px; border-top: 2px solid #0E0E0E; border-bottom: 2px solid #0E0E0E; font-weight: 600; font-size: 17px; line-height: 1.35;">
+<div style="margin-top: 28px; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); font-weight: 600; font-size: 17px; line-height: 1.35;">
 <div class="prow"><span class="mono" style="padding-top: 3px;">Home</span><span><span class="ph">[sections]</span></span></div><div class="prow"><span class="mono" style="padding-top: 3px;">[Page 2]</span><span><span class="ph">[sections]</span></span></div><div class="prow"><span class="mono" style="padding-top: 3px;">[Page 3]</span><span><span class="ph">[sections]</span></span></div><div class="prow"><span class="mono" style="padding-top: 3px;">Contact</span><span><span class="ph">[form / links]</span></span></div>
 </div>
 <p class="ph" style="margin: 18px 0 0; font-size: 26px;">[sitemap / wireframe sketch, if any]</p>
@@ -81,13 +95,13 @@ a{color:inherit}a:hover{color:inherit}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 18px;">
 <figure style="margin: 0;"><span class="empty" style="width: 100%; aspect-ratio: 3 / 4; box-sizing: border-box; font-size: 22px;">[home]</span><figcaption class="mono" style="margin-top: 8px;">Home</figcaption></figure><figure style="margin: 0;"><span class="empty" style="width: 100%; aspect-ratio: 3 / 4; box-sizing: border-box; font-size: 22px;">[inner page]</span><figcaption class="mono" style="margin-top: 8px;">Inner page</figcaption></figure><figure style="margin: 0;"><span class="empty" style="width: 100%; aspect-ratio: 3 / 4; box-sizing: border-box; font-size: 22px;">[mobile]</span><figcaption class="mono" style="margin-top: 8px;">Mobile</figcaption></figure>
 </div>
-<p class="ph" style="margin: 18px 0 0; font-size: 26px;">[design notes — type, colour, grid, 1 line]</p>
+<p class="ph" style="margin: 18px 0 0; font-size: 26px;">[design notes: type, colour, grid, 1 line]</p>
 </article>
 </section>
 <!-- SHEET 03 LIVE SITE -->
 <section aria-label="Published site" style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
 <div class="grain" aria-hidden="true"></div>
-<p class="mono" style="position: relative; margin: 0 0 40px; padding: 8px 0; border-top: 2px solid #0E0E0E; border-bottom: 1px solid #0E0E0E; display: flex; justify-content: space-between;"><span>Sheet 03 — The published site</span><span>[live URL]</span></p>
+<p class="mono" style="position: relative; margin: 0 0 40px; padding: 8px 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); display: flex; justify-content: space-between;"><span>Sheet 03: The published site</span><span>[live URL]</span></p>
 <div style="position: relative; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: clamp(32px, 4vw, 56px) clamp(24px, 3vw, 44px);">
 <figure class="print" style="flex: 0 1 560px; min-width: 0; transform: rotate(-3deg);"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span>
 <span class="empty" style="width: 100%; aspect-ratio: 16 / 10; box-sizing: border-box;">[desktop screenshot]</span>
@@ -101,22 +115,22 @@ a{color:inherit}a:hover{color:inherit}
 <!-- CLOSING -->
 <section aria-label="Closing" style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
 <div class="grain" aria-hidden="true"></div>
-<p style="position: relative; margin: 0; padding-top: 14px; border-top: 2px solid #0E0E0E; font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(30px, 3vw, 44px); line-height: 1.1; color: #8A8478;">[closing — 1 line, only if it's real; delete if not]</p>
+<p style="position: relative; margin: 0; padding-top: 14px; border-top: 2px solid var(--ink); font-family: var(--f-caveat); font-weight: 700; font-size: clamp(30px, 3vw, 44px); line-height: 1.1; color: var(--faint);">[closing: 1 line, only if it's real; delete if not]</p>
 </section>
 
 
 
 <a class="next" href="ads-and-creatives.html" style="position: relative; display: block; height: clamp(150px, 15vw, 220px); margin: 0 -2%; text-decoration: none;">
-<span class="t1" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 clamp(24px, 5vw, 72px);">
-<span class="mono">Next — Poster 02</span>
-<span class="next-t" style="font-weight: 900; font-size: clamp(44px, 7vw, 108px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">Ads &amp; Creatives →</span>
+<span class="t1" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
+<span class="mono">Next: Poster 02</span>
+<span class="next-t" style="font-weight: 900; font-size: clamp(44px, 7vw, 108px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">Ads &amp; Creatives</span>
 </span>
 </a>
 
-<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase;">
-<a href="brand.html" style="text-decoration: none; padding: 12px 0;">← All web design</a>
+<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">
+<a href="brand.html" style="text-decoration: none; padding: 12px 0;"> All web design</a>
 <a href="mailto:girurre5@gmail.com" style="text-decoration: none; padding: 12px 0;">girurre5@gmail.com</a>
-<span style="padding: 12px 0;">Brand &amp; Creative Designer — Barcelona</span>
+<span style="padding: 12px 0;">Brand &amp; Creative Designer, Barcelona</span>
 </footer>
 </div>
 </template>

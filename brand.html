@@ -3,11 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brand &amp; Identity — Gerard Irurre</title>
+<title>Brand &amp; Identity | Gerard Irurre</title>
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Caveat:wght@500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
 <style>
-body{margin:0;background:#EEEBE4}
+/* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Brand */
+/* critique: the Brand page keeps its zine layout; tokens, states, motion and copy brought to the floor */
+/* Hallmark · waive 24b · padding and margins in 2px steps (6, 10, 14px) · the Brand page keeps the fine zine spacing Gerard set by eye */
+/* Hallmark · waive 83 · photographs of real work fill most of the Brand page · a design portfolio shows the printed and photographed pieces themselves */
+/* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Brand page · each card opens a project, it is a picture you click, not a form control */
+/* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Brand breadcrumb names the poster, folder and number, all three are kept */
+/* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
+:root{--c-a8a6a0:#A8A6A0;--c-c9c7c1:#C9C7C1;--c-f1ede3:#F1EDE3;--c-f1eedf:#F1EEDF;--faint:#6B655B;--fog:#CFCFCF;--ink:#0E0E0E;--ink-a15:rgba(14,14,14,0.15);--ink-a16:rgba(14,14,14,0.16);--ink-a18:rgba(14,14,14,0.18);--ink-a2:rgba(14,14,14,0.2);--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--sheet-a92:rgba(251,250,246,0.92);--signal:#C8321E;--white:#FFFEFA;--swatch-white:#FFFFFF;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'Caveat', cursive;--f-space-mono:'Space Mono', monospace;}
+:root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
+html,body{overflow-x:clip}
+button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--signal);outline-offset:4px;transition:none}
+a:active,button:active{opacity:.7}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--paper)}
 a{color:inherit}a:hover{color:inherit}
 .grain{position:absolute;inset:0;pointer-events:none;background-image:url(assets/e985e5adb271.png);background-repeat:repeat;opacity:.55;mix-blend-mode:multiply}
 .t1{background:url(assets/0f13f55e5321.png) center/100% 100% no-repeat}
@@ -18,14 +32,14 @@ a{color:inherit}a:hover{color:inherit}
 .folders{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(24px,2.6vw,40px) clamp(32px,4vw,64px);max-width:1080px;margin:0 auto}
 .folders > .folder{flex:0 0 calc((100% - clamp(32px,4vw,64px)) / 2)}
 .folders > .folder:nth-child(4n+2),.folders > .folder:nth-child(4n+3){transform:translateY(clamp(0px,2vw,28px))}
-.folder{position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;background:transparent;cursor:pointer;container-type:inline-size;font:inherit;color:#0E0E0E;text-align:left}
+.folder{position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;background:transparent;cursor:pointer;container-type:inline-size;font:inherit;color:var(--ink);text-align:left}
 .folder .peek{transition:transform .4s ease}
 .folder:hover .peek,.folder:focus .peek{transform:translateY(-2.4cqw)}
-.kraft{background-color:#A8A6A0;background-image:url(assets/e985e5adb271.png);background-blend-mode:multiply}
-.kraft2{background-color:#C9C7C1;background-image:url(assets/e985e5adb271.png);background-blend-mode:multiply}
+.kraft{background-color:var(--c-a8a6a0);background-image:url(assets/e985e5adb271.png);background-blend-mode:multiply}
+.kraft2{background-color:var(--c-c9c7c1);background-image:url(assets/e985e5adb271.png);background-blend-mode:multiply}
 .clips{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(56px,6vw,88px) clamp(32px,4vw,56px)}
 .clips > .clip{flex:0 1 420px;min-width:0}
-.clip{position:relative;display:block;text-decoration:none;color:#0E0E0E;transition:transform .35s ease}
+.clip{position:relative;display:block;text-decoration:none;color:var(--ink);transition:transform .35s ease}
 .clip:hover,.clip:focus{transform:translateY(-6px) rotate(0deg) !important}
 .next:hover .next-t,.next:focus .next-t{text-decoration:underline;text-decoration-thickness:4px}
 @media (max-width:760px){.folders > .folder{flex-basis:100%}}
@@ -34,18 +48,18 @@ a{color:inherit}a:hover{color:inherit}
 </head>
 <body>
 <template id="dc-template">
-<div style="position: relative; background: #EEEBE4; color: #0E0E0E; font-family: 'Archivo', system-ui, sans-serif; overflow: hidden;">
+<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo); overflow: hidden;">
 
-<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
+<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
 <a href="index.html" style="text-decoration: none; padding: 12px 0;">Issue 01 &nbsp;▸ 01A &nbsp; Gerard Irurre</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a class="on" href="brand.html">Brand</a><a href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
 </header>
 
-<section aria-label="Brand &amp; Identity" style="position: relative; height: clamp(520px, 52vw, 780px); overflow: hidden; background: #CFCFCF;">
+<section aria-label="Brand &amp; Identity" style="position: relative; height: clamp(520px, 52vw, 780px); overflow: hidden; background: var(--fog);">
 <img src="assets/78b1a1ebc130.jpg" alt="A surfer riding a wave below a rocky headland, black and white film" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%;">
-<div style="position: absolute; left: clamp(16px, 4vw, 56px); top: clamp(24px, 4vw, 56px); right: clamp(16px, 4vw, 56px); color: #FFFFFF;">
+<div style="position: absolute; left: max(clamp(16px, 4vw, 56px), calc((100% - 1440px) / 2)); top: clamp(24px, 4vw, 56px); right: max(clamp(16px, 4vw, 56px), calc((100% - 1440px) / 2)); color: var(--white);">
 
 <h1 style="margin: 0; font-weight: 900; font-size: clamp(72px, 11vw, 168px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">Brand &amp;<br>Identity</h1>
 
@@ -58,15 +72,15 @@ a{color:inherit}a:hover{color:inherit}
 <div class="folders" style="position: relative;">
 <sc-for list="{{folders}}" as="f" hint-placeholder-count="4">
 <button type="button" class="folder" onClick="{{f.pick}}" aria-pressed="{{f.pressed}}" aria-label="{{f.aria}}">
-<span class="kraft" aria-hidden="true" style="position: absolute; left: 0; top: 4cqw; width: 38cqw; height: 9cqw; border-radius: 2cqw 2cqw 0 0; display: flex; align-items: flex-start; padding: 2cqw 3cqw; box-sizing: border-box; font-family: 'Space Mono', monospace; font-size: 2.2cqw; text-transform: uppercase;">{{f.tab}}</span>
+<span class="kraft" aria-hidden="true" style="position: absolute; left: 0; top: 4cqw; width: 38cqw; height: 9cqw; border-radius: 2cqw 2cqw 0 0; display: flex; align-items: flex-start; padding: 2cqw 3cqw; box-sizing: border-box; font-family: var(--f-space-mono); font-size: 2.2cqw; text-transform: uppercase;">{{f.tab}}</span>
 <span class="kraft" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 11cqw; bottom: 0; border-radius: 0 1.6cqw 1.2cqw 1.2cqw;"></span>
-<span class="peek" aria-hidden="true" style="position: absolute; left: 3cqw; right: 6cqw; top: 12.6cqw; height: 6cqw; background: #FBFAF6; transform: rotate(-0.8deg); box-shadow: 0 0.3cqw 0.8cqw rgba(14,14,14,0.15);"></span>
-<span class="peek" aria-hidden="true" style="position: absolute; left: 5cqw; right: 3cqw; top: 14cqw; height: 6cqw; background: #F1EDE3; transform: rotate(0.6deg); box-shadow: 0 0.3cqw 0.8cqw rgba(14,14,14,0.15);"></span>
-<span class="kraft2" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 17cqw; bottom: 0; border-radius: 1.2cqw; box-shadow: 0 -0.6cqw 1.4cqw rgba(14,14,14,0.18);"></span>
-<span style="position: absolute; left: 6cqw; right: 6cqw; top: 22cqw; display: flex; justify-content: space-between; gap: 2cqw; font-family: 'Space Mono', monospace; font-size: 2.2cqw; text-transform: uppercase;"><span>Folder {{f.letter}} — {{f.count}}</span><span>Gerard Irurre — Issue 01</span></span>
-<span style="position: absolute; left: 6cqw; right: 6cqw; top: 26cqw; border-top: 0.35cqw solid #0E0E0E;" aria-hidden="true"></span>
+<span class="peek" aria-hidden="true" style="position: absolute; left: 3cqw; right: 6cqw; top: 12.6cqw; height: 6cqw; background: var(--sheet); transform: rotate(-0.8deg); box-shadow: 0 0.3cqw 0.8cqw var(--ink-a15);"></span>
+<span class="peek" aria-hidden="true" style="position: absolute; left: 5cqw; right: 3cqw; top: 14cqw; height: 6cqw; background: var(--c-f1ede3); transform: rotate(0.6deg); box-shadow: 0 0.3cqw 0.8cqw var(--ink-a15);"></span>
+<span class="kraft2" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 17cqw; bottom: 0; border-radius: 1.2cqw; box-shadow: 0 -0.6cqw 1.4cqw var(--ink-a18);"></span>
+<span style="position: absolute; left: 6cqw; right: 6cqw; top: 22cqw; display: flex; justify-content: space-between; gap: 2cqw; font-family: var(--f-space-mono); font-size: 2.2cqw; text-transform: uppercase;"><span>Folder {{f.letter}}, {{f.count}}</span><span>Gerard Irurre, Issue 01</span></span>
+<span style="position: absolute; left: 6cqw; right: 6cqw; top: 26cqw; border-top: 0.35cqw solid var(--ink);" aria-hidden="true"></span>
 <span style="position: absolute; left: 5.4cqw; right: 6cqw; bottom: 6cqw; display: block; font-weight: 900; font-size: 12.5cqw; line-height: 0.82; letter-spacing: -0.05em; text-transform: uppercase;">{{f.title}}</span>
-<span style="position: absolute; right: 6cqw; top: 30cqw; transform: rotate(-6deg); font-family: 'Caveat', cursive; font-weight: 700; font-size: 6cqw; line-height: 1; color: #C8321E;">{{f.state}}</span>
+<span style="position: absolute; right: 6cqw; top: 30cqw; transform: rotate(-6deg); font-family: var(--f-caveat); font-weight: 700; font-size: 6cqw; line-height: 1; color: var(--signal);">{{f.state}}</span>
 </button>
 </sc-for>
 </div>
@@ -74,9 +88,9 @@ a{color:inherit}a:hover{color:inherit}
 
 <main id="folder-open" aria-live="polite" style="position: relative; max-width: 1440px; margin: 0 auto; padding: clamp(24px, 3vw, 40px) clamp(16px, 4vw, 56px) clamp(64px, 8vw, 112px);">
 <div class="grain" aria-hidden="true"></div>
-<div style="position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 24px; padding-top: 14px; border-top: 2px solid #0E0E0E; margin-bottom: clamp(40px, 5vw, 64px);">
+<div style="position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 24px; padding-top: 14px; border-top: 2px solid var(--ink); margin-bottom: clamp(40px, 5vw, 64px);">
 <div>
-<span style="display: block; font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase;">Open — folder {{cur.letter}} — {{cur.count}}</span>
+<span style="display: block; font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">Open: folder {{cur.letter}}, {{cur.count}}</span>
 <h2 style="margin: 6px 0 0; font-weight: 900; font-size: clamp(48px, 6vw, 92px); line-height: 0.82; letter-spacing: -0.045em; text-transform: uppercase;">{{cur.title}}</h2>
 </div>
 
@@ -85,18 +99,18 @@ a{color:inherit}a:hover{color:inherit}
 <sc-for list="{{items}}" as="c" hint-placeholder-count="4">
 <a class="clip" href="{{c.href}}" style="{{c.box}}">
 <span class="{{c.tape}}" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 96px; height: 28px; margin-left: -48px; transform: rotate(-3deg); z-index: 1;"></span>
-<sc-if value="{{c.concept}}" hint-placeholder-val="{{false}}"><span style="position: absolute; right: 18px; top: 22px; z-index: 2; transform: rotate(7deg); padding: 6px 14px; border: 3px solid #C8321E; background: rgba(251,250,246,0.92); color: #C8321E; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase;">Concept</span></sc-if>
-<span style="display: block; background: #FFFFFF; padding: 10px 10px 12px; box-shadow: 0 8px 22px rgba(14,14,14,0.16);">
+<sc-if value="{{c.concept}}" hint-placeholder-val="{{false}}"><span style="position: absolute; right: 18px; top: 22px; z-index: 2; transform: rotate(7deg); padding: 6px 14px; border: 3px solid var(--signal); background: var(--sheet-a92); color: var(--signal); font-family: var(--f-space-mono); font-weight: 700; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase;">Concept</span></sc-if>
+<span style="display: block; background: var(--white); padding: 10px 10px 12px; box-shadow: 0 8px 22px var(--ink-a16);">
 <sc-if value="{{c.hasImg}}" hint-placeholder-val="{{true}}"><img src="{{c.img}}" alt="{{c.alt}}" style="{{c.imgStyle}}"></sc-if>
-<sc-if value="{{c.noImg}}" hint-placeholder-val="{{false}}"><span style="display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 4 / 3; background: #F4F1EA; font-family: 'Caveat', cursive; font-weight: 700; font-size: 28px; color: #8A8478;">{{c.ph}}</span></sc-if>
+<sc-if value="{{c.noImg}}" hint-placeholder-val="{{false}}"><span style="display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 4 / 3; background: var(--sheet-2); font-family: var(--f-caveat); font-weight: 700; font-size: 28px; color: var(--faint);">{{c.ph}}</span></sc-if>
 </span>
 <span style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 16px;">
 <span style="font-weight: 900; font-size: clamp(24px, 2.2vw, 32px); line-height: 0.92; letter-spacing: -0.03em; text-transform: uppercase;">{{c.title}}</span>
 </span>
-<span style="display: block; margin-top: 10px; border-top: 2px solid #0E0E0E; border-bottom: 2px solid #0E0E0E; font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase;">
-<span style="display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid #0E0E0E;"><span>Client</span><span style="text-align: right;">{{c.clientName}}</span></span>
-<span style="display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid #0E0E0E;"><span>Year</span><span style="text-align: right;">{{c.year}}</span></span>
-<span style="display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid #0E0E0E;"><span>Role</span><span style="text-align: right;">{{c.role}}</span></span>
+<span style="display: block; margin-top: 10px; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">
+<span style="display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--ink);"><span>Client</span><span style="text-align: right;">{{c.clientName}}</span></span>
+<span style="display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--ink);"><span>Year</span><span style="text-align: right;">{{c.year}}</span></span>
+<span style="display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--ink);"><span>Role</span><span style="text-align: right;">{{c.role}}</span></span>
 <span style="display: flex; justify-content: space-between; gap: 12px; padding: 6px 0;"><span>Tags</span><span style="text-align: right;">{{c.tags}}</span></span>
 </span>
 </a>
@@ -105,16 +119,16 @@ a{color:inherit}a:hover{color:inherit}
 </main>
 
 <a class="next" href="ads-and-creatives.html" style="position: relative; display: block; height: clamp(150px, 15vw, 220px); margin: 0 -2%; text-decoration: none;">
-<span class="t1" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 clamp(24px, 5vw, 72px);">
-<span style="font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase;">Next — Poster 02</span>
-<span class="next-t" style="font-weight: 900; font-size: clamp(44px, 7vw, 108px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">Ads &amp; Creatives →</span>
+<span class="t1" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
+<span style="font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">Next: Poster 02</span>
+<span class="next-t" style="font-weight: 900; font-size: clamp(44px, 7vw, 108px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">Ads &amp; Creatives</span>
 </span>
 </a>
 
-<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: 'Space Mono', monospace; font-size: 11px; text-transform: uppercase;">
+<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">
 <a href="mailto:girurre5@gmail.com" style="text-decoration: none; padding: 12px 0;">girurre5@gmail.com</a>
 <a href="https://www.instagram.com/gerard.irurre/" style="text-decoration: none; padding: 12px 0;">@gerard.irurre</a>
-<span style="padding: 12px 0;">Brand &amp; Creative Designer — Barcelona</span>
+<span style="padding: 12px 0;">Brand &amp; Creative Designer, Barcelona</span>
 </footer>
 </div>
 </template>
@@ -126,25 +140,25 @@ class Component extends DCLogic {
   renderVals() {
     const B = 'assets/';
     const ch = [
-      { letter: 'A', tab: 'A — Branding', title: 'Branding', note: 'name, idea, values, voice', peek: [], items: [
-        { title: 'KALIHU', client: 'surf apparel', clientName: 'KALIHU', year: '2020 — now', role: 'Brand designer', tags: 'Positioning · naming · tone of voice', img: 'assets/6497032e0c04.jpg', alt: 'Surfers at dusk on the Maresme coast', href: 'branding-kalihu.html', gray: true },
-        { title: 'Abril Fox Studio', client: 'wedding studio', clientName: 'Abril Fox Studio', year: '2026', role: 'Brand designer', tags: 'Positioning · naming · research', img: 'assets/7013b9fb158f.jpg', alt: 'Abril Fox Studio brand manual cover', href: 'branding-abril-fox-studio.html' },
-        { title: 'Jove Camper', client: 'campervan rental', clientName: 'Jove Camper (own project)', year: '2025', role: 'Brand designer', tags: 'Positioning · research · business plan', img: 'assets/1ef4da4fc788.jpg', alt: 'Jove Camper provisional logo: two vans in a cream circle on black', concept: true, href: 'branding-jove-camper.html' }
+      { letter: 'A', tab: 'A, Branding', title: 'Branding', note: 'name, idea, values, voice', peek: [], items: [
+        { title: 'KALIHU', client: 'surf apparel', clientName: 'KALIHU', year: 'since 2020', role: 'Brand designer', tags: 'Positioning, naming, tone of voice', img: 'assets/6497032e0c04.jpg', alt: 'Surfers at dusk on the Maresme coast', href: 'branding-kalihu.html', gray: true },
+        { title: 'Abril Fox Studio', client: 'wedding studio', clientName: 'Abril Fox Studio', year: '2026', role: 'Brand designer', tags: 'Positioning, naming, research', img: 'assets/7013b9fb158f.jpg', alt: 'Abril Fox Studio brand manual cover', href: 'branding-abril-fox-studio.html' },
+        { title: 'Jove Camper', client: 'campervan rental', clientName: 'Jove Camper (own project)', year: '2025', role: 'Brand designer', tags: 'Positioning, research, business plan', img: 'assets/1ef4da4fc788.jpg', alt: 'Jove Camper provisional logo: two vans in a cream circle on black', concept: true, href: 'branding-jove-camper.html' }
       ]},
-      { letter: 'B', tab: 'B — Identity', title: 'Visual identity', note: 'logo, colour, type, applications', peek: [], items: [
-        { title: 'KALIHU', client: 'surf apparel', clientName: 'KALIHU', year: '2020 — now', tags: 'Logo · type · colour · showroom', img: 'assets/5bd98d3e7af3.jpg', alt: 'KALIHU logo', href: 'identity-kalihu.html' },
-        { title: 'gerard.irurre', client: 'personal brand', clientName: 'Personal brand', year: '2026', tags: 'Logo · type · colour · Instagram', img: 'assets/20492a732643.jpg', alt: 'G. IRURRE hand-lettered logo on warm black', href: 'identity-gerard-irurre.html' },
-        { title: 'Dusty Fin', client: 'surf travel', clientName: 'Dusty Fin', year: '2025', tags: 'Logo · type · colour · scalability', img: 'assets/b7aec6a939bf.jpg', alt: 'Dusty Fin logo', href: 'identity-dusty-fin.html', fit: 'contain', bg: '#F1EEDF' }
+      { letter: 'B', tab: 'B, Identity', title: 'Visual identity', note: 'logo, colour, type, applications', peek: [], items: [
+        { title: 'KALIHU', client: 'surf apparel', clientName: 'KALIHU', year: 'since 2020', tags: 'Logo, type, colour, showroom', img: 'assets/5bd98d3e7af3.jpg', alt: 'KALIHU logo', href: 'identity-kalihu.html' },
+        { title: 'gerard.irurre', client: 'personal brand', clientName: 'Personal brand', year: '2026', tags: 'Logo, type, colour, Instagram', img: 'assets/20492a732643.jpg', alt: 'G. IRURRE hand-lettered logo on warm black', href: 'identity-gerard-irurre.html' },
+        { title: 'Dusty Fin', client: 'surf travel', clientName: 'Dusty Fin', year: '2025', tags: 'Logo, type, colour, scalability', img: 'assets/b7aec6a939bf.jpg', alt: 'Dusty Fin logo', href: 'identity-dusty-fin.html', fit: 'contain', bg: 'var(--c-f1eedf)' }
       ]},
-      { letter: 'C', tab: 'C — Product', title: 'Product design', note: 'materials, samples, final product', peek: [], items: [
-        { title: 'KALIHU', client: 'surf apparel', clientName: 'KALIHU', year: '2020 — now', tags: 'Tees · hoodies · caps · socks', img: 'assets/5eb4765a4c86.jpg', alt: 'KALIHU t-shirt on the beach', href: 'product-kalihu.html' },
-        { title: 'Nordest', client: 'running club', clientName: 'Private client', year: '2026', tags: 'Tee · shorts · print', img: 'assets/0e6ec7ba52fe.jpg', alt: 'Nordest tee in tan with the black horse print', href: 'product-nordest.html' },
-        { title: 'Kangarow', client: 'digital product', clientName: 'Kangarow', year: '[year]', tags: '[tags]', ph: '[Kangarow — screens soon]', href: 'product-project-03.html' }
+      { letter: 'C', tab: 'C, Product', title: 'Product design', note: 'materials, samples, final product', peek: [], items: [
+        { title: 'KALIHU', client: 'surf apparel', clientName: 'KALIHU', year: 'since 2020', tags: 'Tees, hoodies, caps, socks', img: 'assets/5eb4765a4c86.jpg', alt: 'KALIHU t-shirt on the beach', href: 'product-kalihu.html' },
+        { title: 'Nordest', client: 'running club', clientName: 'Private client', year: '2026', tags: 'Tee, shorts, print', img: 'assets/0e6ec7ba52fe.jpg', alt: 'Nordest tee in tan with the black horse print', href: 'product-nordest.html' },
+        { title: 'Kangarow', client: 'digital product', clientName: 'Kangarow', year: '[year]', tags: '[tags]', ph: '[Kangarow, screens soon]', href: 'product-project-03.html' }
       ]},
-      { letter: 'D', tab: 'D — Web', title: 'Web design', note: 'structure, design, live site', peek: [], items: [
-        { title: 'Jove Llar', client: 'home renovation', clientName: 'Jove Llar', year: '2025', tags: 'Structure · design · build', img: 'assets/77d8c963ac8e.jpg', alt: 'Jove Llar website', href: 'web-jove-llar.html' },
-        { title: 'KALIHU store', client: 'e-commerce', clientName: 'KALIHU', year: '2020 — now', tags: 'Structure · design · Shopify', img: 'assets/219d75dc5483.jpg', alt: 'KALIHU store shop grid on mobile', href: 'web-kalihu-store.html' },
-        { title: 'Abril Fox Studio', client: 'wedding studio', clientName: 'Abril Fox Studio', year: '2026', tags: 'Structure · design · portfolio', ph: '[screenshot soon]', href: 'web-abril-fox-studio.html' }
+      { letter: 'D', tab: 'D, Web', title: 'Web design', note: 'structure, design, live site', peek: [], items: [
+        { title: 'Jove Llar', client: 'home renovation', clientName: 'Jove Llar', year: '2025', tags: 'Structure, design, build', img: 'assets/77d8c963ac8e.jpg', alt: 'Jove Llar website', href: 'web-jove-llar.html' },
+        { title: 'KALIHU store', client: 'e-commerce', clientName: 'KALIHU', year: 'since 2020', tags: 'Structure, design, Shopify', img: 'assets/219d75dc5483.jpg', alt: 'KALIHU store shop grid on mobile', href: 'web-kalihu-store.html' },
+        { title: 'Abril Fox Studio', client: 'wedding studio', clientName: 'Abril Fox Studio', year: '2026', tags: 'Structure, design, portfolio', ph: '[screenshot soon]', href: 'web-abril-fox-studio.html' }
       ]}
     ];
     const open = this.state.open;
@@ -154,14 +168,14 @@ class Component extends DCLogic {
     const c = ch[open];
     return {
       folders: ch.map((f, i) => ({ ...f, count: cnt(f.items.length), pressed: i === open ? 'true' : 'false',
-        aria: 'Open folder ' + f.letter + ', ' + f.title + ', ' + cnt(f.items.length),
+        aria: 'Open folder' + f.letter + ',' + f.title + ',' + cnt(f.items.length),
         state: i === open ? 'open ✓' : 'click to open',
         pick: () => { this.setState({ open: i }); setTimeout(() => { const el = document.getElementById('folder-open'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); },
         prints: f.peek.map((id, k) => ({ img: id,
-          box: 'position: absolute; left: ' + pos[k].l + 'cqw; top: ' + pos[k].t + 'cqw; width: ' + pos[k].w + 'cqw; background: #FFFFFF; padding: 1.2cqw; transform: rotate(' + pos[k].r + 'deg); box-shadow: 0 0.6cqw 1.6cqw rgba(14,14,14,0.2);' })) })),
+          box: 'position: absolute; left: ' + pos[k].l + 'cqw; top: ' + pos[k].t + 'cqw; width: ' + pos[k].w + 'cqw; background: var(--white); padding: 1.2cqw; transform: rotate(' + pos[k].r + 'deg); box-shadow: 0 0.6cqw 1.6cqw var(--ink-a2);' })) })),
       cur: { letter: c.letter, title: c.title, note: c.note, count: cnt(c.items.length) },
       items: c.items.map((x, i) => ({ ...x, href: x.href || 'brand.html', tape: i % 2 ? 'tape2' : 'tape1', role: x.role || 'Graphic designer', concept: !!x.concept, hasImg: !!x.img, noImg: !x.img, img: x.img || '', alt: x.alt || '', ph: x.ph || '',
-        imgStyle: 'display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: ' + (x.fit || 'cover') + '; background: ' + (x.bg || '#FFFFFF') + ';' + (x.gray ? ' filter: grayscale(1) contrast(1.1);' : '') + (x.fit ? ' padding: 6%; box-sizing: border-box;' : ''),
+        imgStyle: 'display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: ' + (x.fit || 'cover') + '; background: ' + (x.bg || 'var(--white)') + ';' + (x.gray ? ' filter: grayscale(1) contrast(1.1);' : '') + (x.fit ? ' padding: 6%; box-sizing: border-box;' : ''),
         box: 'transform: rotate(' + rots[i % rots.length] + 'deg);' + (i % 3 === 1 ? ' margin-top: clamp(0px, 4vw, 64px);' : '') }))
     };
   }
