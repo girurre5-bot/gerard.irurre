@@ -112,7 +112,7 @@ a{color:inherit}a:hover{color:inherit}
 </div>
 </section>
 <section class="pw" style="position: relative; padding-top: clamp(40px, 5vw, 72px);">
-<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>KALIHU (own brand)</dd></div><div><dt>Year</dt><dd>since 2020</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Pieces</dt><dd>Tee, pants, boardshorts, cap, beanie, socks</dd></div></dl>
+<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>KALIHU (own brand)</dd></div><div><dt>Year</dt><dd>since 2020</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Pieces</dt><dd>Tee, hoodie, boardshorts, cap, beanie, socks</dd></div></dl>
 <p style="position: relative; margin: clamp(28px, 3vw, 44px) 0 0; max-width: 820px; font-weight: 600; font-size: clamp(19px, 1.8vw, 25px); line-height: 1.4;">The KALIHU range: six pieces for the beach, the skatepark and the road trip.<span style="font-family: var(--f-caveat); font-weight: 700; font-size: 22px; color: var(--faint);">[1 line: the idea behind the collection]</span></p>
 </section>
 
@@ -197,10 +197,19 @@ class Component extends DCLogic {
     const P = [
       { name: 'Tee', img: 'assets/5eb4765a4c86.jpg', alt: 'KALIHU t-shirt on the beach',
         rows: [
-          { title: 'Classic logo', l: 'assets/8b6ec03416aa.png', lAlt: 'Classic logo tee, front: small octagon logo on the chest', lTag: 'Front', r: 'assets/1ae895af9f17.png', rAlt: 'Classic logo tee, back: large KALIHU Surf Community octagon', rTag: 'Back' },
+          { title: 'KALIHU face t-shirt', l: 'assets/3c793d0a5533.png', lAlt: 'KALIHU face tee, front: KALIHU wordmark on the chest', lTag: 'Front', r: 'assets/4091bd067fab.png', rAlt: 'KALIHU face tee, back: large hand-drawn face', rTag: 'Back' },
+          { title: 'Classic logo grey t-shirt', l: 'assets/02e6bf1801ca.png', lAlt: 'Classic logo grey tee, front: small octagon logo on the chest', lTag: 'Front', r: 'assets/cba4b67762e1.png', rAlt: 'Classic logo grey tee, back: large KALIHU Surf Community octagon', rTag: 'Back' },
+          { title: 'Basic logo t-shirt', l: 'assets/08399fa35bcc.png', lAlt: 'Basic logo black tee: white K symbol and KALIHU on the chest', lTag: 'Black', r: 'assets/fcbb12b6fdb4.png', rAlt: 'Basic logo white tee: black K symbol and KALIHU on the chest', rTag: 'White' },
           { after: true, title: 'Sweet square, second tee', l: 'assets/3c21b91f1746.png', lAlt: 'Sweet square tee, front: outlined KALIHU on the chest', lTag: 'Front', r: 'assets/3b27de57b0f4.png', rAlt: 'Sweet square tee, back: the K and vertical KALIHU in a square, Community of Maresme surfers', rTag: 'Back' }
         ] },
-      { name: 'Pants' },
+      { name: 'Hoodie', img: 'assets/d4e55b6501ba.png', alt: 'Classic logo black hoodie, back: large KALIHU Surf Community octagon',
+        rows: [
+          { title: 'Classic logo black hoodie', l: 'assets/38b457686979.png', lAlt: 'Classic logo black hoodie, front: small octagon logo on the chest', lTag: 'Front', r: 'assets/d4e55b6501ba.png', rAlt: 'Classic logo black hoodie, back: large KALIHU Surf Community octagon', rTag: 'Back' },
+          { title: 'Radical logo black hoodie', l: 'assets/ecb8a110fd71.png', lAlt: 'Radical logo black hoodie, front: small hand-drawn KALIHU octagon on the chest', lTag: 'Front', r: 'assets/ecd53c318051.png', rAlt: 'Radical logo black hoodie, back: large hand-drawn KALIHU in a bold octagon', rTag: 'Back' },
+          { title: 'Six letter white hoodie', l: 'assets/4d995bade1c0.png', lAlt: 'Six letter white hoodie, front: KALIHU on the chest', lTag: 'Front', r: 'assets/6f2cc6ef5ad5.png', rAlt: 'Six letter white hoodie, back: large KALIHU across the shoulders', rTag: 'Back' },
+          { title: 'Surfboard black hoodie', l: 'assets/b45077c58270.png', lAlt: 'Surfboard black hoodie, front: KALIHU on the chest', lTag: 'Front', r: 'assets/62d759e62466.png', rAlt: 'Surfboard black hoodie, back: KALIHU, Med. 2020, a surfboard and Surf Community', rTag: 'Back' },
+          { title: 'Sweet square grey hoodie', l: 'assets/66c9f1dd337a.png', lAlt: 'Sweet square grey hoodie, front: outlined KALIHU on the chest', lTag: 'Front', r: 'assets/35303c64bbd0.png', rAlt: 'Sweet square grey hoodie, back: the K and vertical KALIHU in a square, Community of Maresme surfers', rTag: 'Back' }
+        ] },
       { name: 'Boardshorts' },
       { name: 'Cap', img: 'assets/63561c77bd31.jpg', alt: 'KALIHU trucker cap on a coconut', life: 'assets/63561c77bd31.jpg' },
       { name: 'Beanie' },
