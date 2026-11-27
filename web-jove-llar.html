@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jove Llar | Web design | Gerard Irurre</title>
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Caveat:wght@500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Caveat:wght@500;700&amp;family=Space+Mono:wght@400;700&amp;family=Manrope:wght@500;600;700&amp;display=swap">
 <style>
 /* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Web JoveLlar */
 /* critique: the Web JoveLlar page keeps its zine layout; tokens, states, motion and copy brought to the floor */
@@ -14,7 +14,7 @@
 /* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Web JoveLlar page · each card opens a project, it is a picture you click, not a form control */
 /* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Web JoveLlar breadcrumb names the poster, folder and number, all three are kept */
 /* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
-:root{--faint:#6B655B;--ink:#0E0E0E;--ink-a16:rgba(14,14,14,.16);--ink-a18:rgba(14,14,14,.18);--ink-a35:rgba(14,14,14,.35);--ink-a55:rgba(14,14,14,.55);--muted:#6A645A;--night:#2A2A2A;--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--sheet-a92:rgba(251,250,246,.92);--signal:#C8321E;--white:#FFFEFA;--swatch-white:#FFFFFF;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'Caveat', cursive;--f-space-mono:'Space Mono', monospace;}
+:root{--faint:#6B655B;--ink:#0E0E0E;--ink-a16:rgba(14,14,14,.16);--ink-a18:rgba(14,14,14,.18);--ink-a35:rgba(14,14,14,.35);--ink-a55:rgba(14,14,14,.55);--muted:#6A645A;--night:#2A2A2A;--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--sheet-a92:rgba(251,250,246,.92);--signal:#C8321E;--white:#FFFEFA;--swatch-white:#FFFFFF;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'Caveat', cursive;--f-space-mono:'Space Mono', monospace;--cream:#F1F1EF;--ivory:#FFFFFF;--film:#0E0E0E;--f-cormorant:'Manrope', system-ui, sans-serif;--ink-a07:rgba(14,14,14,.07);--ink-a25:rgba(14,14,14,.25);}
 :root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
 html,body{overflow-x:clip}
 button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
@@ -46,6 +46,24 @@ a{color:inherit}a:hover{color:inherit}
 .vmeta div{padding:12px 14px 14px 0}
 .vmeta dt{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
 .vmeta dd{margin:6px 0 0;font-weight:700;font-size:15px;text-transform:uppercase;line-height:1.25}
+.af{font-family:var(--f-cormorant);font-weight:500}
+.sh-in{background:var(--cream);padding:clamp(16px,2vw,24px);border:1px solid var(--ink-a25)}
+.tree{list-style:none;margin:0;padding:0;font-family:var(--f-space-mono);font-size:13px;line-height:1.9}
+.tree ul{list-style:none;margin:0;padding:0 0 0 22px;border-left:1px solid var(--ink-a35)}
+.tree li::before{content:'';display:inline-block;width:12px;border-top:1px solid var(--ink-a35);vertical-align:middle;margin-right:8px}
+.flow{list-style:none;margin:0;padding:0;counter-reset:f}
+.flow li{position:relative;padding:12px 0 12px 46px;border-top:1px solid var(--ink-a25)}
+.flow li:first-child{border-top:0}
+.flow li::before{counter-increment:f;content:counter(f);position:absolute;left:0;top:10px;width:30px;height:30px;border:1px solid var(--ink);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--f-cormorant);font-size:18px}
+.flow li+li::after{content:'↓';position:absolute;left:11px;top:-14px;font-size:14px;background:var(--cream);color:var(--muted)}
+.flow b{display:block;font-family:var(--f-cormorant);font-weight:500;font-size:24px;line-height:1.05}
+.flow span{font-size:14px;color:var(--muted)}
+.wf{display:grid;gap:6px;background:var(--ivory);border:1px solid var(--ink-a25);padding:10px}
+.wf i{display:block;background:var(--ink-a07);border:1px solid var(--ink-a25)}
+.uic{background:var(--ivory);border:1px solid var(--ink-a25);padding:12px 14px}
+.sw{display:flex;gap:10px;align-items:center;font-size:14px}
+.sw i{width:34px;height:34px;border:1px solid var(--ink-a25);flex:none}
+@media (max-width:760px){.two{grid-template-columns:minmax(0,1fr)!important}}
 @media (max-width:900px){.vmeta{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 </style>
 <style>html:not(.dc-ready) #dc-root{visibility:hidden}</style>
@@ -74,48 +92,84 @@ a{color:inherit}a:hover{color:inherit}
 <!-- INTRO -->
 <section class="pw-intro" style="position: relative; max-width: 1440px; margin: 0 auto; padding: clamp(40px, 5vw, 72px) clamp(16px, 4vw, 56px) clamp(56px, 7vw, 96px);">
 <div class="grain" aria-hidden="true"></div>
-<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>Jove Llar</dd></div><div><dt>Year</dt><dd>2025</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Tags</dt><dd>Structure, design, build</dd></div></dl>
-<p style="position: relative; margin: clamp(28px, 3vw, 44px) 0 0; max-width: 820px; font-weight: 600; font-size: clamp(19px, 1.8vw, 25px); line-height: 1.4;">Jove Llar is a home renovation company.<span class="ph">[what the site needed to do, 1 line]</span></p>
+<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>Jove Llar</dd></div><div><dt>Year</dt><dd>2025</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Tags</dt><dd>Services site, renovation, local, mobile</dd></div></dl>
 </section>
 
-<!-- SHEETS 01 + 02 -->
+<!-- BRIEF / CONCEPT -->
+<section style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink);">
+<div style="padding: 20px clamp(0px, 2vw, 32px) 28px 0;">
+<p class="mono" style="margin: 0 0 12px;">02: Brief</p>
+<p style="margin: 0; font-weight: 900; font-size: clamp(26px, 2.6vw, 40px); line-height: 0.98; letter-spacing: -0.03em; text-transform: uppercase;">A site that makes a renovation feel easy to start.</p>
+<p style="margin: 16px 0 0; font-weight: 600; font-size: 17px; line-height: 1.45; max-width: 52ch;">Jove Llar renovates homes. The site had to show what they do and the jobs they’ve finished, in Catalan, and make asking for a quote one step away: a message, a call or WhatsApp.</p>
+</div>
+<div style="padding: 20px 0 28px clamp(0px, 2vw, 32px);">
+<p class="mono" style="margin: 0 0 12px;">03: Concept</p>
+<p style="margin: 0; font-weight: 900; font-size: clamp(26px, 2.6vw, 40px); line-height: 0.98; letter-spacing: -0.03em; text-transform: uppercase;">Clean, calm, trustworthy.</p>
+<p style="margin: 16px 0 0; font-weight: 600; font-size: 17px; line-height: 1.45; max-width: 52ch;">Lots of white, a clean sans, and real photos of finished bathrooms and kitchens doing the selling. Service cards sit on top of the photos, and the WhatsApp button follows you down the page.</p>
+</div>
+</div>
+</section>
+<!-- SHEETS 04 + 05 -->
 <section style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px); display: flex; flex-wrap: wrap; gap: 64px clamp(32px, 4vw, 64px); align-items: flex-start;">
 <div class="grain" aria-hidden="true"></div>
-<article class="sheet" style="flex: 1 1 440px; min-width: 0; transform: rotate(-1.2deg);">
-<span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -16px; width: 120px; height: 34px; margin-left: -60px; transform: rotate(-3deg);"></span>
-<p class="mono" style="margin: 0; display: flex; justify-content: space-between;"><span>Sheet 01</span><span>Structure</span></p>
-<div style="margin-top: 28px; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); font-weight: 600; font-size: 17px; line-height: 1.35;">
-<div class="prow"><span class="mono" style="padding-top: 3px;">Home</span><span><span class="ph">[sections]</span></span></div><div class="prow"><span class="mono" style="padding-top: 3px;">Services</span><span><span class="ph">[sections]</span></span></div><div class="prow"><span class="mono" style="padding-top: 3px;">Projects</span><span><span class="ph">[sections]</span></span></div><div class="prow"><span class="mono" style="padding-top: 3px;">Contact</span><span><span class="ph">[form / links]</span></span></div>
+<article class="sheet" style="flex: 1 1 560px; min-width: 0; transform: rotate(-1deg);"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -16px; width: 120px; height: 34px; margin-left: -60px; transform: rotate(-3deg);"></span>
+<p class="mono" style="margin: 0; display: flex; justify-content: space-between;"><span>Sheet 04</span><span>Sitemap &amp; flow</span></p>
+<div class="two" style="margin-top: 24px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 20px;">
+<div>
+<p class="mono" style="margin: 0 0 10px; color: var(--muted);">Site architecture</p>
+<div class="sh-in"><ul class="tree"><li>/ Home</li><li>/serveis<ul><li>Reforma de banys</li><li>Cuines</li><li><span style="color: var(--muted);">[more services]</span></li></ul></li><li>/projectes</li><li>/contacte, quote request</li></ul><p style="margin: 14px 0 0; padding-top: 10px; border-top: 1px dashed var(--ink-a35); font-family: var(--f-space-mono); font-size: 12px; line-height: 1.6;">+ WhatsApp button on every page</p></div>
+<p class="mono" style="margin: 22px 0 8px; color: var(--muted);">Key UX rule</p>
+<p style="margin: 0; font-weight: 600; font-size: 18px; line-height: 1.4;">Show finished work first, then make the next step obvious: one tap to WhatsApp, on every page.</p>
 </div>
-<p class="ph" style="margin: 18px 0 0; font-size: 26px;">[sitemap / wireframe sketch, if any]</p>
+<div>
+<p class="mono" style="margin: 0 0 10px; color: var(--muted);">Primary user flow</p>
+<div class="sh-in"><ol class="flow"><li><b>Home</b><span>Who they are, in one look.</span></li><li><b>Els nostres serveis</b><span>A carousel: one card per service.</span></li><li><b>Projects</b><span>Finished jobs, room by room.</span></li><li><b>Contact</b><span>Quote form, call or WhatsApp.</span></li></ol></div>
+</div>
+</div>
+<p class="hand" style="position: relative; margin: 18px 0 0; font-size: 26px; transform: rotate(-1deg);">one tap to WhatsApp, always</p>
 </article>
-<article class="sheet" style="flex: 1 1 560px; min-width: 0; margin-top: clamp(0px, 5vw, 80px); transform: rotate(1deg);">
-<span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -16px; width: 120px; height: 34px; margin-left: -60px; transform: rotate(3deg);"></span>
-<p class="mono" style="margin: 0 0 28px; display: flex; justify-content: space-between;"><span>Sheet 02</span><span>Design</span></p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 18px;">
-<figure style="margin: 0;"><span class="empty" style="width: 100%; aspect-ratio: 3 / 4; box-sizing: border-box; font-size: 22px;">[home]</span><figcaption class="mono" style="margin-top: 8px;">Home</figcaption></figure><figure style="margin: 0;"><span class="empty" style="width: 100%; aspect-ratio: 3 / 4; box-sizing: border-box; font-size: 22px;">[inner page]</span><figcaption class="mono" style="margin-top: 8px;">Inner page</figcaption></figure><figure style="margin: 0;"><span class="empty" style="width: 100%; aspect-ratio: 3 / 4; box-sizing: border-box; font-size: 22px;">[mobile]</span><figcaption class="mono" style="margin-top: 8px;">Mobile</figcaption></figure>
+<article class="sheet" style="flex: 1 1 560px; min-width: 0; margin-top: clamp(0px, 6vw, 96px); transform: rotate(1.2deg);"><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -16px; width: 120px; height: 34px; margin-left: -60px; transform: rotate(3deg);"></span>
+<p class="mono" style="margin: 0; display: flex; justify-content: space-between;"><span>Sheet 05</span><span>UI system &amp; grid</span></p>
+<div class="two" style="margin-top: 24px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px;">
+<div>
+<p class="mono" style="margin: 0 0 10px; color: var(--muted);">Grid &amp; layout</p>
+<div style="display: grid; grid-template-columns: 1.4fr 1fr 0.55fr; gap: 10px; align-items: end;"><figure style="margin: 0;"><div class="wf" style="grid-template-columns: 1fr;"><i style="height: 18px;"></i><i style="height: 64px; position: relative;"></i></div><figcaption class="mono" style="margin-top: 6px; font-size: 10px;">Services: full-width carousel</figcaption></figure><figure style="margin: 0;"><div class="wf" style="grid-template-columns: 1fr 1fr;"><i style="aspect-ratio: 1;"></i><i style="aspect-ratio: 1;"></i><i style="aspect-ratio: 1;"></i><i style="aspect-ratio: 1;"></i></div><figcaption class="mono" style="margin-top: 6px; font-size: 10px;">Projects grid</figcaption></figure><figure style="margin: 0;"><div class="wf"><i style="height: 26px;"></i><i style="height: 26px;"></i><i style="height: 26px;"></i></div><figcaption class="mono" style="margin-top: 6px; font-size: 10px;">Mobile: one column</figcaption></figure></div>
+<p class="mono" style="margin: 22px 0 10px; color: var(--muted);">Surface &amp; type</p>
+<div style="display: grid; gap: 8px;"><div class="sw"><i style="background: #FFFFFF;"></i><span>Ground: white</span></div><div class="sw"><i style="background: #F1F1EF;"></i><span>Cards: warm light grey over the photos</span></div><div class="sw"><span class="af" style="width: 34px; text-align: center; font-size: 26px; line-height: 1;">Aa</span><span>A clean geometric sans for everything</span></div></div>
 </div>
-<p class="ph" style="margin: 18px 0 0; font-size: 26px;">[design notes: type, colour, grid, 1 line]</p>
+<div>
+<p class="mono" style="margin: 0 0 10px; color: var(--muted);">Components</p>
+<div style="display: grid; gap: 12px;"><div class="uic" style="position: relative; padding: 0; overflow: hidden;"><img src="assets/77d8c963ac8e.jpg" alt="" style="display: block; width: 100%; height: 120px; object-fit: cover; object-position: 30% 60%;"><span style="position: absolute; left: 10px; top: 10px; width: 60%; background: var(--cream); padding: 8px 10px;"><span class="af" style="display: block; font-size: 16px; font-weight: 600;">Reforma de Banys</span><span style="display: inline-block; margin-top: 6px; padding: 3px 12px; border: 1px solid var(--ink); border-radius: 999px; font-size: 11px; font-weight: 600;">Banys</span></span></div><div class="uic" style="display: flex; align-items: center; justify-content: space-between;"><span style="width: 30px; height: 30px; border-radius: 50%; background: var(--ink); color: #fff; display: flex; align-items: center; justify-content: center;">←</span><span class="mono" style="font-size: 10px;">Carousel arrows</span><span style="width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--ink); display: flex; align-items: center; justify-content: center;">→</span></div><div class="uic" style="display: flex; align-items: center; gap: 12px;"><span style="width: 40px; height: 40px; border-radius: 50%; background: #25D366; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800;">✆</span><span style="font-size: 13px; line-height: 1.4;">Floating WhatsApp button, on every page</span></div></div>
+</div>
+</div>
+<p class="hand" style="margin: 20px 0 0; padding-top: 12px; border-top: 1px solid var(--ink); font-size: 26px; line-height: 1.15;">White space and real photos: the work sells itself, the site just gets out of the way.</p>
 </article>
 </section>
-<!-- SHEET 03 LIVE SITE -->
-<section aria-label="Published site" style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
+<!-- SHEET 06 KEY SCREENS -->
+<section aria-label="Key screens and UX" style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
 <div class="grain" aria-hidden="true"></div>
-<p class="mono" style="position: relative; margin: 0 0 40px; padding: 8px 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); display: flex; justify-content: space-between;"><span>Sheet 03: The published site</span><span>[live URL]</span></p>
+<p class="mono" style="position: relative; margin: 0 0 40px; padding: 8px 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); display: flex; justify-content: space-between;"><span>Sheet 06: Key screens &amp; UX</span><span>Services · Contact</span></p>
 <div style="position: relative; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: clamp(32px, 4vw, 56px) clamp(24px, 3vw, 44px);">
-<figure class="print" style="flex: 0 1 560px; min-width: 0; transform: rotate(-3deg);"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span>
-<img src="assets/77d8c963ac8e.jpg" alt="The Jove Llar website" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--white);">
-<figcaption>Desktop</figcaption></figure>
-<figure class="print" style="flex: 0 1 240px; min-width: 0; transform: rotate(2.5deg); margin-top: clamp(0px, 4vw, 64px);"><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span>
-<span class="empty" style="width: 100%; aspect-ratio: 9 / 16; box-sizing: border-box;">[mobile screenshot]</span>
-<figcaption>Mobile</figcaption></figure>
+<figure class="print" style="flex: 1 1 520px; max-width: 640px; min-width: 0; transform: rotate(-1.5deg);"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/77d8c963ac8e.jpg" alt="Services carousel: Reforma de Banys card over a bathroom photo" style="display: block; width: 100%; height: auto;"><figcaption>Els nostres serveis: one card per service</figcaption></figure>
+<figure class="print" style="flex: 1 1 520px; max-width: 640px; min-width: 0; margin-top: clamp(0px, 4vw, 64px); transform: rotate(1.5deg);"><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><span class="empty" style="width: 100%; aspect-ratio: 16 / 10; box-sizing: border-box;">[contact / quote page]</span><figcaption>Contact: quote form, call, WhatsApp</figcaption></figure>
+</div>
+</section>
+<!-- SHEET 07 RESPONSIVE & LIVE -->
+<section aria-label="Responsive and live" style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
+<div class="grain" aria-hidden="true"></div>
+<p class="mono" style="position: relative; margin: 0 0 40px; padding: 8px 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); display: flex; justify-content: space-between;"><span>Sheet 07: Responsive &amp; live</span><span>[live URL]</span></p>
+<div class="ap" style="position: relative; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: clamp(32px, 4vw, 56px) clamp(24px, 3vw, 44px);">
+<figure class="print" style="flex: 1 1 100%; max-width: 900px; min-width: 0; transform: rotate(-1.2deg);"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><span class="empty" style="width: 100%; aspect-ratio: 16 / 10; box-sizing: border-box;">[desktop home]</span><figcaption>01. Desktop home</figcaption></figure>
+<figure class="print" style="flex: 0 1 380px; min-width: 0; margin-top: clamp(0px, 4vw, 56px); transform: rotate(2deg);"><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><span class="empty" style="width: 100%; aspect-ratio: 9 / 16; box-sizing: border-box;">[mobile scroll]</span><figcaption>02. Mobile: scroll</figcaption></figure>
+<figure class="print" style="flex: 0 1 380px; min-width: 0; transform: rotate(-1deg);"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><span class="empty" style="width: 100%; aspect-ratio: 9 / 16; box-sizing: border-box;">[mobile menu open]</span><figcaption>03. Mobile: menu overlay</figcaption></figure>
 </div>
 </section>
 
 <!-- CLOSING -->
 <section aria-label="Closing" style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
 <div class="grain" aria-hidden="true"></div>
-<p style="position: relative; margin: 0; padding-top: 14px; border-top: 2px solid var(--ink); font-family: var(--f-caveat); font-weight: 700; font-size: clamp(30px, 3vw, 44px); line-height: 1.1; color: var(--faint);">[closing: 1 line, only if it's real; delete if not]</p>
+<p style="position: relative; margin: 0; padding-top: 14px; border-top: 2px solid var(--ink); font-family: var(--f-caveat); font-weight: 700; font-size: clamp(30px, 3vw, 44px); line-height: 1.1; color: var(--faint);">[closing: 1 line, only if it’s real]</p>
 </section>
 
 
