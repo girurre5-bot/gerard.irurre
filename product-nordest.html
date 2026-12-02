@@ -105,14 +105,14 @@ a{color:inherit}a:hover{color:inherit}
 
 
 <section aria-label="Nordest, product design" style="position: relative; height: clamp(560px, 56vw, 840px); overflow: hidden; background: var(--night);">
-<img src="assets/0e6ec7ba52fe.jpg" alt="Nordest tee in tan with the black horse print on the back" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 72%;">
+<img src="assets/f553361e2a39.png" alt="Nordest runners talking at sunset by the sea, the limited edition tee on the back" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%;">
 <div class="t2" style="position: absolute; left: -2%; right: -2%; top: 412px; height: clamp(220px, 24vw, 350px); display: flex; flex-direction: column; justify-content: center; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
 <h1 style="margin: 0; font-weight: 900; font-size: clamp(64px, 10vw, 160px); line-height: 0.8; letter-spacing: -0.05em; text-transform: uppercase;">Nordest</h1>
 <p class="mono" style="margin: 14px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px;"><span>Product design, collection</span><span>Private running club</span><span>2026</span></p>
 </div>
 </section>
 <section class="pw" style="position: relative; padding-top: clamp(40px, 5vw, 72px);">
-<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>Private client</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Pieces</dt><dd>Tee, shorts, DTF</dd></div></dl>
+<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>Private client</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Pieces</dt><dd>Tee, shorts, cap</dd></div></dl>
 <p style="position: relative; margin: clamp(28px, 3vw, 44px) 0 0; max-width: 820px; font-weight: 600; font-size: clamp(19px, 1.8vw, 25px); line-height: 1.4;">Our Secret Santa gift: instead of buying clothes, I designed the club’s kit. The horse runs across the back, the wordmark cutting through it; a compass on each sleeve points north-east.</p>
 </section>
 
@@ -157,14 +157,11 @@ a{color:inherit}a:hover{color:inherit}
 </section>
 
 <section class="pw" aria-label="Gallery" style="margin-top: clamp(80px, 10vw, 150px);">
-<div class="plabel"><b>Gallery</b><span>Lifestyle: the pieces out in the world</span></div>
+<div class="plabel"><b>Gallery</b><span>{{galLabel}}</span></div>
 <div class="gal">
-<figure class="big"><span class="empty">[the club running in the kit]</span></figure>
-<figure><span class="empty">[lifestyle photo]</span></figure>
-<figure><span class="empty">[lifestyle photo]</span></figure>
-<figure><span class="empty">[lifestyle photo]</span></figure>
-<figure><span class="empty">[lifestyle photo]</span></figure>
-<figure><span class="empty">[lifestyle photo]</span></figure>
+<sc-for list="{{gal}}" as="g" hint-placeholder-count="6">
+<figure class="{{g.cls}}"><sc-if value="{{g.has}}" hint-placeholder-val="{{false}}"><img src="{{g.src}}" alt="{{g.alt}}" style="{{g.pos}}"></sc-if><sc-if value="{{g.no}}" hint-placeholder-val="{{true}}"><span class="empty">{{g.ph}}</span></sc-if></figure>
+</sc-for>
 </div>
 </section>
 
@@ -175,10 +172,10 @@ a{color:inherit}a:hover{color:inherit}
 </div>
 </section>
 
-<a class="next" href="product-project-03.html" style="position: relative; display: block; height: clamp(150px, 15vw, 220px); margin: 0 -2%; text-decoration: none;">
+<a class="next" href="web-abril-fox-studio.html" style="position: relative; display: block; height: clamp(150px, 15vw, 220px); margin: 0 -2%; text-decoration: none;">
 <span class="t1" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
-<span class="mono">Next: Product design 03</span>
-<span class="next-t" style="font-weight: 900; font-size: clamp(48px, 7vw, 108px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">Kangarow</span>
+<span class="mono">Next: Web design 01</span>
+<span class="next-t" style="font-weight: 900; font-size: clamp(48px, 7vw, 108px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">Abril Fox Studio</span>
 </span>
 </a>
 <footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">
@@ -196,22 +193,35 @@ class Component extends DCLogic {
   renderVals() {
     const B = 'assets/';
     const P = [
-      { name: 'Tee', img: 'assets/0e6ec7ba52fe.jpg', alt: 'Nordest tee in tan, horse print on the back', line: 'Kiprun technical tee, DTF',
+      { name: 'Tee', img: 'assets/1665cb3ed8bb.png', alt: 'A runner at sunset by the sea in the white limited edition Nordest tee, print on the back', line: 'Running tee, mockups',
         rows: [
-          { title: 'Tan / black', l: '', lTag: 'Front', r: 'assets/0e6ec7ba52fe.jpg', rAlt: 'Tan tee, back: the black horse and the Nordest wordmark', rTag: 'Back' },
-          { title: 'The graphic', l: 'assets/94b2fd21295f.png', lAlt: 'Back print: the horse with the Nordest wordmark cutting through it', lTag: 'Back print', lBg: 'var(--white)', r: 'assets/235ec20f576c.jpg', rAlt: 'Compass printed on the sleeve', rTag: 'Sleeve, compass' },
-          { after: true, title: 'White / green, second colourway', l: 'assets/f4f9fe8ca0cf.jpg', lAlt: 'White tee, front: wordmark and compasses on the sleeves', lTag: 'Front', r: 'assets/6670d5cefaec.jpg', rAlt: 'White tee, back: the green horse print', rTag: 'Back' }
+          { title: 'Classic, white', l: 'assets/da492599ecfd.png', lAlt: 'White tee, front: small horse logo on the chest', lTag: 'Front', r: 'assets/a50f689fbff0.png', rAlt: 'White tee, back: the black horse and the Nordest wordmark', rTag: 'Back' },
+          { title: 'Classic, black', l: 'assets/eaaba45cc771.png', lAlt: 'Black tee, front: small horse logo on the chest', lTag: 'Front', r: 'assets/9c994ef7b07e.png', rAlt: 'Black tee, back: the cream horse and the Nordest wordmark', rTag: 'Back' },
+          { title: 'Limited edition, white', l: 'assets/cbeee57741ba.png', lAlt: 'White limited tee, front: horse logo with an orange burst', lTag: 'Front', r: 'assets/c1b4c144fed0.png', rAlt: 'White limited tee, back: running club print with the black horse, an orange orbit and run train race repeat', rTag: 'Back' },
+          { title: 'Limited edition, black', l: 'assets/dccd179d99af.png', lAlt: 'Black limited tee, front: horse logo with an orange burst', lTag: 'Front', r: 'assets/c401b8d4f98f.png', rAlt: 'Black limited tee, back: running club print with the horse, an orange orbit and run train race repeat', rTag: 'Back' }
         ] },
-      { name: 'Shorts', img: 'assets/16988ee1e174.jpg', alt: 'Black Nordest running shorts', line: 'Kiprun shorts, DTF wordmark',
+      { name: 'Shorts', img: 'assets/9e101632a6ed.png', alt: 'A runner in the black Nordest shorts, wordmark on the leg', line: 'Running shorts, mockups',
         rows: [
-          { title: 'Black', l: 'assets/16988ee1e174.jpg', lAlt: 'Black Nordest running shorts', lTag: 'Product', r: 'assets/884793801d8d.jpg', rAlt: 'The Nordest wordmark', rTag: 'Design', rBg: 'var(--ink)' }
+          { title: 'Model 1', l: 'assets/4f364c959749.png', lAlt: 'Shorts model 1, front: sun symbol and the Nordest wordmark', lTag: 'Front', r: 'assets/d05e85c81e72.png', rAlt: 'Shorts model 1, back: two reflective strips', rTag: 'Back' },
+          { title: 'Model 2', l: 'assets/7b3b3f0bb37d.png', lAlt: 'Shorts model 2, front: drawstring and the Nordest wordmark', lTag: 'Front', r: 'assets/a709d8b7c2a6.png', rAlt: 'Shorts model 2, back: zip pocket with the orange star', rTag: 'Back' }
+        ] },
+      { name: 'Cap', img: 'assets/13cd6c728de3.png', alt: 'A runner on the coast at golden hour in the black Nordest camp cap', line: 'Running caps, mockups',
+        rows: [
+          { title: 'Models 1 and 2', l: 'assets/bac1f414434b.png', lAlt: 'Cap model 1: black camp cap with the Nordest wordmark', lTag: 'Model 1', r: 'assets/381dc159c2d1.png', rAlt: 'Cap model 2: black ripstop camp cap, wordmark and the horse on the side', rTag: 'Model 2' },
+          { title: 'Model 3', l: 'assets/2f20570db370.png', lAlt: 'Cap model 3: black dad cap with the Nordest wordmark and an orange burst', lTag: 'Model 3', single: true, rTag: '' }
         ] }
     ];
+    // Gallery: 6 lifestyle photos per piece. Put photo urls in gal (B+'id'); empty strings show a placeholder.
+    const GAL = {
+      Tee: [B+'f553361e2a395478b7c43b74ade6f10b|50% 50%', B+'50d5548533147b7769517482761d8640|50% 42%', B+'298b0ee73c4e83da1458380df937188b|50% 62%', B+'1665cb3ed8bb24089deb04f2dbe3d761|50% 45%', B+'ae3f7f5062dc63be22eeeed277a34e9d|50% 40%', B+'7d436039bc5661885f049a120dc6d49d|50% 50%'],
+      Cap: [B+'13d161826e25546584c246cb2dae1759|55% 30%', B+'c736f4a2aa7fe45fcdfe116d09b8b73e|45% 30%', B+'65e88db957f825e49c95e98c59cf062f|38% 75%', B+'caf1a1eb71a633c354535c20edeca2b1|45% 30%', B+'7d436039bc5661885f049a120dc6d49d|55% 60%', B+'13cd6c728de34a9b017d6517b363fc03|45% 30%'],
+      Shorts: [B+'ee6b1c68bcfd55c4e9b628b811a875aa|70% 60%', B+'a322c9190de2d07d6cad82d61d04a75e|50% 35%', B+'7c41a7bb7988f9a10219605d5762b2e6|50% 45%', B+'d1129ff0b67a769196d44752bbb1d63b|50% 50%', B+'800be01274a63216116736538c974398|0% 60%', B+'9e101632a6ed96aff9a206bc58368a64|50% 55%']
+    };
     const rots = [-2.5, 2, -1, 1.5, -2, 2.5];
     const open = this.state.open;
     const c = open === null ? null : P[open];
     const pick = i => () => { this.setState({ open: i }); setTimeout(() => { const el = document.getElementById('piece-open'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); };
-    const mapRow = c => r => ({ title: r.title || '', hasTitle: !!r.title, lStyle: r.lBg ? 'background: ' + r.lBg + ';' : '', rStyle: r.rBg ? 'background: ' + r.rBg + ';' : '',
+    const mapRow = c => r => ({ title: r.title || '', hasTitle: !!r.title, lStyle: (r.lBg ? 'background: ' + r.lBg + ';' : '') + (r.single ? 'grid-column: span 2; width: calc(50% - clamp(6px, 0.7vw, 10px)); justify-self: center;' : ''), rStyle: r.single ? 'display: none;' : (r.rBg ? 'background: ' + r.rBg + ';' : ''),
       l: r.l || '', hasL: !!r.l, noL: !r.l, lAlt: r.lAlt || (c.name + ' mockup'), lTag: r.lTag, lPh: '[' + c.name.toLowerCase() + ', ' + r.lTag.toLowerCase() + ', flat on white]',
       r: r.r || '', hasR: !!r.r, noR: !r.r, rAlt: r.rAlt || (c.name + ' design'), rTag: r.rTag, rPh: '[' + c.name.toLowerCase() + ', ' + (r.rTag === 'Design' ? 'the design' : r.rTag.toLowerCase()) + ']' });
     return {
@@ -221,6 +231,8 @@ class Component extends DCLogic {
         aria: 'Open' + x.name, pick: pick(i),
         box: 'transform: rotate(' + rots[i % 6] + 'deg);' + (i % 3 === 1 ? ' margin-top: clamp(0px, 4vw, 56px);' : '') })),
       hasCur: !!c,
+      galLabel: 'Lifestyle: the ' + (P[open === null ? 0 : open].name).toLowerCase() + ' out in the world',
+      gal: (GAL[P[open === null ? 0 : open].name] || ['', '', '', '', '', '']).slice(0, 6).map((s, k) => ({ src: s.split('|')[0], pos: 'object-position: ' + (s.split('|')[1] || '50% 50%') + ';', has: !!s, no: !s, cls: k === 0 ? 'big' : '', alt: P[open === null ? 0 : open].name + ', lifestyle photo ' + (k + 1), ph: k === 0 ? '[the club running in the ' + P[open === null ? 0 : open].name.toLowerCase() + ']' : '[' + P[open === null ? 0 : open].name.toLowerCase() + ', lifestyle photo]' })),
       close: () => this.setState({ open: null }),
       cur: c ? { name: c.name, low: c.name.toLowerCase(), line: c.line || (c.rows ? '[fabric, technique]' : '[fabric, technique, colours]'),
         rows: (c.rows || [{ title: '', l: c.mock || '', lTag: 'Mockup', r: c.design || '', rTag: 'Design' }]).filter(r => !r.after).map(mapRow(c)),
