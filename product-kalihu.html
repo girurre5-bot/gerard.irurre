@@ -113,8 +113,8 @@ a{color:inherit}a:hover{color:inherit}
 </div>
 </section>
 <section class="pw" style="position: relative; padding-top: clamp(40px, 5vw, 72px);">
-<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>KALIHU (own brand)</dd></div><div><dt>Year</dt><dd>since 2020</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Pieces</dt><dd>Tee, hoodie, boardshorts, cap, beanie, socks</dd></div></dl>
-<p style="position: relative; margin: clamp(28px, 3vw, 44px) 0 0; max-width: 820px; font-weight: 600; font-size: clamp(19px, 1.8vw, 25px); line-height: 1.4;">The KALIHU range: six pieces for the beach, the skatepark and the road trip.<span style="font-family: var(--f-caveat); font-style: italic; font-weight: 500; font-size: 22px; color: var(--faint);">[1 line: the idea behind the collection]</span></p>
+<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>KALIHU (own brand)</dd></div><div><dt>Year</dt><dd>since 2020</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Pieces</dt><dd>Tee, hoodie, cap</dd></div></dl>
+<p style="position: relative; margin: clamp(28px, 3vw, 44px) 0 0; max-width: 820px; font-weight: 600; font-size: clamp(19px, 1.8vw, 25px); line-height: 1.4;">The KALIHU range: three pieces for the beach, the skatepark and the road trip.<span style="font-family: var(--f-caveat); font-style: italic; font-weight: 500; font-size: 22px; color: var(--faint);">[1 line: the idea behind the collection]</span></p>
 </section>
 
 <section class="pw" aria-label="The pieces" style="margin-top: clamp(72px, 9vw, 130px);">
@@ -137,8 +137,8 @@ a{color:inherit}a:hover{color:inherit}
 <div class="rowblk">
 <sc-if value="{{r.hasTitle}}" hint-placeholder-val="{{true}}"><p class="mono rlab">{{r.title}}</p></sc-if>
 <div class="two">
-<div class="cell"><sc-if value="{{r.hasL}}" hint-placeholder-val="{{true}}"><img src="{{r.l}}" alt="{{r.lAlt}}"></sc-if><sc-if value="{{r.noL}}" hint-placeholder-val="{{false}}"><span class="empty">{{r.lPh}}</span></sc-if><span class="tag">{{r.lTag}}</span></div>
-<div class="cell"><sc-if value="{{r.hasR}}" hint-placeholder-val="{{true}}"><img src="{{r.r}}" alt="{{r.rAlt}}"></sc-if><sc-if value="{{r.noR}}" hint-placeholder-val="{{false}}"><span class="empty">{{r.rPh}}</span></sc-if><span class="tag">{{r.rTag}}</span></div>
+<div class="cell" style="{{r.lStyle}}"><sc-if value="{{r.hasL}}" hint-placeholder-val="{{true}}"><img src="{{r.l}}" alt="{{r.lAlt}}"></sc-if><sc-if value="{{r.noL}}" hint-placeholder-val="{{false}}"><span class="empty">{{r.lPh}}</span></sc-if><span class="tag">{{r.lTag}}</span></div>
+<div class="cell" style="{{r.rStyle}}"><sc-if value="{{r.hasR}}" hint-placeholder-val="{{true}}"><img src="{{r.r}}" alt="{{r.rAlt}}"></sc-if><sc-if value="{{r.noR}}" hint-placeholder-val="{{false}}"><span class="empty">{{r.rPh}}</span></sc-if><span class="tag">{{r.rTag}}</span></div>
 </div>
 </div>
 </sc-for>
@@ -147,8 +147,8 @@ a{color:inherit}a:hover{color:inherit}
 <div class="rowblk rowafter">
 <sc-if value="{{r.hasTitle}}" hint-placeholder-val="{{true}}"><p class="mono rlab">{{r.title}}</p></sc-if>
 <div class="two">
-<div class="cell"><sc-if value="{{r.hasL}}" hint-placeholder-val="{{true}}"><img src="{{r.l}}" alt="{{r.lAlt}}"></sc-if><sc-if value="{{r.noL}}" hint-placeholder-val="{{false}}"><span class="empty">{{r.lPh}}</span></sc-if><span class="tag">{{r.lTag}}</span></div>
-<div class="cell"><sc-if value="{{r.hasR}}" hint-placeholder-val="{{true}}"><img src="{{r.r}}" alt="{{r.rAlt}}"></sc-if><sc-if value="{{r.noR}}" hint-placeholder-val="{{false}}"><span class="empty">{{r.rPh}}</span></sc-if><span class="tag">{{r.rTag}}</span></div>
+<div class="cell" style="{{r.lStyle}}"><sc-if value="{{r.hasL}}" hint-placeholder-val="{{true}}"><img src="{{r.l}}" alt="{{r.lAlt}}"></sc-if><sc-if value="{{r.noL}}" hint-placeholder-val="{{false}}"><span class="empty">{{r.lPh}}</span></sc-if><span class="tag">{{r.lTag}}</span></div>
+<div class="cell" style="{{r.rStyle}}"><sc-if value="{{r.hasR}}" hint-placeholder-val="{{true}}"><img src="{{r.r}}" alt="{{r.rAlt}}"></sc-if><sc-if value="{{r.noR}}" hint-placeholder-val="{{false}}"><span class="empty">{{r.rPh}}</span></sc-if><span class="tag">{{r.rTag}}</span></div>
 </div>
 </div>
 </sc-for>
@@ -156,17 +156,16 @@ a{color:inherit}a:hover{color:inherit}
 </sc-if>
 </section>
 
+<sc-if value="{{hasGal}}" hint-placeholder-val="{{true}}">
 <section class="pw" aria-label="Gallery" style="margin-top: clamp(80px, 10vw, 150px);">
-<div class="plabel"><b>Gallery</b><span>Lifestyle</span></div>
+<div class="plabel"><b>Gallery</b><span>{{galLabel}}</span></div>
 <div class="gal">
-<figure class="big"><img src="assets/5eb4765a4c86.jpg" alt="A girl on the beach in the KALIHU classic logo tee, holding a sea snake" style="object-position: 50% 36%;"></figure>
-<figure><img src="assets/bb621f2cf05f.jpg" alt="Sweet square grey hoodie from behind, a surfboard under the arm" style="object-position: 50% 40%;"></figure>
-<figure><img src="assets/5c57a3b74d49.jpg" alt="Mirror selfie in a KALIHU trucker cap and black hoodie, black and white" style="object-position: 50% 30%;"></figure>
-<figure><img src="assets/adf4a9343722.jpg" alt="A black KALIHU Tenerife tee hung over a surfboard among palm leaves" style="object-position: 50% 45%;"></figure>
-<figure><span class="empty">[lifestyle photo]</span></figure>
-<figure><span class="empty">[lifestyle photo]</span></figure>
+<sc-for list="{{gal}}" as="g" hint-placeholder-count="6">
+<figure class="{{g.cls}}"><sc-if value="{{g.has}}" hint-placeholder-val="{{false}}"><img src="{{g.src}}" alt="{{g.alt}}" style="{{g.pos}}"></sc-if><sc-if value="{{g.no}}" hint-placeholder-val="{{true}}"><span class="empty">{{g.ph}}</span></sc-if></figure>
+</sc-for>
 </div>
 </section>
+</sc-if>
 
 
 <nav class="nx2" aria-label="Next" style="position: relative; text-align: left; max-width: 1440px; margin: clamp(48px, 6vw, 88px) auto; padding: 0 clamp(16px, 4vw, 56px); box-sizing: border-box;"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); border-top: 2px solid currentColor; border-bottom: 2px solid currentColor;"><a class="nx" href="ads-kalihu.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit;"><span style="font-family: 'Space Mono', ui-monospace, monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">Next in KALIHU</span><span style="display: block; margin-top: 12px; font-family: 'Archivo', system-ui, sans-serif; font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Ads &amp; creatives&nbsp;→</span></a><a class="nx" href="branding-abril-fox-studio.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit; border-left: 1px solid currentColor; padding-left: clamp(16px, 2.4vw, 32px);"><span style="font-family: 'Space Mono', ui-monospace, monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">Next project</span><span style="display: block; margin-top: 12px; font-family: 'Archivo', system-ui, sans-serif; font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Abril Fox Studio&nbsp;→</span></a></div></nav>
@@ -188,7 +187,8 @@ class Component extends DCLogic {
       { name: 'Tee', img: 'assets/5eb4765a4c86.jpg', alt: 'KALIHU t-shirt on the beach',
         rows: [
           { title: 'KALIHU face t-shirt', l: 'assets/3c793d0a5533.png', lAlt: 'KALIHU face tee, front: KALIHU wordmark on the chest', lTag: 'Front', r: 'assets/4091bd067fab.png', rAlt: 'KALIHU face tee, back: large hand-drawn face', rTag: 'Back' },
-          { title: 'Classic logo grey t-shirt', l: 'assets/02e6bf1801ca.png', lAlt: 'Classic logo grey tee, front: small octagon logo on the chest', lTag: 'Front', r: 'assets/cba4b67762e1.png', rAlt: 'Classic logo grey tee, back: large KALIHU Surf Community octagon', rTag: 'Back' },
+          { title: 'Classic logo white t-shirt', l: 'assets/3a62e8dc9dd5.png', lAlt: 'Classic logo white tee, front: small octagon logo on the chest', lTag: 'Front', r: 'assets/72c3b66d454a.png', rAlt: 'Classic logo white tee, back: large KALIHU Surf Community octagon', rTag: 'Back' },
+          { title: 'Getaria t-shirt', l: 'assets/08521070f8c0.png', lAlt: 'Getaria black tee: black and white photo of the Getaria coast framed by a hand-drawn kalihu', lTag: 'Black', r: '', rTag: 'Second' },
           { title: 'Basic logo t-shirt', l: 'assets/08399fa35bcc.png', lAlt: 'Basic logo black tee: white K symbol and KALIHU on the chest', lTag: 'Black', r: 'assets/fcbb12b6fdb4.png', rAlt: 'Basic logo white tee: black K symbol and KALIHU on the chest', rTag: 'White' },
           { after: true, title: 'Sweet square, second tee', l: 'assets/3c21b91f1746.png', lAlt: 'Sweet square tee, front: outlined KALIHU on the chest', lTag: 'Front', r: 'assets/3b27de57b0f4.png', rAlt: 'Sweet square tee, back: the K and vertical KALIHU in a square, Community of Maresme surfers', rTag: 'Back' }
         ] },
@@ -198,22 +198,36 @@ class Component extends DCLogic {
           { title: 'Radical logo black hoodie', l: 'assets/ecb8a110fd71.png', lAlt: 'Radical logo black hoodie, front: small hand-drawn KALIHU octagon on the chest', lTag: 'Front', r: 'assets/ecd53c318051.png', rAlt: 'Radical logo black hoodie, back: large hand-drawn KALIHU in a bold octagon', rTag: 'Back' },
           { title: 'Six letter white hoodie', l: 'assets/4d995bade1c0.png', lAlt: 'Six letter white hoodie, front: KALIHU on the chest', lTag: 'Front', r: 'assets/6f2cc6ef5ad5.png', rAlt: 'Six letter white hoodie, back: large KALIHU across the shoulders', rTag: 'Back' },
           { title: 'Surfboard black hoodie', l: 'assets/b45077c58270.png', lAlt: 'Surfboard black hoodie, front: KALIHU on the chest', lTag: 'Front', r: 'assets/62d759e62466.png', rAlt: 'Surfboard black hoodie, back: KALIHU, Med. 2020, a surfboard and Surf Community', rTag: 'Back' },
-          { title: 'Sweet square grey hoodie', l: 'assets/66c9f1dd337a.png', lAlt: 'Sweet square grey hoodie, front: outlined KALIHU on the chest', lTag: 'Front', r: 'assets/35303c64bbd0.png', rAlt: 'Sweet square grey hoodie, back: the K and vertical KALIHU in a square, Community of Maresme surfers', rTag: 'Back' }
+          { title: 'Sweet square grey hoodie', l: 'assets/66c9f1dd337a.png', lAlt: 'Sweet square grey hoodie, front: outlined KALIHU on the chest', lTag: 'Front', r: 'assets/35303c64bbd0.png', rAlt: 'Sweet square grey hoodie, back: the K and vertical KALIHU in a square, Community of Maresme surfers', rTag: 'Back' },
+          { title: 'Ocata locals black hoodie', l: 'assets/d1b5db7dc881.png', lAlt: 'Ocata locals black hoodie, front: orange KALIHU on the chest', lTag: 'Front', r: 'assets/5c264bccd8b0.png', rAlt: 'Ocata locals black hoodie, back: orange hand-drawn surfboard and wave, KALIHU Ocata Locals', rTag: 'Back' }
         ] },
-      { name: 'Boardshorts' },
       { name: 'Cap', img: 'assets/5c57a3b74d49.jpg', alt: 'Mirror selfie in the KALIHU trucker cap, black and white',
-        rows: [ { title: 'KALIHU trucker cap', l: 'assets/63561c77bd31.jpg', lAlt: 'KALIHU trucker cap on a coconut', lTag: 'Product', r: '', rTag: 'Design' } ] },
-      { name: 'Beanie' },
-      { name: 'Socks', img: 'assets/cf13c2a05095.jpg', alt: 'Six KALIHU socks', mock: 'assets/cf13c2a05095.jpg' }
+        rows: [
+          { title: 'Trucker caps', l: 'assets/de38d00fcdd4.png', lAlt: 'KALIHU pop-up trucker cap: white foam front with a red bubble-letter KALIHU, hand-written Pop up 29, black mesh', lTag: 'Pop-up', r: 'assets/e824505160c5.png', rAlt: 'KALIHU cream and black trucker cap: black outlined bubble-letter KALIHU on a cream front', rTag: 'Cream & black' },
+          { title: 'Camp cap', l: 'assets/a3a11db0d001.png', lAlt: 'Black KALIHU camp cap with the embroidered white octagon logo', lTag: 'Black', single: true, rTag: '' }
+        ] }
     ];
+    const GAL = {
+      'Tee': ['assets/5eb4765a4c86.jpg|50% 36%', 'assets/f4a3047a9dfc.jpg|50% 40%', 'assets/23f7d39a61fc.jpg|50% 45%', 'assets/73544df53d8e.jpg|50% 75%', 'assets/93adffcea802.jpg|50% 60%', 'assets/327dc2595bba.jpg|40% 50%'],
+      'Hoodie': ['assets/25061bdb2995.jpg|50% 50%', 'assets/7113279885b9.jpg|65% 70%', 'assets/469fc8c56e1a.jpg|50% 40%', 'assets/c42945611e6a.jpg|40% 60%', 'assets/97045845f7eb.jpg|45% 55%', 'assets/d44d0a293029.jpg|45% 60%'],
+      'Cap': ['assets/fbebce784000.jpg|55% 40%', 'assets/aed89dd1d7c9.jpg|50% 30%', 'assets/24b671fc25fd.jpg|50% 30%', 'assets/7ba59363df37.jpg|50% 25%', 'assets/2580b9209a91.jpg|50% 45%', 'assets/bb9e129610a2.png|30% 50%']
+    };
+    const ALT = {
+      'Tee': ['A girl on the beach in the KALIHU classic logo tee, holding a sea snake', 'A black KALIHU Tenerife tee hung over a white surfboard among palm leaves', 'A black classic logo KALIHU tee held up at a concert, black and white', 'White classic logo tee on a hanger under a pergola, a KALIHU-sprayed surfboard on the beams above', 'The KALIHU face tee and Getaria tee laid on a surfboard on the pavement, black and white', 'An orange classic logo KALIHU tee hung next to a KALIHU surfboard'],
+      'Hoodie': ['White KALIHU hoodie from behind, arms up on a clifftop over the sea', 'Orange classic logo hoodie in the tall grass above a beach', 'Grey sweet square hoodie from behind, a surfboard under the arm', 'White KALIHU hoodie looking over Sydney harbour at sunset', 'Two surfers in KALIHU hoodies by a car on a Moroccan coast', 'Grey classic logo hoodie at a petrol station at night'],
+      'Cap': ['White KALIHU trucker cap with the bubble-letter logo, signed Pop up 25, at night', 'A dog in the KALIHU trucker cap next to a no-dogs sign, black and white', 'Swirled portrait in the KALIHU trucker cap, black and white', 'Mirror selfie in the KALIHU trucker cap and a black hoodie, black and white', 'A dog in the KALIHU trucker cap in front of a bookshelf, black and white', 'The KALIHU trucker cap on a video camera screen at sunset']
+    };
     const rots = [-2.5, 2, -1, 1.5, -2, 2.5];
     const open = this.state.open;
     const c = open === null ? null : P[open];
     const pick = i => () => { this.setState({ open: i }); setTimeout(() => { const el = document.getElementById('piece-open'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); };
-    const mapRow = c => r => ({ title: r.title || '', hasTitle: !!r.title,
+    const mapRow = c => r => ({ title: r.title || '', hasTitle: !!r.title, lStyle: r.single ? 'grid-column: span 2; width: calc(50% - clamp(6px, 0.7vw, 10px)); justify-self: center;' : '', rStyle: r.single ? 'display: none;' : '',
       l: r.l || '', hasL: !!r.l, noL: !r.l, lAlt: r.lAlt || (c.name + ' mockup'), lTag: r.lTag, lPh: '[' + c.name.toLowerCase() + ', ' + r.lTag.toLowerCase() + ']',
       r: r.r || '', hasR: !!r.r, noR: !r.r, rAlt: r.rAlt || (c.name + ' design'), rTag: r.rTag, rPh: '[' + c.name.toLowerCase() + ', ' + (r.rTag === 'Design' ? 'the design' : r.rTag.toLowerCase()) + ']' });
     return {
+      galLabel: 'Lifestyle',
+      hasGal: !!GAL[P[open === null ? 0 : open].name],
+      gal: (() => { const pc = P[open === null ? 0 : open]; const L = GAL[pc.name] || ['', '', '', '', '', '']; const A = ALT[pc.name] || []; return L.slice(0, 6).map((v, k) => ({ src: v.split('|')[0], pos: 'object-position: ' + (v.split('|')[1] || '50% 50%') + ';', has: !!v, no: !v, cls: k === 0 ? 'big' : '', alt: A[k] || (pc.name + ', lifestyle photo ' + (k + 1)), ph: '[' + pc.name.toLowerCase() + ', lifestyle photo]' })); })(),
       count: String(P.length).padStart(2, '0') + ' pieces',
       pieces: P.map((x, i) => ({ name: x.name, low: x.name.toLowerCase(), img: x.img || '', alt: x.alt || '', hasImg: !!x.img, noImg: !x.img,
         tape: i % 2 ? 'tape2' : 'tape1', pressed: i === open ? 'true' : 'false', state: i === open ? 'open ✓' : 'open +',
