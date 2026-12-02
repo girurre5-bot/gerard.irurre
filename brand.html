@@ -51,7 +51,7 @@ a{color:inherit}a:hover{color:inherit}
 <div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo); overflow: hidden;">
 
 <header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
-<a href="index.html" style="text-decoration: none; padding: 12px 0;">Issue 01 &nbsp;▸ 01A &nbsp; Gerard Irurre</a>
+<a href="index.html" style="text-decoration: none; padding: 12px 0;">Gerard Irurre</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a class="on" href="brand.html">Brand</a><a href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
@@ -72,15 +72,14 @@ a{color:inherit}a:hover{color:inherit}
 <div class="folders" style="position: relative;">
 <sc-for list="{{folders}}" as="f" hint-placeholder-count="4">
 <button type="button" class="folder" onClick="{{f.pick}}" aria-pressed="{{f.pressed}}" aria-label="{{f.aria}}">
-<span class="kraft" aria-hidden="true" style="position: absolute; left: 0; top: 4cqw; width: 38cqw; height: 9cqw; border-radius: 2cqw 2cqw 0 0; display: flex; align-items: flex-start; padding: 2cqw 3cqw; box-sizing: border-box; font-family: var(--f-space-mono); font-size: 2.2cqw; text-transform: uppercase;">{{f.tab}}</span>
+<span class="kraft" aria-hidden="true" style="position: absolute; left: 0; top: 4cqw; width: 38cqw; height: 9cqw; border-radius: 2cqw 2cqw 0 0; display: flex; align-items: flex-start; padding: 2cqw 3cqw; box-sizing: border-box; font-family: var(--f-space-mono); font-size: 2.2cqw; text-transform: uppercase;"></span>
 <span class="kraft" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 11cqw; bottom: 0; border-radius: 0 1.6cqw 1.2cqw 1.2cqw;"></span>
 <span class="peek" aria-hidden="true" style="position: absolute; left: 3cqw; right: 6cqw; top: 12.6cqw; height: 6cqw; background: var(--sheet); transform: rotate(-0.8deg); box-shadow: 0 0.3cqw 0.8cqw var(--ink-a15);"></span>
 <span class="peek" aria-hidden="true" style="position: absolute; left: 5cqw; right: 3cqw; top: 14cqw; height: 6cqw; background: var(--c-f1ede3); transform: rotate(0.6deg); box-shadow: 0 0.3cqw 0.8cqw var(--ink-a15);"></span>
 <span class="kraft2" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 17cqw; bottom: 0; border-radius: 1.2cqw; box-shadow: 0 -0.6cqw 1.4cqw var(--ink-a18);"></span>
-<span style="position: absolute; left: 6cqw; right: 6cqw; top: 22cqw; display: flex; justify-content: space-between; gap: 2cqw; font-family: var(--f-space-mono); font-size: 2.2cqw; text-transform: uppercase;"><span>Folder {{f.letter}}, {{f.count}}</span><span>Gerard Irurre, Issue 01</span></span>
+<span style="position: absolute; left: 6cqw; right: 6cqw; top: 22cqw; display: flex; justify-content: space-between; gap: 2cqw; font-family: var(--f-space-mono); font-size: 2.2cqw; text-transform: uppercase;"><span>{{f.count}}</span><span>Gerard Irurre</span></span>
 <span style="position: absolute; left: 6cqw; right: 6cqw; top: 26cqw; border-top: 0.35cqw solid var(--ink);" aria-hidden="true"></span>
 <span style="position: absolute; left: 5.4cqw; right: 6cqw; bottom: 6cqw; display: block; font-weight: 900; font-size: 12.5cqw; line-height: 0.82; letter-spacing: -0.05em; text-transform: uppercase;">{{f.title}}</span>
-<span style="position: absolute; right: 6cqw; top: 30cqw; transform: rotate(-6deg); font-family: var(--f-caveat); font-weight: 700; font-size: 6cqw; line-height: 1; color: var(--signal);">{{f.state}}</span>
 </button>
 </sc-for>
 </div>
@@ -90,7 +89,6 @@ a{color:inherit}a:hover{color:inherit}
 <div class="grain" aria-hidden="true"></div>
 <div style="position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 24px; padding-top: 14px; border-top: 2px solid var(--ink); margin-bottom: clamp(40px, 5vw, 64px);">
 <div>
-<span style="display: block; font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">Open: folder {{cur.letter}}, {{cur.count}}</span>
 <h2 style="margin: 6px 0 0; font-weight: 900; font-size: clamp(48px, 6vw, 92px); line-height: 0.82; letter-spacing: -0.045em; text-transform: uppercase;">{{cur.title}}</h2>
 </div>
 
@@ -120,7 +118,7 @@ a{color:inherit}a:hover{color:inherit}
 
 <a class="next" href="ads-and-creatives.html" style="position: relative; display: block; height: clamp(150px, 15vw, 220px); margin: 0 -2%; text-decoration: none;">
 <span class="t1" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
-<span style="font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">Next: Poster 02</span>
+<span style="font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">Next</span>
 <span class="next-t" style="font-weight: 900; font-size: clamp(44px, 7vw, 108px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">Ads &amp; Creatives</span>
 </span>
 </a>

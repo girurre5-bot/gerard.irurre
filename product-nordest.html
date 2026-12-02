@@ -97,7 +97,7 @@ a{color:inherit}a:hover{color:inherit}
 <body>
 <template id="dc-template"><div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo); overflow: hidden;">
 <header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; border-bottom: 1px solid var(--ink-a15);">
-<a href="brand.html" style="text-decoration: none; padding: 12px 0;"> Poster 01 Brand &nbsp;▸ C. Product design &nbsp;▸ 02</a>
+<a href="index.html" style="text-decoration: none; padding: 12px 0;">Gerard Irurre</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a class="on" href="brand.html">Brand</a><a href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
@@ -118,14 +118,14 @@ a{color:inherit}a:hover{color:inherit}
 
 
 <section class="pw" aria-label="The pieces" style="margin-top: clamp(72px, 9vw, 130px);">
-<div class="plabel"><b>The pieces</b><span>{{count}}, tap a piece</span></div>
+<div class="plabel"><b>The pieces</b><span>{{count}}</span></div>
 <div class="prints" style="margin-top: 36px;">
 <sc-for list="{{pieces}}" as="c" hint-placeholder-count="6">
 <button type="button" class="pcard" onClick="{{c.pick}}" aria-pressed="{{c.pressed}}" aria-label="{{c.aria}}" style="{{c.box}}">
 <span class="{{c.tape}}" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span>
 <sc-if value="{{c.hasImg}}" hint-placeholder-val="{{true}}"><img src="{{c.img}}" alt="{{c.alt}}"></sc-if>
 <sc-if value="{{c.noImg}}" hint-placeholder-val="{{false}}"><span class="empty">[{{c.low}} photo]</span></sc-if>
-<span class="nm"><span>{{c.name}}</span><span>{{c.state}}</span></span>
+<span class="nm"><span>{{c.name}}</span></span>
 </button>
 </sc-for>
 </div>
@@ -174,7 +174,7 @@ a{color:inherit}a:hover{color:inherit}
 
 <a class="next" href="web-abril-fox-studio.html" style="position: relative; display: block; height: clamp(150px, 15vw, 220px); margin: 0 -2%; text-decoration: none;">
 <span class="t1" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
-<span class="mono">Next: Web design 01</span>
+<span class="mono">Next</span>
 <span class="next-t" style="font-weight: 900; font-size: clamp(48px, 7vw, 108px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">Abril Fox Studio</span>
 </span>
 </a>
@@ -231,7 +231,7 @@ class Component extends DCLogic {
         aria: 'Open' + x.name, pick: pick(i),
         box: 'transform: rotate(' + rots[i % 6] + 'deg);' + (i % 3 === 1 ? ' margin-top: clamp(0px, 4vw, 56px);' : '') })),
       hasCur: !!c,
-      galLabel: 'Lifestyle: the ' + (P[open === null ? 0 : open].name).toLowerCase() + ' out in the world',
+      galLabel: 'Lifestyle',
       gal: (GAL[P[open === null ? 0 : open].name] || ['', '', '', '', '', '']).slice(0, 6).map((s, k) => ({ src: s.split('|')[0], pos: 'object-position: ' + (s.split('|')[1] || '50% 50%') + ';', has: !!s, no: !s, cls: k === 0 ? 'big' : '', alt: P[open === null ? 0 : open].name + ', lifestyle photo ' + (k + 1), ph: k === 0 ? '[the club running in the ' + P[open === null ? 0 : open].name.toLowerCase() + ']' : '[' + P[open === null ? 0 : open].name.toLowerCase() + ', lifestyle photo]' })),
       close: () => this.setState({ open: null }),
       cur: c ? { name: c.name, low: c.name.toLowerCase(), line: c.line || (c.rows ? '[fabric, technique]' : '[fabric, technique, colours]'),

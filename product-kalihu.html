@@ -98,7 +98,7 @@ a{color:inherit}a:hover{color:inherit}
 <template id="dc-template">
 <div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo); overflow: hidden;">
 <header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; border-bottom: 1px solid var(--ink-a15);">
-<a href="brand.html" style="text-decoration: none; padding: 12px 0;"> Poster 01 Brand &nbsp;▸ C. Product design &nbsp;▸ 01</a>
+<a href="index.html" style="text-decoration: none; padding: 12px 0;">Gerard Irurre</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a class="on" href="brand.html">Brand</a><a href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
@@ -117,14 +117,14 @@ a{color:inherit}a:hover{color:inherit}
 </section>
 
 <section class="pw" aria-label="The pieces" style="margin-top: clamp(72px, 9vw, 130px);">
-<div class="plabel"><b>The pieces</b><span>{{count}}, tap a piece</span></div>
+<div class="plabel"><b>The pieces</b><span>{{count}}</span></div>
 <div class="prints" style="margin-top: 36px;">
 <sc-for list="{{pieces}}" as="c" hint-placeholder-count="6">
 <button type="button" class="pcard" onClick="{{c.pick}}" aria-pressed="{{c.pressed}}" aria-label="{{c.aria}}" style="{{c.box}}">
 <span class="{{c.tape}}" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span>
 <sc-if value="{{c.hasImg}}" hint-placeholder-val="{{true}}"><img src="{{c.img}}" alt="{{c.alt}}"></sc-if>
 <sc-if value="{{c.noImg}}" hint-placeholder-val="{{false}}"><span class="empty">[{{c.low}} photo]</span></sc-if>
-<span class="nm"><span>{{c.name}}</span><span>{{c.state}}</span></span>
+<span class="nm"><span>{{c.name}}</span></span>
 </button>
 </sc-for>
 </div>
@@ -156,7 +156,7 @@ a{color:inherit}a:hover{color:inherit}
 </section>
 
 <section class="pw" aria-label="Gallery" style="margin-top: clamp(80px, 10vw, 150px);">
-<div class="plabel"><b>Gallery</b><span>Lifestyle: the pieces out in the world</span></div>
+<div class="plabel"><b>Gallery</b><span>Lifestyle</span></div>
 <div class="gal">
 <figure class="big"><img src="assets/5eb4765a4c86.jpg" alt="A girl on the beach in the KALIHU classic logo tee, holding a sea snake" style="object-position: 50% 36%;"></figure>
 <figure><img src="assets/bb621f2cf05f.jpg" alt="Sweet square grey hoodie from behind, a surfboard under the arm" style="object-position: 50% 40%;"></figure>
@@ -169,14 +169,13 @@ a{color:inherit}a:hover{color:inherit}
 
 <section class="pw" style="margin-top: clamp(80px, 10vw, 150px); padding-bottom: clamp(64px, 8vw, 120px);">
 <div style="padding-top: 14px; border-top: 2px solid var(--ink);">
-<p style="margin: 0; font-family: var(--f-caveat); font-weight: 700; font-size: clamp(28px, 2.8vw, 40px); line-height: 1.1; color: var(--faint);">[what happened next: 1 line, only if it’s real]</p>
 <div class="links"><a href="identity-kalihu.html">Visual identity, KALIHU</a></div>
 </div>
 </section>
 
 <a class="next" href="product-nordest.html" style="position: relative; display: block; height: clamp(150px, 15vw, 220px); margin: 0 -2%; text-decoration: none;">
 <span class="t1" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
-<span class="mono">Next: Product design 02</span>
+<span class="mono">Next</span>
 <span class="next-t" style="font-weight: 900; font-size: clamp(48px, 7vw, 108px); line-height: 0.8; letter-spacing: -0.045em; text-transform: uppercase;">Nordest</span>
 </span>
 </a>
