@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brand &amp; Identity | Gerard Irurre</title>
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Caveat:wght@500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,700&amp;display=swap">
 <style>
 /* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Brand */
 /* critique: the Brand page keeps its zine layout; tokens, states, motion and copy brought to the floor */
@@ -14,7 +14,7 @@
 /* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Brand page · each card opens a project, it is a picture you click, not a form control */
 /* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Brand breadcrumb names the poster, folder and number, all three are kept */
 /* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
-:root{--c-a8a6a0:#A8A6A0;--c-c9c7c1:#C9C7C1;--c-f1ede3:#F1EDE3;--c-f1eedf:#F1EEDF;--faint:#6B655B;--fog:#CFCFCF;--ink:#0E0E0E;--ink-a15:rgba(14,14,14,0.15);--ink-a16:rgba(14,14,14,0.16);--ink-a18:rgba(14,14,14,0.18);--ink-a2:rgba(14,14,14,0.2);--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--sheet-a92:rgba(251,250,246,0.92);--signal:#C8321E;--white:#FFFEFA;--swatch-white:#FFFFFF;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'Caveat', cursive;--f-space-mono:'Space Mono', monospace;}
+:root{--c-a8a6a0:#A8A6A0;--c-c9c7c1:#C9C7C1;--c-f1ede3:#F1EDE3;--c-f1eedf:#F1EEDF;--faint:#6B655B;--fog:#CFCFCF;--ink:#0E0E0E;--ink-a15:rgba(14,14,14,0.15);--ink-a16:rgba(14,14,14,0.16);--ink-a18:rgba(14,14,14,0.18);--ink-a2:rgba(14,14,14,0.2);--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--sheet-a92:rgba(251,250,246,0.92);--signal:#C8321E;--white:#FFFEFA;--swatch-white:#FFFFFF;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'EB Garamond', Georgia, serif;--f-space-mono:'Space Mono', monospace;}
 :root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
 html,body{overflow-x:clip}
 button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
@@ -100,7 +100,7 @@ a{color:inherit}a:hover{color:inherit}
 <sc-if value="{{c.concept}}" hint-placeholder-val="{{false}}"><span style="position: absolute; right: 18px; top: 22px; z-index: 2; transform: rotate(7deg); padding: 6px 14px; border: 3px solid var(--signal); background: var(--sheet-a92); color: var(--signal); font-family: var(--f-space-mono); font-weight: 700; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase;">Concept</span></sc-if>
 <span style="display: block; background: var(--white); padding: 10px 10px 12px; box-shadow: 0 8px 22px var(--ink-a16);">
 <sc-if value="{{c.hasImg}}" hint-placeholder-val="{{true}}"><img src="{{c.img}}" alt="{{c.alt}}" style="{{c.imgStyle}}"></sc-if>
-<sc-if value="{{c.noImg}}" hint-placeholder-val="{{false}}"><span style="display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 4 / 3; background: var(--sheet-2); font-family: var(--f-caveat); font-weight: 700; font-size: 28px; color: var(--faint);">{{c.ph}}</span></sc-if>
+<sc-if value="{{c.noImg}}" hint-placeholder-val="{{false}}"><span style="display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 4 / 3; background: var(--sheet-2); font-family: var(--f-caveat); font-style: italic; font-weight: 500; font-size: 28px; color: var(--faint);">{{c.ph}}</span></sc-if>
 </span>
 <span style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 16px;">
 <span style="font-weight: 900; font-size: clamp(24px, 2.2vw, 32px); line-height: 0.92; letter-spacing: -0.03em; text-transform: uppercase;">{{c.title}}</span>

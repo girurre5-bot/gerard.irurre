@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Content | Gerard Irurre</title>
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Caveat:wght@500;700&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@1,400;1,500&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,700&amp;display=swap">
 <style>
 /* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Content */
 /* critique: the Content page keeps its zine layout; tokens, states, motion and copy brought to the floor */
@@ -14,7 +14,7 @@
 /* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Content page · each card opens a project, it is a picture you click, not a form control */
 /* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Content breadcrumb names the poster, folder and number, all three are kept */
 /* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
-:root{--swatch-white:#FFFFFF;--faint:#6B655B;--ink:#0E0E0E;--ink-a18:rgba(14,14,14,.18);--ink-a35:rgba(14,14,14,.35);--muted:#6A645A;--paper:#EEEBE4;--sheet:#FBFAF6;--signal:#C8321E;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'Caveat',cursive;--f-space-mono:'Space Mono', monospace;--f-garamond:'EB Garamond',Georgia,serif;}
+:root{--swatch-white:#FFFFFF;--faint:#6B655B;--ink:#0E0E0E;--ink-a18:rgba(14,14,14,.18);--ink-a35:rgba(14,14,14,.35);--muted:#6A645A;--paper:#EEEBE4;--sheet:#FBFAF6;--signal:#C8321E;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'EB Garamond', Georgia, serif;--f-space-mono:'Space Mono', monospace;--f-garamond:'EB Garamond',Georgia,serif;}
 :root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
 html,body{overflow-x:clip}
 .cw{max-width:1520px;margin-inline:auto}
@@ -40,7 +40,7 @@ a{color:inherit}a:hover{color:inherit}
 .list a small{font-family:var(--f-space-mono);font-weight:400;font-size:11px;letter-spacing:0;color:var(--muted)}
 .list a:hover,.list a:focus{color:var(--signal)}
 .list.ph a{font-weight:600;font-size:15px;letter-spacing:0;white-space:nowrap}
-.note{margin:22px 0 0;transform:rotate(-2deg);font-family:var(--f-caveat);font-weight:700;font-size:26px;line-height:1.05;color:var(--signal)}
+.note{margin:22px 0 0;transform:rotate(-2deg);font-family:var(--f-caveat); font-style: italic;font-weight:500;font-size:26px;line-height:1.05;color:var(--signal)}
 .small{margin-top:auto;padding-top:28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
 .small a{text-decoration:none;padding:10px 0}
 .small a:hover,.small a:focus{text-decoration:underline}
@@ -49,7 +49,7 @@ a{color:inherit}a:hover{color:inherit}
 .tile img{display:block;width:100%;height:auto;transition:opacity .3s ease}
 .tile .lab{position:absolute;left:14px;bottom:12px;padding:4px 8px;background:var(--sheet);font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;opacity:0;transition:opacity .25s ease}
 .tile.empty{display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px var(--ink-a18)}
-.tile .ph{font-family:var(--f-caveat);font-weight:700;font-size:clamp(22px,2vw,30px);color:var(--faint);text-align:center;padding:0 12px}
+.tile .ph{font-family:var(--f-caveat); font-style: italic;font-weight:500;font-size:clamp(22px,2vw,30px);color:var(--faint);text-align:center;padding:0 12px}
 .tile:hover img,.tile:focus img{opacity:.85}
 .tile:hover .lab,.tile:focus .lab{opacity:1}
 @media (max-width:900px){.cw{grid-template-columns:minmax(0,1fr)}.side{position:relative;height:auto;border-right:0;border-bottom:2px solid var(--ink)}.grid{columns:2}}

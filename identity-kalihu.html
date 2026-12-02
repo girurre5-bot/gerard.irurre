@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KALIHU | Visual identity | Gerard Irurre</title>
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Caveat:wght@500;700&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;1,400&amp;family=Courier+Prime:wght@400;700&amp;family=Rock+Salt&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,700&amp;family=Courier+Prime:wght@400;700&amp;family=Rock+Salt&amp;display=swap">
 <style>
 /* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Identity KALIHU */
 /* critique: the Identity KALIHU page keeps its zine layout; tokens, states, motion and copy brought to the floor */
@@ -14,7 +14,7 @@
 /* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Identity KALIHU page · each card opens a project, it is a picture you click, not a form control */
 /* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Identity KALIHU breadcrumb names the poster, folder and number, all three are kept */
 /* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
-:root{--c-231f20:#231F20;--c-999fa2:#999FA2;--c-e9521b:#E9521B;--c-f1eeec:#F1EEEC;--faint:#6B655B;--ink:#0E0E0E;--ink-a16:rgba(14,14,14,.16);--ink-a18:rgba(14,14,14,.18);--ink-a2:rgba(14,14,14,.2);--ink-a25:rgba(14,14,14,.25);--ink-a35:rgba(14,14,14,.35);--muted:#6A645A;--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--signal:#C8321E;--white:#FFFEFA;--swatch-white:#FFFFFF;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'Caveat', cursive;--f-helvetica-neue:'Helvetica Neue', Helvetica, Arial, sans-serif;--f-space-mono:'Space Mono', monospace;}
+:root{--c-231f20:#231F20;--c-999fa2:#999FA2;--c-e9521b:#E9521B;--c-f1eeec:#F1EEEC;--faint:#6B655B;--ink:#0E0E0E;--ink-a16:rgba(14,14,14,.16);--ink-a18:rgba(14,14,14,.18);--ink-a2:rgba(14,14,14,.2);--ink-a25:rgba(14,14,14,.25);--ink-a35:rgba(14,14,14,.35);--muted:#6A645A;--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--signal:#C8321E;--white:#FFFEFA;--swatch-white:#FFFFFF;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'EB Garamond', Georgia, serif;--f-helvetica-neue:'Helvetica Neue', Helvetica, Arial, sans-serif;--f-space-mono:'Space Mono', monospace;}
 :root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
 html,body{overflow-x:clip}
 button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
@@ -31,8 +31,8 @@ a{color:inherit}a:hover{color:inherit}
 .nav a{text-decoration:none;padding:12px 0}
 .nav a:hover,.nav a:focus,.nav a.on{text-decoration:underline;text-underline-offset:4px}
 .mono{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.hand{font-family:var(--f-caveat);font-weight:700;color:var(--signal)}
-.ph{font-family:var(--f-caveat);font-weight:700;color:var(--faint)}
+.hand{font-family:var(--f-caveat); font-style: italic;font-weight:500;color:var(--signal)}
+.ph{font-family:var(--f-caveat); font-style: italic;font-weight:500;color:var(--faint)}
 .next:hover .next-t,.next:focus .next-t{text-decoration:underline;text-decoration-thickness:4px}
 .vi-wrap{position:relative;max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,56px) clamp(56px,7vw,104px)}
 .vi-lab{position:relative;margin:0 0 22px;padding:8px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);display:flex;justify-content:space-between;gap:16px}
@@ -56,7 +56,7 @@ a{color:inherit}a:hover{color:inherit}
 .cl div{display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(10px,1.2vw,16px);border:1px solid var(--ink-a2)}
 .cl b{font-weight:900;font-size:clamp(15px,1.4vw,20px);text-transform:uppercase;letter-spacing:-.01em}
 .cl span{font-family:var(--f-space-mono);font-size:11px;margin-top:4px}
-.cl i{font-style:normal;font-family:var(--f-caveat);font-size:clamp(17px,1.5vw,21px);margin-top:4px;line-height:1.05}
+.cl i{font-style:normal;font-family:var(--f-caveat); font-style: italic;font-size:clamp(17px,1.5vw,21px);margin-top:4px;line-height:1.05}
 .ty{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(16px,2.4vw,40px);height:100%}
 .ty .faces{display:flex;flex-direction:column;gap:clamp(10px,1.4vw,18px)}
 .ty .face{border-top:2px solid var(--ink);padding-top:10px}
@@ -67,7 +67,7 @@ a{color:inherit}a:hover{color:inherit}
 .ap figure{position:relative;margin:0;background:var(--white);padding:10px 10px 34px;box-shadow:0 10px 26px var(--ink-a18)}
 .ap figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
 .ty .face img{max-width:100%}
-.ap figure .empty{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:4/5;background:var(--sheet-2);border:1px dashed var(--ink-a35);font-family:var(--f-caveat);font-weight:700;font-size:26px;color:var(--faint);text-align:center;box-sizing:border-box}
+.ap figure .empty{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:4/5;background:var(--sheet-2);border:1px dashed var(--ink-a35);font-family:var(--f-caveat); font-style: italic;font-weight:500;font-size:26px;color:var(--faint);text-align:center;box-sizing:border-box}
 .ap figcaption{position:absolute;left:12px;bottom:10px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
 .vi-links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:18px}
 .vi-links a{font-weight:900;font-size:clamp(20px,2vw,28px);text-transform:uppercase;letter-spacing:-.02em;text-decoration:none;border-bottom:3px solid var(--ink)}
