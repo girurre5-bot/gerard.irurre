@@ -20,7 +20,7 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 .big{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.06em;line-height:.8;margin:0}
 .serif{font-family:var(--f-s)}
 .wrap{max-width:1440px;margin:0 auto;padding-left:clamp(16px,4vw,56px);padding-right:clamp(16px,4vw,56px);box-sizing:border-box}
-.idx{display:grid;grid-template-columns:clamp(40px,5vw,80px) minmax(0,1fr) clamp(140px,16vw,240px);gap:clamp(16px,2vw,32px);align-items:center;padding:clamp(18px,2vw,28px) 0;border-bottom:1px solid var(--ink);text-decoration:none;color:inherit}
+.idx{display:grid;grid-template-columns:minmax(0,1fr) clamp(140px,16vw,240px);gap:clamp(16px,2vw,32px);align-items:center;padding:clamp(18px,2vw,28px) 0;border-bottom:1px solid var(--ink);text-decoration:none;color:inherit}
 .idx .t{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.05em;line-height:.85;font-size:clamp(52px,7.4vw,112px)}
 .idx .s{display:block;margin-top:12px;font-family:var(--f-s);font-style:italic;font-size:clamp(20px,1.7vw,26px);line-height:1.2;color:var(--muted);text-transform:none;letter-spacing:0;font-weight:400}
 .idx .th{aspect-ratio:4/3;overflow:hidden;background:var(--night)}
@@ -30,7 +30,7 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 .row{display:grid;grid-template-columns:minmax(110px,180px) minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--ink)}
 .row dt{font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em;padding-top:4px}
 .row dd{margin:0;font-family:var(--f-s);font-size:21px;line-height:1.35}
-@media (max-width:900px){.idx{grid-template-columns:40px minmax(0,1fr)}.idx .th{display:none}.stack{grid-template-columns:1fr!important}}
+@media (max-width:900px){.idx{grid-template-columns:minmax(0,1fr)}.idx .th{display:none}.stack{grid-template-columns:1fr!important}}
 @media (prefers-reduced-motion:reduce){.idx .th img{transition:none}}
 </style>
 <style>html:not(.dc-ready) #dc-root{visibility:hidden}</style>
@@ -47,34 +47,30 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 </header>
 
 <!-- COVER -->
-<section aria-label="Gerard Irurre" style="position: relative; height: clamp(620px, 60vw, 880px); overflow: hidden; background: #111; color: var(--white);">
+<section aria-label="Gerard Irurre" style="position: relative; height: clamp(560px, 60vw, 4000px); overflow: hidden; background: #111; color: var(--white);">
 <img class="ph" src="assets/78b1a1ebc130.jpg" alt="A surfer on a wave below a headland, black and white film" style="position: absolute; inset: 0; object-position: 50% 60%;">
 <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.3), rgba(0,0,0,0) 25%, rgba(0,0,0,0) 55%, rgba(0,0,0,.45));"></div>
-<h1 class="big" style="position: absolute; left: clamp(14px, 2vw, 28px); right: clamp(14px, 2vw, 28px); bottom: clamp(18px, 2vw, 30px); font-size: clamp(60px, 11.6vw, 168px); letter-spacing: -0.065em; white-space: nowrap;">Gerard Irurre</h1>
+<h1 class="big" style="position: absolute; left: 2vw; right: 2vw; bottom: clamp(14px, 2vw, 200px); font-size: clamp(48px, 11.6vw, 600px); letter-spacing: -0.065em; white-space: nowrap; text-align: right;">Gerard Irurre</h1>
 </section>
 
 <!-- INTRO -->
 <section class="wrap" style="padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(48px, 6vw, 88px);">
-<h2 class="big" style="font-size: clamp(48px, 7.4vw, 112px); letter-spacing: -0.05em;">Brand &amp; Creative Designer</h2>
-<p class="serif" style="margin: clamp(14px, 1.6vw, 22px) 0 0; font-size: clamp(30px, 3.3vw, 50px); line-height: 1.12;"><i>Based in Barcelona.</i></p>
+<p class="serif" style="margin: 0; max-width: 1100px; font-size: clamp(30px, 3.3vw, 50px); line-height: 1.12;">Brand &amp; creative designer, based in Barcelona and working worldwide. <i>I take a brand from the idea to everything people see: identity, product, campaigns and content.</i></p>
 </section>
 
 <!-- CONTENTS -->
 <section aria-label="Contents" class="wrap" style="padding-bottom: clamp(64px, 8vw, 120px);">
 <div style="border-top: 3px solid var(--ink);">
 <a class="idx" href="brand.html">
-<span class="big" style="font-size: clamp(28px, 3vw, 44px);">01</span>
-<span class="t">Brand &amp; Identity<span class="s">Kalihu, Abril Fox Studio, Dusty Fin, Nordest</span></span>
+<span class="t">Brand &amp; Identity</span>
 <span class="th"><img class="ph" src="assets/5eb4765a4c86.jpg" alt="A girl on the beach in the Kalihu classic logo tee, holding a sea snake" style="object-position: 50% 36%;"></span>
 </a>
 <a class="idx" href="ads-and-creatives.html">
-<span class="big" style="font-size: clamp(28px, 3vw, 44px);">02</span>
-<span class="t">Ads &amp; Creatives<span class="s">Kalihu, Nordest</span></span>
+<span class="t">Ads &amp; Creatives</span>
 <span class="th"><img class="ph" src="assets/4b7945b06e97.png" alt="Nordest ad: runners in black Nordest tees on a Barcelona street" style="object-position: 50% 40%;"></span>
 </a>
 <a class="idx" href="content.html">
-<span class="big" style="font-size: clamp(28px, 3vw, 44px);">03</span>
-<span class="t">Content<span class="s">Kalihu, Abril Fox Studio, Philippines, Stradbroke</span></span>
+<span class="t">Content</span>
 <span class="th"><img class="ph" src="assets/f4a2f63ce1fa.jpg" alt="A surfer hitting the lip of a blue wave" style="object-position: 50% 45%;"></span>
 </a>
 </div>
@@ -90,7 +86,7 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 <div class="stack" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 80px); align-items: start;">
 <div>
 <h2 class="big" style="font-size: clamp(80px, 10vw, 150px);">About</h2>
-<p class="serif" style="margin: 28px 0 0; font-size: clamp(24px, 2.2vw, 32px); line-height: 1.25;">I take a brand from the idea to everything people see: identity, product, campaigns and content. Six years building Kalihu taught me the whole job. <i>Hands-on: sketch, print, shoot, edit.</i></p>
+<p class="serif" style="margin: 28px 0 0; font-size: clamp(24px, 2.2vw, 32px); line-height: 1.25;">Six years building Kalihu taught me the whole job: the identity, the product, the photos, the posts and the community around it. Now I do the same for other brands. <i>Hands-on: sketch, print, shoot, edit.</i></p>
 </div>
 <dl style="margin: 0; border-top: 3px solid var(--ink);">
 <div class="row"><dt>Education</dt><dd>Graduate in Design, Elisava (Universitat Pompeu Fabra), 2023. Final project: The show of Kalihu</dd></div>
