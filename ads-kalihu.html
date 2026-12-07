@@ -7,100 +7,107 @@
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,700&amp;display=swap">
 <style>
-/* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Ads KALIHU */
-/* critique: the Ads KALIHU page keeps its zine layout; tokens, states, motion and copy brought to the floor */
-/* Hallmark · waive 24b · padding and margins in 2px steps (6, 10, 14px) · the Ads KALIHU page keeps the fine zine spacing Gerard set by eye */
-/* Hallmark · waive 83 · photographs of real work fill most of the Ads KALIHU page · a design portfolio shows the printed and photographed pieces themselves */
-/* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Ads KALIHU page · each card opens a project, it is a picture you click, not a form control */
-/* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Ads KALIHU breadcrumb names the poster, folder and number, all three are kept */
-/* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
-:root{--swatch-white:#FFFFFF;--c-e4e0d7:#E4E0D7;--faint:#6B655B;--ink:#0E0E0E;--ink-a12:rgba(14,14,14,.12);--ink-a25:rgba(14,14,14,.25);--ink-a35:rgba(14,14,14,.35);--muted:#6A645A;--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--signal:#C8321E;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'EB Garamond', Georgia, serif;--f-space-mono:'Space Mono', monospace;}
-:root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
+/* Proposal: KALIHU campaign page, magazine layout. */
+:root{--ink:#0E0E0E;--paper:#EEEBE4;--sheet:#FBFAF6;--night:#2A2A2A;--muted:#6A645A;--white:#FFFEFA;--f-a:'Archivo', system-ui, sans-serif;--f-s:'EB Garamond', Georgia, serif;--f-m:'Space Mono', monospace}
 html,body{overflow-x:clip}
-button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
-a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--signal);outline-offset:4px;transition:none}
-a:active,button:active{opacity:.7}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 body{margin:0;background:var(--paper)}
-a{color:inherit}a:hover{color:inherit}
-.grain{position:absolute;inset:0;pointer-events:none;background-image:url(assets/e985e5adb271.png);background-repeat:repeat;opacity:.55;mix-blend-mode:multiply}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.mono{font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
 .nav a{text-decoration:none;padding:12px 0}
-.nav a:hover,.nav a:focus,.nav a.on{text-decoration:underline;text-underline-offset:4px}
-.mono{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.wrap{position:relative;max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,56px)}
-.ph{font-family:var(--f-caveat); font-style: italic;font-weight:500;color:var(--faint)}
-.big{font-weight:900;letter-spacing:-0.05em;line-height:.8}
-/* index */
-.ledger{border-top:2px solid var(--ink)}
-.lh,.lr{display:grid;grid-template-columns:110px minmax(0,1.6fr) minmax(0,1fr) minmax(0,.9fr) minmax(150px,.9fr);gap:0 clamp(16px,2vw,32px);align-items:center}
-.lh{padding:8px 0;border-bottom:1px solid var(--ink)}
-.lr{padding:18px 0;border-bottom:2px solid var(--ink);text-decoration:none;color:var(--ink);transition:background .2s ease}
-.lr:hover,.lr:focus{background:var(--c-e4e0d7)}
-.lr:hover .lt,.lr:focus .lt{color:var(--signal)}
-.th{width:110px;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--sheet)}
-.th.e{display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px var(--ink-a25);font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--faint)}
-.lt{font-weight:900;font-size:clamp(26px,2.8vw,44px);line-height:.9;letter-spacing:-0.035em;text-transform:uppercase}
-.ln{display:block;margin-bottom:8px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{padding:3px 7px;border:1px solid var(--ink);font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.res{text-align:right;font-weight:900;font-size:clamp(48px,5.6vw,92px);line-height:.8;letter-spacing:-0.05em}
-.res.no{font-size:clamp(20px,2vw,28px);letter-spacing:-0.01em;color:var(--faint);text-transform:uppercase}
-.res small{display:block;margin-top:8px;font-family:var(--f-space-mono);font-weight:400;font-size:11px;letter-spacing:0;text-transform:uppercase;color:var(--muted)}
-/* inner */
-.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px clamp(24px,4vw,64px);align-items:end;padding:clamp(40px,5vw,72px) 0 clamp(28px,3vw,40px);border-bottom:2px solid var(--ink)}
-.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:2px solid var(--ink)}
-.strip>div{padding:16px clamp(12px,2vw,28px) 22px 0}
-.strip>div+div{padding-left:clamp(12px,2vw,28px);border-left:1px solid var(--ink)}
-.strip p{margin:8px 0 0;font-weight:600;font-size:17px;line-height:1.35}
-.strip b{font-weight:900;text-transform:uppercase;letter-spacing:-0.01em}
-.board{display:grid;grid-template-columns:170px minmax(0,1fr);border-bottom:2px solid var(--ink)}
-.board>.lab{padding:16px 16px 16px 0;border-right:1px solid var(--ink)}
-.board>.lab b{display:block;margin-top:6px;font-weight:900;font-size:24px;line-height:.95;letter-spacing:-0.02em;text-transform:uppercase}
-.cells{display:grid;gap:clamp(12px,1.6vw,24px);padding:clamp(16px,2vw,28px) 0 clamp(16px,2vw,28px) clamp(16px,2vw,28px)}
-.cells figure{margin:0;background:var(--sheet);padding:8px 8px 28px;position:relative;box-shadow:0 1px 0 var(--ink-a12)}
-.cells img{display:block;width:100%;object-fit:cover}
-.cells figcaption{position:absolute;left:10px;bottom:7px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.empty{display:flex;align-items:center;justify-content:center;background:var(--sheet-2);border:1px dashed var(--ink-a35);font-family:var(--f-caveat); font-style: italic;font-weight:500;font-size:24px;color:var(--faint)}
-.pnext{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:clamp(48px,6vw,88px) 0 clamp(48px,6vw,88px);padding-top:10px;border-top:2px solid var(--ink);text-decoration:none}
-.pnext b{font-weight:900;font-size:clamp(36px,4.6vw,72px);line-height:.85;letter-spacing:-0.04em;text-transform:uppercase}
-.pnext:hover b,.pnext:focus b{color:var(--signal)}
-@media (max-width:900px){.lh{display:none}.lr{grid-template-columns:80px minmax(0,1fr);gap:10px 16px}.th{width:80px}.lr>.c3,.lr>.c4{grid-column:2}.res{grid-column:1 / -1;text-align:left}.top,.strip{grid-template-columns:minmax(0,1fr)}.strip>div+div{border-left:0;border-top:1px solid var(--ink);padding-left:0}.board{grid-template-columns:minmax(0,1fr)}.board>.lab{border-right:0;border-bottom:1px solid var(--ink)}.cells{padding-left:0}}
+.nav a:hover,.nav a.on{text-decoration:underline;text-underline-offset:4px}
+.big{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.06em;line-height:.8;margin:0}
+.wrap{max-width:1440px;margin:0 auto;padding-left:clamp(16px,4vw,56px);padding-right:clamp(16px,4vw,56px);box-sizing:border-box}
+.camp{display:block;text-decoration:none;color:inherit}
+.camp .name{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.065em;line-height:.8;font-size:clamp(84px,14vw,210px);margin:0}
+.camp:hover .name,.camp:focus .name{text-decoration:underline;text-decoration-thickness:8px;text-underline-offset:14px}
+.sheet{display:flex;gap:clamp(6px,.8vw,12px);align-items:flex-end;margin-top:clamp(28px,3vw,44px)}
+.sheet figure{margin:0;flex-basis:0;min-width:0;overflow:hidden;background:#111}
+.sheet img{display:block;width:100%;height:100%;object-fit:cover}
+.r916{flex-grow:56.25;aspect-ratio:9/16}.r54{flex-grow:125;aspect-ratio:5/4}.r45{flex-grow:80;aspect-ratio:4/5}.r11{flex-grow:100;aspect-ratio:1/1}
+.meta{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,32px);margin-top:clamp(20px,2.4vw,32px);padding-top:14px;border-top:1px solid currentColor}
+.meta p{margin:0}
+.meta .line{font-family:var(--f-s);font-size:clamp(22px,2vw,30px);line-height:1.2}
+.meta .k{font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em;opacity:.7}
+.meta .v{margin-top:6px;font-weight:800;text-transform:uppercase}
+@media (max-width:900px){.sheet{flex-wrap:wrap}.sheet figure{flex:0 0 calc(33.333% - 8px)}.meta{grid-template-columns:1fr}}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:3px solid currentColor}
+.flow div{padding:16px 18px 26px 0}
+.flow div+div{padding-left:18px;border-left:1px solid currentColor}
+.flow b{display:block;font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.05em;line-height:.85;font-size:clamp(30px,3.2vw,50px)}
+.flow p{margin:12px 0 0;font-family:var(--f-s);font-size:21px;line-height:1.3}
+.ch{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-top:3px solid currentColor;padding-top:12px;margin:0 0 clamp(16px,2vw,24px)}
+.ch h2{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.04em;font-size:clamp(28px,2.6vw,40px);line-height:1;margin:0}
+.sheet.tight{margin-top:0}
+.ab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,24px);align-items:end}
+.ab figure{margin:0}
+.ab img{display:block;width:100%;height:auto}
+.ab figcaption{display:flex;align-items:baseline;gap:12px;margin-top:12px}
+.ab figcaption b{font-family:var(--f-a);font-weight:900;font-size:clamp(40px,4vw,64px);line-height:.8}
+.ab figcaption span{font-family:var(--f-s);font-style:italic;font-size:22px}
 .nx:hover span:last-child,.nx:focus span:last-child{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.half{position:relative;display:block;overflow:hidden;color:var(--white);text-decoration:none;background:#111}
+.half img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.half:hover img{transform:scale(1.03)}
+.half .n{position:absolute;left:clamp(14px,2vw,28px);right:clamp(14px,2vw,28px);bottom:clamp(18px,2vw,30px);font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.065em;line-height:.8;font-size:clamp(56px,8.4vw,124px);white-space:nowrap}
+.half .l{position:absolute;left:clamp(14px,2vw,28px);top:clamp(14px,2vw,24px);max-width:80%;font-family:var(--f-s);font-style:italic;font-size:clamp(20px,1.8vw,26px);line-height:1.15}
+.half .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.4),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 60%,rgba(0,0,0,.5))}
+@media (max-width:900px){.flow,.ab,.split{grid-template-columns:1fr!important}.flow div+div{border-left:0;padding-left:0}}
 </style>
 <style>html:not(.dc-ready) #dc-root{visibility:hidden}</style>
 </head>
 <body>
 <template id="dc-template">
-<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo); overflow: hidden;">
-<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
+<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-a); overflow: hidden;">
+
+<header style="display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-m); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
 <a href="index.html" style="text-decoration: none; padding: 12px 0;">Gerard Irurre</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a href="brand.html">Brand</a><a class="on" href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
 </header>
-<section class="wrap" aria-label="KALIHU">
-<div class="grain" aria-hidden="true"></div>
-<div class="top" style="position: relative;">
-<div><p class="mono" style="margin: 0 0 14px;">02.3: Paid social, 1:1, 4:5, 9:16</p><h1 class="big" style="margin: 0; font-size: clamp(52px, 7vw, 112px); text-transform: uppercase;">KALIHU</h1>
-<p class="mono" style="margin: 18px 0 0;">KALIHU: surf &amp; skate apparel, Maresme, creatives 2026</p></div>
-<div></div>
-</div>
-<div class="strip" style="position: relative;">
-<div><span class="mono">Objective</span><p>A paid-social set for KALIHU built on real photos of the crew and the product: bring surfers and skaters from the feed to the crew and the shop.</p></div>
-<div><span class="mono">Angles</span><p><b>Surf:</b> the water, from the Maresme to Sumbawa.<br><b>Skate:</b> the parks, no rules.<br><b>The piece:</b> the hoodie and the photo tees.<br><b>A/B:</b> one photo, three treatments: close, black &amp; white, wide.</p></div>
-<div><span class="mono">What I did</span><p>Concept, copy, art direction, photo selection and design: 10 creatives in 3 formats, plus 3 A/B variants. Real photos, big type, the wordmark as the hero.</p></div>
+
+<!-- COVER -->
+<section aria-label="KALIHU" style="position: relative; height: clamp(620px, 58vw, 840px); overflow: hidden; background: #111; color: var(--white);">
+<img src="assets/5431f781e2fd.png" alt="KALIHU, Sumbawa 2026: the crew with beers on a headland at sunset" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%;">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,0) 30%, rgba(0,0,0,0) 55%, rgba(0,0,0,.55));"></div>
+<p class="mono" style="position: absolute; right: clamp(16px, 3vw, 40px); top: 18px; margin: 0;">Paid social · 2026</p>
+<h1 class="big" style="position: absolute; left: clamp(14px, 2vw, 28px); right: clamp(14px, 2vw, 28px); bottom: clamp(18px, 2vw, 30px); font-size: clamp(90px, 17vw, 250px); letter-spacing: -0.07em; white-space: nowrap;">KALIHU</h1>
+</section>
+
+<!-- OBJECTIVE -->
+<section class="wrap" style="padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(48px, 6vw, 88px);">
+<p style="margin: 0; max-width: 1120px; font-family: var(--f-s); font-size: clamp(30px, 3.3vw, 50px); line-height: 1.12;">Bring surfers and skaters from the feed to the crew and the shop. <i>Real photos of the crew and the product, the wordmark as the hero.</i></p>
+
+</section>
+
+<!-- ANGLES -->
+<section aria-label="Angles" class="wrap" style="padding-bottom: clamp(56px, 7vw, 104px);">
+<div class="flow"><div><b>Surf</b><p>The water, from the Maresme to Sumbawa.</p></div><div><b>Skate</b><p>The parks, no rules.</p></div><div><b>The piece</b><p>The hoodie and the photo tees.</p></div><div><b>A/B</b><p>One photo, three treatments.</p></div></div>
+</section>
+
+<!-- THE CREATIVES -->
+<section aria-label="The creatives" class="wrap">
+<div class="ch"><h2>Square</h2><span class="mono">1:1, feed</span></div>
+<div class="sheet tight" style="margin-bottom: clamp(40px, 5vw, 72px);"><figure class="r11"><img src="assets/a406e24aebc0.png" alt="Black KALIHU hoodie back print over a grainy sea at dusk with a paddle surfer"></figure><figure class="r11"><img src="assets/4e25ffa1c080.png" alt="No rules, just ride: a skater in a grey KALIHU hoodie airborne in a skatepark"></figure><figure class="r11"><img src="assets/6f94733f6247.png" alt="Outline KALIHU wordmark over a girl holding a sea snake in the KALIHU tee"></figure></div>
+<div class="ch"><h2>Landscape</h2><span class="mono">5:4, feed</span></div>
+<div class="sheet tight" style="margin-bottom: clamp(40px, 5vw, 72px);"><figure class="r54"><img src="assets/5431f781e2fd.png" alt="KALIHU, Sumbawa 2026: the crew on a headland at sunset"></figure><figure class="r54"><img src="assets/3a188aa58abe.png" alt="KALIHU, The new essentials: black Tenerife tee hanging on a palm"></figure><figure class="r54"><img src="assets/97cab5d9365e.png" alt="KALIHU, Summer 2026: a girl laughing in the black Tenerife tee under palms"></figure></div>
+<div class="ch"><h2>Vertical</h2><span class="mono">9:16, stories & reels</span></div>
+<div class="sheet tight" style="margin-bottom: clamp(40px, 5vw, 72px);"><figure class="r916"><img src="assets/dfbba92a20d0.png" alt="KALIHU, Ride the wave: a surfer in silhouette on a wave"></figure><figure class="r916"><img src="assets/c1b79cbd0cce.png" alt="KALIHU, Stay rolling stay wild: a skater carving a graffiti bowl"></figure><figure class="r916"><img src="assets/c4b953143f20.png" alt="New drop, shop now: black KALIHU photo tee over the sea"></figure><figure class="r916"><img src="assets/882f18b4a173.png" alt="Feel the energy, feel KALIHU: a KALIHU tee held up in a crowd"></figure></div>
+</section>
+
+<!-- A/B -->
+<section aria-label="A/B variants" style="background: var(--night); color: var(--white);">
+<div class="wrap" style="padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(48px, 6vw, 88px);">
+<div class="ch"><h2>A/B</h2><span class="mono">Three variants</span></div>
+<div class="ab"><figure><img src="assets/ecceaa4445c8.png" alt="Variant A: surfer in a white KALIHU tee, close, colour"><figcaption><b>A</b><span>Close, colour</span></figcaption></figure><figure><img src="assets/6450804cba23.png" alt="Variant B: surfer on the wave, black and white"><figcaption><b>B</b><span>Black &amp; white</span></figcaption></figure><figure><img src="assets/47d80895b34c.png" alt="Variant C: surfer on the wave, wide, colour"><figcaption><b>C</b><span>Wide, colour</span></figcaption></figure></div>
+<p style="margin: clamp(32px, 4vw, 56px) 0 0; max-width: 900px; font-family: var(--f-s); font-style: italic; font-size: clamp(24px, 2.2vw, 32px); line-height: 1.2;">Concept, copy, art direction, photo selection and design: 10 creatives in 3 formats, plus 3 A/B variants.</p>
 </div>
 </section>
-<section class="wrap" aria-label="The creatives" style="padding-bottom: 0;">
-<p class="mono" style="position: relative; margin: clamp(40px, 5vw, 64px) 0 0; padding-bottom: 8px; border-bottom: 2px solid var(--ink);">The creatives</p>
-<div class="board"><div class="lab"><span class="mono">1:1, Feed</span><b>Square</b></div><div class="cells" style="grid-template-columns: repeat(3, minmax(0,1fr));"><figure><img src="assets/a406e24aebc0.png" alt="Black KALIHU hoodie back print over a grainy sea at dusk with a paddle surfer, Community of Maresme Surfers" style="aspect-ratio: 1 / 1;"><figcaption>1:1, Product</figcaption></figure><figure><img src="assets/4e25ffa1c080.png" alt="No rules, just ride: a skater in a grey KALIHU hoodie airborne in a skatepark, black and white" style="aspect-ratio: 1 / 1;"><figcaption>1:1, Skate</figcaption></figure><figure><img src="assets/6f94733f6247.png" alt="Outline KALIHU wordmark over a girl holding a sea snake in the KALIHU tee" style="aspect-ratio: 1 / 1;"><figcaption>1:1, Lifestyle</figcaption></figure></div></div>
-<div class="board"><div class="lab"><span class="mono">4:5, Feed</span><b>Portrait</b></div><div class="cells" style="grid-template-columns: repeat(3, minmax(0,1fr));"><figure><img src="assets/5431f781e2fd.png" alt="KALIHU, Sumbawa 2026: the crew with beers on a headland at sunset, tall white serif wordmark" style="aspect-ratio: 5 / 4;"><figcaption>Crew, Sumbawa</figcaption></figure><figure><img src="assets/3a188aa58abe.png" alt="KALIHU, The new essentials: black Tenerife tee hanging on a palm" style="aspect-ratio: 5 / 4;"><figcaption>Product, the new essentials</figcaption></figure><figure><img src="assets/97cab5d9365e.png" alt="KALIHU, Summer 2026: a girl laughing in the black Tenerife tee under palms" style="aspect-ratio: 5 / 4;"><figcaption>Lifestyle, summer 2026</figcaption></figure></div></div>
-<div class="board"><div class="lab"><span class="mono">9:16, Stories &amp; reels</span><b>Vertical</b></div><div class="cells" style="grid-template-columns: repeat(4, minmax(0,1fr));"><figure><img src="assets/dfbba92a20d0.png" alt="KALIHU, Ride the wave: a surfer in silhouette on a wave, black and white" style="aspect-ratio: 9 / 16;"><figcaption>9:16, Surf</figcaption></figure><figure><img src="assets/c1b79cbd0cce.png" alt="KALIHU, Stay rolling stay wild: a skater in the KALIHU tee carving a graffiti bowl" style="aspect-ratio: 9 / 16;"><figcaption>9:16, Skate</figcaption></figure><figure><img src="assets/c4b953143f20.png" alt="New drop, shop now: black KALIHU photo tee over the sea with a paddle boarder" style="aspect-ratio: 9 / 16;"><figcaption>9:16, New drop</figcaption></figure><figure><img src="assets/882f18b4a173.png" alt="Feel the energy, feel KALIHU: a KALIHU tee held up in a crowd, black and white" style="aspect-ratio: 9 / 16;"><figcaption>9:16, Community</figcaption></figure></div></div>
-<div class="board"><div class="lab"><span class="mono">A/B</span><b>Variants</b></div><div class="cells" style="grid-template-columns: repeat(3, minmax(0,1fr));"><figure><img src="assets/ecceaa4445c8.png" alt="Variant A: KALIHU, Sumbawa 2026, surfer in a white KALIHU tee, close crop, colour" style="aspect-ratio: 1 / 1;"><figcaption>A: Close, colour</figcaption></figure><figure><img src="assets/6450804cba23.png" alt="Variant B: KALIHU, Sumbawa 2026, surfer on the wave, black and white" style="aspect-ratio: 1 / 1;"><figcaption>B: Black &amp; white</figcaption></figure><figure><img src="assets/47d80895b34c.png" alt="Variant C: KALIHU, Sumbawa 2026, surfer on the wave, wide, colour" style="aspect-ratio: 1 / 1;"><figcaption>C: Wide, colour</figcaption></figure></div></div>
-<nav class="nx2" aria-label="Next" style="position: relative; text-align: left; max-width: 1440px; margin: clamp(48px, 6vw, 88px) auto; padding: 0 clamp(16px, 4vw, 56px); box-sizing: border-box;"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); border-top: 2px solid currentColor; border-bottom: 2px solid currentColor;"><a class="nx" href="content-kalihu-grid.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit;"><span style="font-family: 'Space Mono', ui-monospace, monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">Next in KALIHU</span><span style="display: block; margin-top: 12px; font-family: 'Archivo', system-ui, sans-serif; font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Content&nbsp;→</span></a><a class="nx" href="branding-abril-fox-studio.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit; border-left: 1px solid currentColor; padding-left: clamp(16px, 2.4vw, 32px);"><span style="font-family: 'Space Mono', ui-monospace, monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">Next project</span><span style="display: block; margin-top: 12px; font-family: 'Archivo', system-ui, sans-serif; font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Abril Fox Studio&nbsp;→</span></a></div></nav>
-</section>
-<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; border-top: 2px solid var(--ink); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">
-<a href="ads-and-creatives.html" style="text-decoration: none; padding: 12px 0;"> All campaigns</a>
+
+<nav class="nx2" aria-label="Next" style="position: relative; text-align: left; max-width: 1440px; margin: clamp(48px, 6vw, 88px) auto; padding: 0 clamp(16px, 4vw, 56px); box-sizing: border-box;"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); border-top: 2px solid currentColor; border-bottom: 2px solid currentColor;"><a class="nx" href="content-kalihu-grid.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit;"><span class="mono">Next in KALIHU</span><span style="display: block; margin-top: 12px; font-family: var(--f-a); font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Content&nbsp;→</span></a><a class="nx" href="branding-abril-fox-studio.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit; border-left: 1px solid currentColor; padding-left: clamp(16px, 2.4vw, 32px);"><span class="mono">Next project</span><span style="display: block; margin-top: 12px; font-family: var(--f-a); font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Abril Fox Studio&nbsp;→</span></a></div></nav>
+<footer style="display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; border-top: 2px solid var(--ink); font-family: var(--f-m); font-size: 11px; text-transform: uppercase;">
+<a href="index.html" style="text-decoration: none; padding: 12px 0;">Gerard Irurre</a>
 <a href="mailto:girurre5@gmail.com" style="text-decoration: none; padding: 12px 0;">girurre5@gmail.com</a>
 <span style="padding: 12px 0;">Brand &amp; Creative Designer, Barcelona</span>
 </footer>
@@ -112,6 +119,7 @@ a{color:inherit}a:hover{color:inherit}
 class Component extends DCLogic {
   renderVals() { return {}; }
 }
+
 window.__DCComponent = Component;
 </script>
 </body>

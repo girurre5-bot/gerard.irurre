@@ -7,98 +7,91 @@
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,700&amp;display=swap">
 <style>
-/* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Campaigns */
-/* critique: the Campaigns page keeps its zine layout; tokens, states, motion and copy brought to the floor */
-/* Hallmark · waive 24b · padding and margins in 2px steps (6, 10, 14px) · the Campaigns page keeps the fine zine spacing Gerard set by eye */
-/* Hallmark · waive 83 · photographs of real work fill most of the Campaigns page · a design portfolio shows the printed and photographed pieces themselves */
-/* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Campaigns page · each card opens a project, it is a picture you click, not a form control */
-/* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Campaigns breadcrumb names the poster, folder and number, all three are kept */
-/* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
-:root{--swatch-white:#FFFFFF;--c-3a3630:#3A3630;--c-e4e0d7:#E4E0D7;--faint:#6B655B;--ink:#0E0E0E;--ink-a12:rgba(14,14,14,.12);--ink-a25:rgba(14,14,14,.25);--ink-a35:rgba(14,14,14,.35);--muted:#6A645A;--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--signal:#C8321E;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'EB Garamond', Georgia, serif;--f-space-mono:'Space Mono', monospace;}
-:root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
+/* Proposal: Ads & Creatives hub as contact sheets of the real ads, magazine layout. */
+:root{--ink:#0E0E0E;--paper:#EEEBE4;--sheet:#FBFAF6;--night:#2A2A2A;--muted:#6A645A;--white:#FFFEFA;--f-a:'Archivo', system-ui, sans-serif;--f-s:'EB Garamond', Georgia, serif;--f-m:'Space Mono', monospace}
 html,body{overflow-x:clip}
-button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
-a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--signal);outline-offset:4px;transition:none}
-a:active,button:active{opacity:.7}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 body{margin:0;background:var(--paper)}
-a{color:inherit}a:hover{color:inherit}
-.grain{position:absolute;inset:0;pointer-events:none;background-image:url(assets/e985e5adb271.png);background-repeat:repeat;opacity:.55;mix-blend-mode:multiply}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.mono{font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
 .nav a{text-decoration:none;padding:12px 0}
-.nav a:hover,.nav a:focus,.nav a.on{text-decoration:underline;text-underline-offset:4px}
-.mono{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.wrap{position:relative;max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,56px)}
-.ph{font-family:var(--f-caveat); font-style: italic;font-weight:500;color:var(--faint)}
-.big{font-weight:900;letter-spacing:-0.05em;line-height:.8}
-/* index */
-.ledger{border-top:2px solid var(--ink)}
-.lh,.lr{display:grid;grid-template-columns:110px minmax(0,1.6fr) minmax(0,1fr) minmax(0,.9fr) minmax(150px,.9fr);gap:0 clamp(16px,2vw,32px);align-items:center}
-.lh{padding:8px 0;border-bottom:1px solid var(--ink)}
-.lr{padding:18px 0;border-bottom:2px solid var(--ink);text-decoration:none;color:var(--ink);transition:background .2s ease}
-.lr:hover,.lr:focus{background:var(--c-e4e0d7)}
-.lr:hover .lt,.lr:focus .lt{color:var(--signal)}
-.th{width:110px;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--sheet)}
-.th.e{display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px var(--ink-a25);font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--faint)}
-.lt{font-weight:900;font-size:clamp(26px,2.8vw,44px);line-height:.9;letter-spacing:-0.035em;text-transform:uppercase}
-.ln{display:block;margin-bottom:8px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{padding:3px 7px;border:1px solid var(--ink);font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.res{text-align:right;font-weight:900;font-size:clamp(48px,5.6vw,92px);line-height:.8;letter-spacing:-0.05em}
-.res.no{font-size:clamp(20px,2vw,28px);letter-spacing:-0.01em;color:var(--faint);text-transform:uppercase}
-.res small{display:block;margin-top:8px;font-family:var(--f-space-mono);font-weight:400;font-size:11px;letter-spacing:0;text-transform:uppercase;color:var(--muted)}
-/* inner */
-.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px clamp(24px,4vw,64px);align-items:end;padding:clamp(40px,5vw,72px) 0 clamp(28px,3vw,40px);border-bottom:2px solid var(--ink)}
-.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:2px solid var(--ink)}
-.strip>div{padding:16px clamp(12px,2vw,28px) 22px 0}
-.strip>div+div{padding-left:clamp(12px,2vw,28px);border-left:1px solid var(--ink)}
-.strip p{margin:8px 0 0;font-weight:600;font-size:17px;line-height:1.35}
-.strip b{font-weight:900;text-transform:uppercase;letter-spacing:-0.01em}
-.board{display:grid;grid-template-columns:170px minmax(0,1fr);border-bottom:2px solid var(--ink)}
-.board>.lab{padding:16px 16px 16px 0;border-right:1px solid var(--ink)}
-.board>.lab b{display:block;margin-top:6px;font-weight:900;font-size:24px;line-height:.95;letter-spacing:-0.02em;text-transform:uppercase}
-.cells{display:grid;gap:clamp(12px,1.6vw,24px);padding:clamp(16px,2vw,28px) 0 clamp(16px,2vw,28px) clamp(16px,2vw,28px)}
-.cells figure{margin:0;background:var(--sheet);padding:8px 8px 28px;position:relative;box-shadow:0 1px 0 var(--ink-a12)}
-.cells img{display:block;width:100%;object-fit:cover}
-.cells figcaption{position:absolute;left:10px;bottom:7px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.empty{display:flex;align-items:center;justify-content:center;background:var(--sheet-2);border:1px dashed var(--ink-a35);font-family:var(--f-caveat); font-style: italic;font-weight:500;font-size:24px;color:var(--faint)}
-.pnext{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:clamp(48px,6vw,88px) 0 clamp(48px,6vw,88px);padding-top:10px;border-top:2px solid var(--ink);text-decoration:none}
-.pnext b{font-weight:900;font-size:clamp(36px,4.6vw,72px);line-height:.85;letter-spacing:-0.04em;text-transform:uppercase}
-.pnext:hover b,.pnext:focus b{color:var(--signal)}
-@media (max-width:900px){.lh{display:none}.lr{grid-template-columns:80px minmax(0,1fr);gap:10px 16px}.th{width:80px}.lr>.c3,.lr>.c4{grid-column:2}.res{grid-column:1 / -1;text-align:left}.top,.strip{grid-template-columns:minmax(0,1fr)}.strip>div+div{border-left:0;border-top:1px solid var(--ink);padding-left:0}.board{grid-template-columns:minmax(0,1fr)}.board>.lab{border-right:0;border-bottom:1px solid var(--ink)}.cells{padding-left:0}}
+.nav a:hover,.nav a.on{text-decoration:underline;text-underline-offset:4px}
+.big{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.06em;line-height:.8;margin:0}
+.wrap{max-width:1440px;margin:0 auto;padding-left:clamp(16px,4vw,56px);padding-right:clamp(16px,4vw,56px);box-sizing:border-box}
+.camp{display:block;text-decoration:none;color:inherit}
+.camp .name{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.065em;line-height:.8;font-size:clamp(84px,14vw,210px);margin:0}
+.camp:hover .name,.camp:focus .name{text-decoration:underline;text-decoration-thickness:8px;text-underline-offset:14px}
+.sheet{display:flex;gap:clamp(6px,.8vw,12px);align-items:flex-end;margin-top:clamp(28px,3vw,44px)}
+.sheet figure{margin:0;flex-basis:0;min-width:0;overflow:hidden;background:#111}
+.sheet img{display:block;width:100%;height:100%;object-fit:cover}
+.r916{flex-grow:56.25;aspect-ratio:9/16}.r54{flex-grow:125;aspect-ratio:5/4}.r45{flex-grow:80;aspect-ratio:4/5}.r11{flex-grow:100;aspect-ratio:1/1}
+.meta{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,32px);margin-top:clamp(20px,2.4vw,32px);padding-top:14px;border-top:1px solid currentColor}
+.meta p{margin:0}
+.meta .line{font-family:var(--f-s);font-size:clamp(22px,2vw,30px);line-height:1.2}
+.meta .k{font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em;opacity:.7}
+.meta .v{margin-top:6px;font-weight:800;text-transform:uppercase}
+@media (max-width:900px){.sheet{flex-wrap:wrap}.sheet figure{flex:0 0 calc(33.333% - 8px)}.meta{grid-template-columns:1fr}}
 </style>
 <style>html:not(.dc-ready) #dc-root{visibility:hidden}</style>
 </head>
 <body>
 <template id="dc-template">
-<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo); overflow: hidden;">
-<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
+<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-a); overflow: hidden;">
+
+<header style="display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-m); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
 <a href="index.html" style="text-decoration: none; padding: 12px 0;">Gerard Irurre</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a href="brand.html">Brand</a><a class="on" href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
 </header>
-<section class="wrap" aria-label="Ads &amp; Creatives" style="padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(28px, 3vw, 44px);">
-<div class="grain" aria-hidden="true"></div>
-<div style="position: relative; display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink);" class="mono"><span>02 campaigns</span><span>Gerard Irurre</span></div>
-<div style="position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 40px; margin-top: clamp(24px, 3vw, 40px);">
-<h1 class="big" style="margin: 0; font-size: clamp(64px, 10vw, 156px); text-transform: uppercase;">Ads &amp;<br>Creatives</h1>
 
-</div>
+<!-- TITLE -->
+<section class="wrap" style="padding-top: clamp(28px, 4vw, 56px); padding-bottom: clamp(40px, 5vw, 72px);">
+<h1 class="big" style="font-size: clamp(76px, 12.4vw, 184px); letter-spacing: -0.065em;">Ads &amp;<br>Creatives</h1>
 </section>
-<section class="wrap" aria-label="Campaigns" style="padding-bottom: clamp(56px, 7vw, 104px);">
-<div class="ledger">
-<div class="lh mono"><span></span><span>Campaign</span><span>Client, year</span><span>Formats</span><span style="text-align: right"><br></span></div>
-<a class="lr" href="ads-kalihu.html"><img class="th" src="assets/ecceaa4445c8.png" alt="KALIHU Sumbawa 2026 ad: a surfer in the white KALIHU tee on a wave" loading="lazy" style="aspect-ratio: 1 / 1;"><span><span class="mono ln">02.3</span><span class="lt">KALIHU</span><span style="display: block; margin-top: 10px; font-weight: 600; font-size: 15px; line-height: 1.35; color: var(--c-3a3630); max-width: 460px">Sell the tees and hoodies with real photos of the crew, from the Maresme to Sumbawa.</span></span><span class="c3 mono" style="line-height: 1.6">KALIHU, surf &amp; skate apparel<br>2026</span><span class="c4"><span class="chips"><span class="chip">1:1</span><span class="chip">4:5</span><span class="chip">9:16</span></span></span><span class="res no"><br><small><br></small></span></a>
-<a class="lr" href="ads-nordest.html"><img class="th" src="assets/4b7945b06e97.png" alt="Nordest Run together ad: runners in black Nordest tees on a Barcelona street" loading="lazy" style="aspect-ratio: 1 / 1;">
-<span><span class="mono ln">02.2</span><span class="lt">Nordest Running Club</span><span style="display:block;margin-top:10px;font-weight:600;font-size:15px;line-height:1.35;color:var(--c-3a3630);max-width:460px;">Concept ads: make runners follow the club and want the kit.</span></span>
-<span class="c3 mono" style="line-height:1.6;">Concept, self-initiated<br>2026</span>
-<span class="c4"><span class="chips"><span class="chip">1:1</span><span class="chip">4:5</span><span class="chip">9:16</span></span></span>
-<span class="res no"><br></span>
+
+<!-- KALIHU -->
+<section aria-label="KALIHU" style="background: var(--night); color: var(--white);">
+<a class="camp wrap" href="ads-kalihu.html" style="padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(48px, 6vw, 88px);">
+<p class="name">KALIHU</p>
+<div class="sheet">
+<figure class="r916"><img src="assets/dfbba92a20d0.png" alt="KALIHU, Ride the wave: a surfer in silhouette on a wave, black and white"></figure>
+<figure class="r54"><img src="assets/97cab5d9365e.png" alt="KALIHU, Summer 2026: a girl laughing in the black Tenerife tee under palms"></figure>
+<figure class="r11"><img src="assets/a406e24aebc0.png" alt="Black KALIHU hoodie back print over a grainy sea at dusk with a paddle surfer"></figure>
+<figure class="r916"><img src="assets/c1b79cbd0cce.png" alt="KALIHU, Stay rolling stay wild: a skater in the KALIHU tee carving a graffiti bowl"></figure>
+<figure class="r54"><img src="assets/5431f781e2fd.png" alt="KALIHU, Sumbawa 2026: the crew with beers on a headland at sunset"></figure>
+<figure class="r11"><img src="assets/4e25ffa1c080.png" alt="No rules, just ride: a skater in a grey KALIHU hoodie airborne in a skatepark"></figure>
+</div>
+<div class="meta">
+<p class="line">Sell the tees and hoodies with real photos of the crew, from the Maresme to Sumbawa.</p>
+<div><p class="k">Client</p><p class="v">KALIHU, 2026</p></div>
+<div><p class="k">Formats</p><p class="v">1:1 · 5:4 · 9:16</p></div>
+</div>
 </a>
-</div>
 </section>
-<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; border-top: 2px solid var(--ink); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">
-<a href="brand.html" style="text-decoration: none; padding: 12px 0;"> Brand</a>
+
+<!-- NORDEST -->
+<section aria-label="Nordest Running Club" style="background: var(--paper); color: var(--ink);">
+<a class="camp wrap" href="ads-nordest.html" style="padding-top: clamp(48px, 6vw, 88px); padding-bottom: clamp(56px, 7vw, 104px);">
+<p class="name">Nordest</p>
+<div class="sheet">
+<figure class="r11"><img src="assets/4b7945b06e97.png" alt="Run together: runners in black Nordest tees on a Barcelona street"></figure>
+<figure class="r916"><img src="assets/db2d1b56c983.png" alt="Join the running club: Nordest runners on a coastal road at sunset"></figure>
+<figure class="r45"><img src="assets/bdf833721f08.png" alt="Run / Train / Connect: Nordest runners on a coastal road at sunset"></figure>
+<figure class="r11"><img src="assets/c5127ef73ae3.png" alt="Ultralight tee: the cream tee with the black Nordest horse on the back"></figure>
+<figure class="r916"><img src="assets/6e8664902639.png" alt="Push your pace: a runner in the black Nordest kit on a coastal road"></figure>
+<figure class="r45"><img src="assets/30c4ce74afff.png" alt="Product drop: runner in the Nordest kit next to the tee, shorts, cap and socks"></figure>
+</div>
+<div class="meta">
+<p class="line">Concept ads: make runners follow the club and want the kit.</p>
+<div><p class="k">Client</p><p class="v">Concept, self-initiated, 2026</p></div>
+<div><p class="k">Formats</p><p class="v">1:1 · 4:5 · 9:16</p></div>
+</div>
+</a>
+</section>
+
+<footer style="display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; border-top: 2px solid var(--ink); font-family: var(--f-m); font-size: 11px; text-transform: uppercase;">
+<a href="index.html" style="text-decoration: none; padding: 12px 0;">Gerard Irurre</a>
 <a href="mailto:girurre5@gmail.com" style="text-decoration: none; padding: 12px 0;">girurre5@gmail.com</a>
 <span style="padding: 12px 0;">Brand &amp; Creative Designer, Barcelona</span>
 </footer>
@@ -110,6 +103,7 @@ a{color:inherit}a:hover{color:inherit}
 class Component extends DCLogic {
   renderVals() { return {}; }
 }
+
 window.__DCComponent = Component;
 </script>
 </body>

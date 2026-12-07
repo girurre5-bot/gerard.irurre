@@ -5,194 +5,107 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abril Fox Studio | Web design | Gerard Irurre</title>
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Space+Mono:wght@400;700&amp;family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;family=Mrs+Saint+Delafield&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,700&amp;display=swap">
 <style>
-/* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Web AbrilFox */
-/* critique: the Web AbrilFox page keeps its zine layout; tokens, states, motion and copy brought to the floor */
-/* Hallmark · waive 24b · padding and margins in 2px steps (6, 10, 14px) · the Web AbrilFox page keeps the fine zine spacing Gerard set by eye */
-/* Hallmark · waive 83 · photographs of real work fill most of the Web AbrilFox page · a design portfolio shows the printed and photographed pieces themselves */
-/* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Web AbrilFox page · each card opens a project, it is a picture you click, not a form control */
-/* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Web AbrilFox breadcrumb names the poster, folder and number, all three are kept */
-/* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
-:root{--faint:#6B655B;--fog:#CFCFCF;--ink:#0E0E0E;--ink-a16:rgba(14,14,14,.16);--ink-a18:rgba(14,14,14,.18);--ink-a35:rgba(14,14,14,.35);--ink-a55:rgba(14,14,14,.55);--muted:#6A645A;--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--sheet-a92:rgba(251,250,246,.92);--signal:#C8321E;--white:#FFFEFA;--swatch-white:#FFFFFF;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'EB Garamond', Georgia, serif;--f-space-mono:'Space Mono', monospace;--f-cormorant:'Cormorant Garamond', Georgia, serif;--f-delafield:'Mrs Saint Delafield', cursive;--cream:#F6F1E7;--ivory:#FBF8F1;--film:#1A1A1A;--ink-a07:rgba(14,14,14,.07);--ink-a25:rgba(14,14,14,.25);}
-:root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
+/* Proposal: Web Abril Fox Studio in the magazine layout. */
+:root{--ink:#0E0E0E;--paper:#EEEBE4;--sheet:#FBFAF6;--night:#2A2A2A;--muted:#6A645A;--white:#FFFEFA;--k-black:#231F20;--k-bone:#F1EEEC;--k-grey:#999FA2;--k-orange:#E9521B;--f-a:'Archivo', system-ui, sans-serif;--f-s:'EB Garamond', Georgia, serif;--f-m:'Space Mono', monospace;--f-h:'Helvetica Neue', Helvetica, Arial, sans-serif}
 html,body{overflow-x:clip}
-button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
-a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--signal);outline-offset:4px;transition:none}
-a:active,button:active{opacity:.7}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 body{margin:0;background:var(--paper)}
-a{color:inherit}a:hover{color:inherit}
-.grain{position:absolute;inset:0;pointer-events:none;background-image:url(assets/e985e5adb271.png);background-repeat:repeat;opacity:.55;mix-blend-mode:multiply}
-.t1{background:url(assets/0f13f55e5321.png) center/100% 100% no-repeat}
-.t2{background:url(assets/c73f49ea2a15.png) center/100% 100% no-repeat}
-.tape1{background:url(assets/5d264df71453.png) center/100% 100% no-repeat}
-.tape2{background:url(assets/e5c109c687ad.png) center/100% 100% no-repeat}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.mono{font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
 .nav a{text-decoration:none;padding:12px 0}
-.nav a:hover,.nav a:focus,.nav a.on{text-decoration:underline;text-underline-offset:4px}
-.lined{background-color:var(--sheet);background-image:repeating-linear-gradient(to bottom,transparent 0 46px,var(--ink-a55) 46px 47px)}
-.sheet{position:relative;box-sizing:border-box;background:var(--sheet);padding:clamp(24px,3vw,40px);box-shadow:0 12px 30px var(--ink-a16)}
-.mono{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.hand{font-family:var(--f-caveat); font-style: italic;font-weight:500;color:var(--signal)}
-.ph{font-family:var(--f-caveat); font-style: italic;font-weight:500;color:var(--faint)}
-.row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--ink)}
-.prow{display:grid;grid-template-columns:minmax(90px,140px) minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--ink)}
-.print{position:relative;display:block;margin:0;background:var(--white);padding:10px 10px 30px;box-shadow:0 10px 26px var(--ink-a18)}
-.print figcaption{position:absolute;left:12px;bottom:8px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.empty{display:flex;align-items:center;justify-content:center;background:var(--sheet-2);border:1px dashed var(--ink-a35);font-family:var(--f-caveat); font-style: italic;font-weight:500;font-size:26px;color:var(--faint);text-align:center}
-.stamp{display:inline-block;padding:6px 14px;border:3px solid var(--signal);background:var(--sheet-a92);color:var(--signal);font-family:var(--f-space-mono);font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;transform:rotate(-6deg)}
-.next:hover .next-t,.next:focus .next-t{text-decoration:underline;text-decoration-thickness:4px}
-.vmeta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);margin:0}
-.vmeta div{padding:12px 14px 14px 0}
-.vmeta dt{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
-.vmeta dd{margin:6px 0 0;font-weight:700;font-size:15px;text-transform:uppercase;line-height:1.25}
-
-.af{font-family:var(--f-cormorant);font-weight:500}
-.sh-in{background:var(--cream);padding:clamp(16px,2vw,24px);border:1px solid var(--ink-a25)}
-.tree{list-style:none;margin:0;padding:0;font-family:var(--f-space-mono);font-size:13px;line-height:1.9}
-.tree ul{list-style:none;margin:0;padding:0 0 0 22px;border-left:1px solid var(--ink-a35)}
-.tree li::before{content:'';display:inline-block;width:12px;border-top:1px solid var(--ink-a35);vertical-align:middle;margin-right:8px}
-.flow{list-style:none;margin:0;padding:0;counter-reset:f}
-.flow li{position:relative;padding:12px 0 12px 46px;border-top:1px solid var(--ink-a25)}
-.flow li:first-child{border-top:0}
-.flow li::before{counter-increment:f;content:counter(f);position:absolute;left:0;top:10px;width:30px;height:30px;border:1px solid var(--ink);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--f-cormorant);font-size:18px}
-.flow li+li::after{content:'↓';position:absolute;left:11px;top:-14px;font-size:14px;background:var(--cream);color:var(--muted)}
-.flow b{display:block;font-family:var(--f-cormorant);font-weight:500;font-size:24px;line-height:1.05}
-.flow span{font-size:14px;color:var(--muted)}
-.wf{display:grid;gap:6px;background:var(--ivory);border:1px solid var(--ink-a25);padding:10px}
-.wf i{display:block;background:var(--ink-a07);border:1px solid var(--ink-a25)}
-.uic{background:var(--ivory);border:1px solid var(--ink-a25);padding:12px 14px}
-.sw{display:flex;gap:10px;align-items:center;font-size:14px}
-.sw i{width:34px;height:34px;border:1px solid var(--ink-a25);flex:none}
-@media (max-width:760px){.two{grid-template-columns:minmax(0,1fr)!important}}
-@media (max-width:900px){.vmeta{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+.nav a:hover,.nav a.on{text-decoration:underline;text-underline-offset:4px}
+.ph{display:block;width:100%;height:100%;object-fit:cover}
+.big{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.06em;line-height:.8;margin:0}
+.wrap{max-width:1440px;margin:0 auto;padding-left:clamp(16px,4vw,56px);padding-right:clamp(16px,4vw,56px);box-sizing:border-box}
+.ch{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-top:3px solid currentColor;padding-top:12px;margin:0 0 clamp(20px,2.4vw,32px)}
+.ch h2{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.04em;font-size:clamp(28px,2.6vw,40px);line-height:1;margin:0}
+.lg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,.8vw,12px)}
+.lg figure{position:relative;margin:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.lg figure img{display:block;height:auto}
+.lg figcaption{position:absolute;left:12px;bottom:10px;font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.sw{display:flex;height:clamp(360px,36vw,520px)}
+.sw div{position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(12px,1.4vw,20px);box-sizing:border-box;min-width:0}
+.sw b{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.03em;font-size:clamp(16px,1.5vw,22px);line-height:1}
+.sw span{display:block;margin-top:6px;font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
 .nx:hover span:last-child,.nx:focus span:last-child{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+@media (max-width:900px){.lg,.stack{grid-template-columns:1fr!important}.lg figure{grid-column:auto!important;aspect-ratio:4/3!important}.sw{flex-direction:column;height:auto}.sw div{flex:none!important;height:120px}}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:3px solid var(--ink)}
+.flow div{padding:16px 18px 26px 0}
+.flow div+div{padding-left:18px;border-left:1px solid var(--ink)}
+.flow .n{font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.flow b{display:block;margin-top:14px;font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.05em;line-height:.85;font-size:clamp(34px,3.6vw,56px)}
+.flow p{margin:12px 0 0;font-family:var(--f-s);font-size:21px;line-height:1.3}
+.shot{margin:0}
+.shot img{display:block;width:100%;height:auto;border:1px solid var(--ink)}
+.shot figcaption{margin-top:10px;font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+@media (max-width:900px){.flow{grid-template-columns:1fr 1fr}.flow div+div{border-left:0;padding-left:0}}
 </style>
 <style>html:not(.dc-ready) #dc-root{visibility:hidden}</style>
 </head>
 <body>
 <template id="dc-template">
-<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo); overflow: hidden;">
+<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-a); overflow: hidden;">
 
-<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
+<header style="position: absolute; left: 0; right: 0; top: 0; z-index: 3; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-m); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink);">
 <a href="index.html" style="text-decoration: none; padding: 12px 0;">Gerard Irurre</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a class="on" href="brand.html">Brand</a><a href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
 </header>
 
-<!-- HERO -->
-
-
-<!-- INTRO -->
-<section aria-label="Abril Fox Studio, web design" style="position: relative; height: clamp(560px, 56vw, 840px); overflow: hidden; background: var(--fog);">
-<img src="assets/ac434f6f00b7.jpg" alt="Abril Fox Studio website, desktop home: top bar and a collage of wedding photos" style="position: absolute; left: 0; right: 0; top: 0px; width: 1440px; height: 806px; object-fit: cover; object-position: 50% 0%">
-
-<div class="t2" style="position: absolute; left: -2%; right: -2%; top: 52%; height: clamp(220px, 24vw, 350px); display: flex; flex-direction: column; justify-content: center; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
-<h1 style="margin: 0; font-weight: 900; font-size: clamp(44px, 8.2vw, 128px); line-height: 0.8; letter-spacing: -0.05em; text-transform: uppercase;">Abril Fox Studio</h1>
-<p class="mono" style="margin: 14px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px;"><span>Web design</span><span>Weddings &amp; stories</span><span>2026</span></p>
-</div>
-</section><section class="pw-intro" style="position: relative; max-width: 1440px; margin: 0 auto; padding: clamp(40px, 5vw, 72px) clamp(16px, 4vw, 56px) clamp(56px, 7vw, 96px);">
-<div class="grain" aria-hidden="true"></div>
-<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>Abril Fox Studio</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Role</dt><dd>Design &amp; front-end</dd></div><div><dt>Tags</dt><dd>Editorial web, weddings, gallery, responsive</dd></div></dl>
+<!-- COVER -->
+<section aria-label="Abril Fox Studio, web design" style="position: relative; background: var(--paper); overflow: hidden; padding-top: 52px;">
+<div style="height: clamp(460px, 46vw, 660px); overflow: hidden; border-bottom: 1px solid var(--ink);"><img class="ph" src="assets/ac434f6f00b7.jpg" alt="Abril Fox Studio website, desktop home: top bar and a collage of wedding photos" style="object-position: 50% 0%;"></div>
+<h1 class="big" style="position: relative; margin-top: -0.4em; padding: 0 clamp(14px, 2vw, 28px); font-size: clamp(64px, 12vw, 176px); letter-spacing: -0.065em; white-space: nowrap; color: var(--ink);">Web design</h1>
 </section>
 
-<!-- BRIEF / CONCEPT -->
-<section style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink);">
-<div style="padding: 20px clamp(0px, 2vw, 32px) 28px 0;">
-<p class="mono" style="margin: 0 0 12px;">02: Brief</p>
-<p style="margin: 0; font-weight: 900; font-size: clamp(26px, 2.6vw, 40px); line-height: 0.98; letter-spacing: -0.03em; text-transform: uppercase;">A website for a photographer couple that makes other couples want the same.</p>
-<p style="margin: 16px 0 0; font-weight: 600; font-size: 17px; line-height: 1.45; max-width: 52ch;">A warm, visual site for a Barcelona wedding studio: real weddings and real stories, so couples connect with the way the studio sees a day and write to book theirs. Contact always one tap away.</p>
-</div>
-<div style="padding: 20px 0 28px clamp(0px, 2vw, 32px);">
-<p class="mono" style="margin: 0 0 12px;">03: Concept</p>
-<p style="margin: 0; font-weight: 900; font-size: clamp(26px, 2.6vw, 40px); line-height: 0.98; letter-spacing: -0.03em; text-transform: uppercase;">Editorial desire &amp; film grain.</p>
-<p style="margin: 16px 0 0; font-weight: 600; font-size: 17px; line-height: 1.45; max-width: 52ch;">Warm cream ground, delicate serif type, asymmetric compositions and documentary, analogue photos, some still in their negative borders. The emotion and the light of the day lead; the menu (Weddings, Stories) and Contact stay clear and close.</p>
-</div>
+<!-- CONCEPT -->
+<section class="wrap" style="padding-top: clamp(32px, 4vw, 56px); padding-bottom: clamp(56px, 7vw, 104px);">
+<p class="mono" style="margin: 0 0 16px;">Abril Fox Studio · 2026</p>
+<p style="margin: 0; max-width: 1120px; font-family: var(--f-s); font-size: clamp(30px, 3.3vw, 50px); line-height: 1.12;">A website for a photographer couple that makes other couples want the same. <i>Editorial desire and film grain.</i></p>
+</section>
+
+<!-- FLOW -->
+<section aria-label="Flow" class="wrap" style="padding-bottom: clamp(56px, 7vw, 104px);">
+<div class="ch" style="border-top: 0; padding-top: 0;"><h2>Four pages, one goal</h2><span class="mono">The message</span></div>
+<div class="flow">
+<div><span class="n">01</span><b>Home</b><p>The collage: the emotional hook and the mood.</p></div>
+<div><span class="n">02</span><b>Gallery</b><p>Weddings or Stories.</p></div>
+<div><span class="n">03</span><b>A story</b><p>The place and the couple's names.</p></div>
+<div><span class="n">04</span><b>Contact</b><p>Date, venue and a short note.</p></div>
 </div>
 </section>
-<!-- SHEETS 04 + 05 -->
-<section style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px); display: flex; flex-wrap: wrap; gap: 64px clamp(32px, 4vw, 64px); align-items: flex-start;">
-<div class="grain" aria-hidden="true"></div>
-<article class="sheet" style="flex: 1 1 560px; min-width: 0; transform: rotate(-1deg);"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -16px; width: 120px; height: 34px; margin-left: -60px; transform: rotate(-3deg);"></span>
-<p class="mono" style="margin: 0; display: flex; justify-content: space-between;"><span>Sheet 04</span><span>Sitemap &amp; flow</span></p>
-<div class="two" style="margin-top: 24px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 20px;">
+
+<!-- SCREENS -->
+<section aria-label="Key screens" class="wrap" style="padding-bottom: clamp(56px, 7vw, 104px);">
+<div class="ch"><h2>Key screens</h2><span class="mono">Desktop</span></div>
+<div class="stack" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 44px); align-items: start;">
+<figure class="shot"><img src="assets/c53869c384fa.jpg" alt="Weddings gallery, desktop: three vertical 2:3 cards with place and names underneath"><figcaption>Gallery: 3 columns, 2:3, place and names</figcaption></figure>
+<figure class="shot" style="margin-top: clamp(0px, 8vw, 120px);"><img src="assets/368fb7c1055c.jpg" alt="Contact page, desktop: title, a personal note, links, the signature and a black-and-white photo"><figcaption>Contact: a personal note, the signature, one photo</figcaption></figure>
+</div>
+</section>
+
+<!-- MOBILE -->
+<section aria-label="Mobile" style="background: var(--night); color: var(--white);">
+<div class="wrap" style="padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(48px, 6vw, 88px);">
+<div class="stack" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(20px, 3vw, 44px); align-items: end;">
+<figure class="shot"><img src="assets/ed1eb1d20207.jpg" alt="Mobile: the Portfolio page as one column of photos, one in a film border" style="border-color: #555;"><figcaption>Mobile: photo scroll</figcaption></figure>
+<figure class="shot"><img src="assets/20df3d67eeaf.jpg" alt="Mobile: the full-screen serif menu open over the photo stack" style="border-color: #555;"><figcaption>Mobile: menu</figcaption></figure>
 <div>
-<p class="mono" style="margin: 0 0 10px; color: var(--muted);">Site architecture</p>
-<div class="sh-in"><ul class="tree"><li>/ Home, editorial collage</li><li>/gallery<ul><li>Weddings</li><li>Stories</li></ul></li><li>/about</li><li>/contact, booking &amp; info</li></ul>
-<p style="margin: 14px 0 0; padding-top: 10px; border-top: 1px dashed var(--ink-a35); font-family: var(--f-space-mono); font-size: 12px; line-height: 1.6;">+ Menu overlay:<br>Portfolio · Gallery · About · Contact</p></div>
-<p class="mono" style="margin: 22px 0 8px; color: var(--muted);">Key UX rule</p>
-<p style="margin: 0; font-weight: 600; font-size: 18px; line-height: 1.4;">Make them feel it first, through the pace of the photos. Then give direct paths: email, Instagram, TikTok.</p>
-</div>
-<div>
-<p class="mono" style="margin: 0 0 10px; color: var(--muted);">Primary user flow</p>
-<div class="sh-in"><ol class="flow"><li><b>Home collage</b><span>The emotional hook and the mood.</span></li><li><b>Menu, Gallery</b><span>Weddings or Stories.</span></li><li><b>A story</b><span>The place and the couple’s names.</span></li><li><b>Contact</b><span>Date, venue and a short note.</span></li></ol></div>
+<p class="big" style="font-size: clamp(56px, 6vw, 96px);">Live</p>
+<p style="margin: 20px 0 0; font-family: var(--f-s); font-style: italic; font-size: clamp(26px, 2.4vw, 36px); line-height: 1.12;">And still growing: every new wedding becomes a story.</p>
 </div>
 </div>
-<p class="hand" style="position: relative; margin: 18px 0 0; font-size: 26px; transform: rotate(-1deg);">four pages, one goal: the message</p>
-</article>
-<article class="sheet" style="flex: 1 1 560px; min-width: 0; margin-top: clamp(0px, 6vw, 96px); transform: rotate(1.2deg);"><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -16px; width: 120px; height: 34px; margin-left: -60px; transform: rotate(3deg);"></span>
-<p class="mono" style="margin: 0; display: flex; justify-content: space-between;"><span>Sheet 05</span><span>UI system &amp; grid</span></p>
-<div class="two" style="margin-top: 24px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px;">
-<div>
-<p class="mono" style="margin: 0 0 10px; color: var(--muted);">Grid &amp; layout</p>
-<div style="display: grid; grid-template-columns: 1.4fr 1fr 0.55fr; gap: 10px; align-items: end;">
-<figure style="margin: 0;"><div class="wf" style="grid-template-columns: 1.2fr 1fr; grid-template-rows: 34px 34px 22px;"><i style="grid-row: span 2;"></i><i></i><i></i><i style="grid-column: span 2;"></i></div><figcaption class="mono" style="margin-top: 6px; font-size: 10px;">Desktop home: asymmetric collage</figcaption></figure>
-<figure style="margin: 0;"><div class="wf" style="grid-template-columns: repeat(3, 1fr);"><i style="aspect-ratio: 2 / 3;"></i><i style="aspect-ratio: 2 / 3;"></i><i style="aspect-ratio: 2 / 3;"></i></div><figcaption class="mono" style="margin-top: 6px; font-size: 10px;">Gallery: 3 col, 2:3</figcaption></figure>
-<figure style="margin: 0;"><div class="wf"><i style="height: 26px;"></i><i style="height: 26px;"></i><i style="height: 26px;"></i></div><figcaption class="mono" style="margin-top: 6px; font-size: 10px;">Mobile: one column</figcaption></figure>
-</div>
-<p class="mono" style="margin: 22px 0 10px; color: var(--muted);">Surface &amp; type</p>
-<div style="display: grid; gap: 8px;">
-<div class="sw"><i style="background: var(--cream);"></i><span>Ground: warm cream, ivory</span></div>
-<div class="sw"><i style="background: var(--film);"></i><span>Film borders on real wedding photos</span></div>
-<div class="sw"><span class="af" style="width: 34px; text-align: center; font-size: 30px; line-height: 1;">Aa</span><span><span class="af" style="font-size: 19px;">Refined serif</span> for titles, a clean sans for text</span></div>
-</div>
-</div>
-<div>
-<p class="mono" style="margin: 0 0 10px; color: var(--muted);">Components</p>
-<div style="display: grid; gap: 12px;">
-<div class="uic" style="display: flex; justify-content: space-between; align-items: center;"><span class="af" style="font-size: 20px;">Abril Fox Studio</span><span class="mono" style="font-size: 10px;">Menu ☰</span></div>
-<div class="uic" style="display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 12px; align-items: end;"><span style="display: block; aspect-ratio: 2 / 3; background: var(--ink-a07); border: 6px solid var(--film);"></span><span><span class="mono" style="display: block; font-size: 10px; color: var(--muted);">Sant Pol de Mar, Barcelona</span><span class="af" style="font-size: 22px;">Judit &amp; Nacho</span><span class="mono" style="display: block; margin-top: 4px; font-size: 10px;">Gallery card, 2:3</span></span></div>
-<div class="uic"><span class="af" style="display: block; font-size: 22px;">Contact</span><span style="display: block; margin-top: 4px; font-size: 13px; line-height: 1.45;">A personal note, email, Instagram, TikTok</span><span style="display: block; margin-top: 4px; font-family: var(--f-delafield); font-size: 30px; line-height: 1;">Abril y Gerard</span></div>
-</div>
-</div>
-</div>
-<p class="hand" style="margin: 20px 0 0; padding-top: 12px; border-top: 1px solid var(--ink); font-size: 26px; line-height: 1.15;">Soft cream surfaces and delicate serif titles, so the grain, the movement and the candid moments carry the emotion.</p>
-</article>
-</section>
-<!-- SHEET 06 KEY SCREENS -->
-<section aria-label="Key screens and UX" style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
-<div class="grain" aria-hidden="true"></div>
-<p class="mono" style="position: relative; margin: 0 0 40px; padding: 8px 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); display: flex; justify-content: space-between;"><span>Sheet 06: Key screens &amp; UX</span><span>Contact · Gallery</span></p>
-<div style="position: relative; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: clamp(32px, 4vw, 56px) clamp(24px, 3vw, 44px);">
-<figure class="print" style="flex: 1 1 520px; min-width: 0; max-width: 640px; transform: rotate(-1.5deg);"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/368fb7c1055c.jpg" alt="Contact page, desktop: title, a personal note, links, the signature and a black-and-white photo in a film border" style="display: block; width: 100%; height: auto;" width="1914" height="888"><figcaption>Contact: two columns, story + signature, photo in film border</figcaption></figure>
-<figure class="print" style="flex: 1 1 520px; min-width: 0; max-width: 640px; margin-top: clamp(0px, 4vw, 64px); transform: rotate(1.5deg);"><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/c53869c384fa.jpg" alt="Weddings gallery, desktop: three vertical 2:3 cards with place and names underneath" style="display: block; width: 100%; height: auto;" width="1840" height="735"><figcaption>Gallery: 3 columns, 2:3 cards, place + names</figcaption></figure>
 </div>
 </section>
-<!-- SHEET 07 RESPONSIVE & LIVE -->
-<section aria-label="Responsive and live" style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
-<div class="grain" aria-hidden="true"></div>
-<p class="mono" style="position: relative; margin: 0 0 40px; padding: 8px 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); display: flex; justify-content: space-between;"><span>Sheet 07: Responsive &amp; live</span><span>girurre5-bot.github.io</span></p>
-<div class="ap" style="position: relative; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: clamp(32px, 4vw, 56px) clamp(24px, 3vw, 44px);">
-<figure class="print" style="flex: 1 1 100%; min-width: 0; max-width: 900px; transform: rotate(-1.2deg);"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/ac434f6f00b7.jpg" alt="Desktop home: the asymmetric photo collage under the top bar" style="display: block; width: 100%; height: auto;" width="1918" height="886"><figcaption>01. Desktop home &amp; collage</figcaption></figure>
-<figure class="print" style="flex: 0 1 380px; min-width: 0; margin-top: clamp(0px, 4vw, 56px); transform: rotate(2deg);"><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/ed1eb1d20207.jpg" alt="Mobile: the Portfolio page as one column of photos, one in a film border" style="display: block; width: 100%; height: auto;" width="900" height="1473"><figcaption>02. Mobile: photo scroll</figcaption></figure>
-<figure class="print" style="flex: 0 1 380px; min-width: 0; transform: rotate(-1deg);"><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/20df3d67eeaf.jpg" alt="Mobile: the full-screen serif menu open over the photo stack" style="display: block; width: 100%; height: auto;" width="900" height="1473"><figcaption>03. Mobile: menu overlay</figcaption></figure>
-</div>
-</section>
+<div style="height: clamp(48px, 6vw, 88px);"></div>
 
-<!-- CLOSING -->
-<section aria-label="Closing" style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) clamp(64px, 8vw, 120px);">
-<div class="grain" aria-hidden="true"></div>
-<p style="position: relative; margin: 0; padding-top: 14px; border-top: 2px solid var(--ink); font-family: var(--f-caveat); font-style: italic; font-weight: 500; font-size: clamp(30px, 3vw, 44px); line-height: 1.1; color: var(--signal);">Live, and still growing: every new wedding becomes a story.</p>
-</section>
+<nav class="nx2" aria-label="Next" style="position: relative; text-align: left; max-width: 1440px; margin: 0 auto clamp(48px, 6vw, 88px); padding: 0 clamp(16px, 4vw, 56px); box-sizing: border-box;"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); border-top: 2px solid currentColor; border-bottom: 2px solid currentColor;"><a class="nx" href="content-abril-fox-studio.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit;"><span class="mono">Next in Abril Fox Studio</span><span style="display: block; margin-top: 12px; font-family: var(--f-a); font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Content&nbsp;→</span></a><a class="nx" href="product-nordest.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit; border-left: 1px solid currentColor; padding-left: clamp(16px, 2.4vw, 32px);"><span class="mono">Next project</span><span style="display: block; margin-top: 12px; font-family: var(--f-a); font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Nordest&nbsp;→</span></a></div></nav>
 
-
-
-<nav class="nx2" aria-label="Next" style="position: relative; text-align: left; max-width: 1440px; margin: clamp(48px, 6vw, 88px) auto; padding: 0 clamp(16px, 4vw, 56px); box-sizing: border-box;"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); border-top: 2px solid currentColor; border-bottom: 2px solid currentColor;"><a class="nx" href="content-abril-fox-studio.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit;"><span style="font-family: 'Space Mono', ui-monospace, monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">Next in Abril Fox Studio</span><span style="display: block; margin-top: 12px; font-family: 'Archivo', system-ui, sans-serif; font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Content&nbsp;→</span></a><a class="nx" href="product-nordest.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit; border-left: 1px solid currentColor; padding-left: clamp(16px, 2.4vw, 32px);"><span style="font-family: 'Space Mono', ui-monospace, monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">Next project</span><span style="display: block; margin-top: 12px; font-family: 'Archivo', system-ui, sans-serif; font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Nordest&nbsp;→</span></a></div></nav>
-
-<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">
-<a href="brand.html" style="text-decoration: none; padding: 12px 0;"> All web design</a>
+<footer style="display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: var(--f-m); font-size: 11px; text-transform: uppercase;">
+<a href="brand.html" style="text-decoration: none; padding: 12px 0;">All web design</a>
 <a href="mailto:girurre5@gmail.com" style="text-decoration: none; padding: 12px 0;">girurre5@gmail.com</a>
 <span style="padding: 12px 0;">Brand &amp; Creative Designer, Barcelona</span>
 </footer>
@@ -204,6 +117,7 @@ a{color:inherit}a:hover{color:inherit}
 class Component extends DCLogic {
   renderVals() { return {}; }
 }
+
 window.__DCComponent = Component;
 </script>
 </body>

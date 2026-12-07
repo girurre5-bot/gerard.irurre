@@ -5,167 +5,112 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dusty Fin | Visual identity | Gerard Irurre</title>
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Archivo+Narrow:wght@400;700&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,700&amp;family=Courier+Prime:wght@400;700&amp;family=Rock+Salt&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Archivo+Narrow:wght@400;700&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,700&amp;display=swap">
 <style>
-/* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Identity DustyFin */
-/* critique: the Identity DustyFin page keeps its zine layout; tokens, states, motion and copy brought to the floor */
-/* Hallmark · waive 24b · padding and margins in 2px steps (6, 10, 14px) · the Identity DustyFin page keeps the fine zine spacing Gerard set by eye */
-/* Hallmark · waive 83 · photographs of real work fill most of the Identity DustyFin page · a design portfolio shows the printed and photographed pieces themselves */
-/* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Identity DustyFin page · each card opens a project, it is a picture you click, not a form control */
-/* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Identity DustyFin breadcrumb names the poster, folder and number, all three are kept */
-/* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
-:root{--c-1a1a1b:#1A1A1B;--c-6a5acd:#6A5ACD;--c-e87722:#E87722;--c-f1eedf:#F1EEDF;--faint:#6B655B;--ink:#0E0E0E;--ink-a16:rgba(14,14,14,.16);--ink-a18:rgba(14,14,14,.18);--ink-a2:rgba(14,14,14,.2);--ink-a25:rgba(14,14,14,.25);--ink-a35:rgba(14,14,14,.35);--muted:#6A645A;--paper:#EEEBE4;--sheet:#FBFAF6;--sheet-2:#F4F1EA;--signal:#C8321E;--white:#FFFEFA;--swatch-white:#FFFFFF;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'EB Garamond', Georgia, serif;--f-space-mono:'Space Mono', monospace;}
-:root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
+/* Proposal: Identity Dusty Fin in the magazine layout of the KALIHU identity proposal. */
+:root{--ink:#0E0E0E;--paper:#EEEBE4;--sheet:#FBFAF6;--night:#2A2A2A;--muted:#6A645A;--white:#FFFEFA;--d-black:#1A1A1B;--d-sand:#F1EEDF;--d-rust:#E87722;--d-lav:#6A5ACD;--f-n:'Archivo Narrow','Arial Narrow',sans-serif;--f-a:'Archivo', system-ui, sans-serif;--f-s:'EB Garamond', Georgia, serif;--f-m:'Space Mono', monospace;--f-h:'Helvetica Neue', Helvetica, Arial, sans-serif}
 html,body{overflow-x:clip}
-button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
-a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--signal);outline-offset:4px;transition:none}
-a:active,button:active{opacity:.7}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 body{margin:0;background:var(--paper)}
-a{color:inherit}a:hover{color:inherit}
-.grain{position:absolute;inset:0;pointer-events:none;background-image:url(assets/e985e5adb271.png);background-repeat:repeat;opacity:.55;mix-blend-mode:multiply}
-.t1{background:url(assets/0f13f55e5321.png) center/100% 100% no-repeat}
-.t2{background:url(assets/c73f49ea2a15.png) center/100% 100% no-repeat}
-.tape1{background:url(assets/5d264df71453.png) center/100% 100% no-repeat}
-.tape2{background:url(assets/e5c109c687ad.png) center/100% 100% no-repeat}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.mono{font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
 .nav a{text-decoration:none;padding:12px 0}
-.nav a:hover,.nav a:focus,.nav a.on{text-decoration:underline;text-underline-offset:4px}
-.mono{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.hand{font-family:var(--f-caveat); font-style: italic;font-weight:500;color:var(--signal)}
-.ph{font-family:var(--f-caveat); font-style: italic;font-weight:500;color:var(--faint)}
-.next:hover .next-t,.next:focus .next-t{text-decoration:underline;text-decoration-thickness:4px}
-.vi-wrap{position:relative;max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,56px) clamp(56px,7vw,104px)}
-.vi-lab{position:relative;margin:0 0 22px;padding:8px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);display:flex;justify-content:space-between;gap:16px}
-.vi-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
-.vi-meta div{padding:12px 14px 14px 0}
-.vi-meta dt{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
-.vi-meta dd{margin:6px 0 0;font-weight:700;font-size:15px;text-transform:uppercase;line-height:1.25}
-.vi-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
-.vi-lead{margin:0;font-weight:600;font-size:clamp(20px,1.9vw,27px);line-height:1.35}
-.vi-sheet{position:relative;box-sizing:border-box;aspect-ratio:16/9;background:var(--sheet);padding:clamp(18px,2.4vw,36px);box-shadow:0 12px 30px var(--ink-a16);display:flex;flex-direction:column;overflow:hidden}
-.vi-sheet .sh{margin:0 0 clamp(12px,1.6vw,22px);display:flex;justify-content:space-between}
-.vi-body{flex:1;min-height:0}
-.lg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:clamp(10px,1.4vw,20px);height:100%}
-.lg figure{margin:0;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid var(--ink-a25)}
-.lg figure img{max-width:84%;max-height:78%;object-fit:contain;display:block}
-.lg figure img.fill{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
-.lg figcaption{position:absolute;left:10px;bottom:8px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.lg .ph4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;width:92%}
-.lg .ph4 img{max-width:100%;max-height:none;width:100%;aspect-ratio:1/1;object-fit:cover}
-.cl{display:grid;gap:clamp(10px,1.4vw,20px);height:100%}
-.cl div{display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(10px,1.2vw,16px);border:1px solid var(--ink-a2)}
-.cl b{font-weight:900;font-size:clamp(15px,1.4vw,20px);text-transform:uppercase;letter-spacing:-.01em}
-.cl span{font-family:var(--f-space-mono);font-size:11px;margin-top:4px}
-.cl i{font-style:normal;font-family:var(--f-caveat); font-style: italic;font-size:clamp(17px,1.5vw,21px);margin-top:4px;line-height:1.05}
-.ty{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(16px,2.4vw,40px);height:100%}
-.ty .faces{display:flex;flex-direction:column;gap:clamp(10px,1.4vw,18px)}
-.ty .face{border-top:2px solid var(--ink);padding-top:10px}
-.ty .face p{margin:0}
-.ty .hier{border:1px solid var(--ink-a25);background:var(--white);padding:clamp(14px,2vw,28px);display:flex;flex-direction:column;justify-content:center;gap:10px;overflow:hidden}
-.ty .tag{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
-.ap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4vw,64px) clamp(20px,3vw,44px);align-items:start}
-.ap figure{position:relative;margin:0;background:var(--white);padding:10px 10px 34px;box-shadow:0 10px 26px var(--ink-a18)}
-.ap figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
-.ty .face img{max-width:100%}
-.ap figure .empty{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:4/5;background:var(--sheet-2);border:1px dashed var(--ink-a35);font-family:var(--f-caveat); font-style: italic;font-weight:500;font-size:26px;color:var(--faint);text-align:center;box-sizing:border-box}
-.ap figcaption{position:absolute;left:12px;bottom:10px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.vi-links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:18px}
-.vi-links a{font-weight:900;font-size:clamp(20px,2vw,28px);text-transform:uppercase;letter-spacing:-.02em;text-decoration:none;border-bottom:3px solid var(--ink)}
-.vi-links a:hover{color:var(--signal);border-color:var(--signal)}
-.ty6{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);height:100%;border:1px solid var(--ink-a25);background:var(--white)}.ty6 p{margin:0}.ty6-faces{display:flex;flex-direction:column;border-right:1px solid var(--ink-a25)}.ty6-face{flex:1;padding:clamp(14px,2vw,28px);display:flex;flex-direction:column;justify-content:center;gap:8px}.ty6-face+.ty6-face{border-top:1px dashed var(--ink-a35)}.ty6-k{color:var(--muted)}.ty6-name{font-weight:800;font-size:clamp(18px,1.6vw,24px);line-height:1.1}.ty6-spec{font-size:clamp(20px,2vw,30px);line-height:1.1;overflow-wrap:anywhere}.ty6-use{font-weight:600;font-size:14px;line-height:1.35;color:var(--muted)}.ty6-hier{padding:clamp(14px,2vw,28px);display:flex;flex-direction:column;justify-content:center;gap:clamp(10px,1.3vw,18px);overflow:hidden}.ty6-row{display:flex;flex-direction:column;gap:5px}.ty6-row{padding-bottom:clamp(10px,1.3vw,18px);border-bottom:1px dashed var(--ink-a35)}.ty6-row:last-child{border-bottom:0;padding-bottom:0}.ty6-row:first-of-type{padding-bottom:clamp(10px,1.3vw,18px);border-bottom:1px dashed var(--ink-a35)}.ty6-tag{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--muted)}.ty6-sp{display:flex;align-items:center;gap:clamp(12px,1.6vw,24px)}.ty6-aa{font-size:clamp(64px,7vw,112px);line-height:.85}.ty6-abc{font-size:clamp(11px,1vw,15px);line-height:1.3;letter-spacing:.04em}.ty6-tag{display:flex;justify-content:space-between;gap:12px}.ty6-tag span:last-child{color:var(--faint);text-transform:none}
-@media (max-width:900px){.ty6{grid-template-columns:minmax(0,1fr)}.ty6-faces{border-right:0;border-bottom:1px solid var(--ink-a25)}.vi-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.vi-two{grid-template-columns:minmax(0,1fr)}.vi-sheet{aspect-ratio:auto}.lg{grid-template-rows:none}.lg figure{aspect-ratio:4/3}.cl{grid-template-columns:repeat(2,minmax(0,1fr))!important}.cl div{aspect-ratio:1/1}.ty{grid-template-columns:minmax(0,1fr)}.ap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nav a:hover,.nav a.on{text-decoration:underline;text-underline-offset:4px}
+.ph{display:block;width:100%;height:100%;object-fit:cover}
+.big{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.06em;line-height:.8;margin:0}
+.wrap{max-width:1440px;margin:0 auto;padding-left:clamp(16px,4vw,56px);padding-right:clamp(16px,4vw,56px);box-sizing:border-box}
+.ch{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-top:3px solid currentColor;padding-top:12px;margin:0 0 clamp(20px,2.4vw,32px)}
+.ch h2{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.04em;font-size:clamp(28px,2.6vw,40px);line-height:1;margin:0}
+.lg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,.8vw,12px)}
+.lg figure{position:relative;margin:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.lg figure img{display:block;height:auto}
+.lg figcaption{position:absolute;left:12px;bottom:10px;font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.sw{display:flex;height:clamp(360px,36vw,520px)}
+.sw div{position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(12px,1.4vw,20px);box-sizing:border-box;min-width:0}
+.sw b{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.03em;font-size:clamp(16px,1.5vw,22px);line-height:1}
+.sw span{display:block;margin-top:6px;font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
 .nx:hover span:last-child,.nx:focus span:last-child{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+@media (max-width:900px){.lg,.stack{grid-template-columns:1fr!important}.lg figure{grid-column:auto!important;aspect-ratio:4/3!important}.sw{flex-direction:column;height:auto}.sw div{flex:none!important;height:120px}}
 </style>
 <style>html:not(.dc-ready) #dc-root{visibility:hidden}</style>
 </head>
 <body>
 <template id="dc-template">
-<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo); overflow: hidden;">
+<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-a); overflow: hidden;">
 
-<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
+<header style="position: absolute; left: 0; right: 0; top: 0; z-index: 3; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-m); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--white);">
 <a href="index.html" style="text-decoration: none; padding: 12px 0;">Gerard Irurre</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a class="on" href="brand.html">Brand</a><a href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
 </header>
 
-<!-- 01 HEADER -->
-<section aria-label="Dusty Fin, visual identity" style="position: relative; height: clamp(560px, 56vw, 840px); overflow: hidden; background: var(--c-1a1a1b);">
-<img src="assets/bb34233de026.png" alt="Dusty Fin wordmark in white, with the surf fin forming the i" style="position: absolute; left: 50%; top: 27%; transform: translate(-50%, -50%); width: min(62%, 760px); max-height: 40%; object-fit: contain;">
-<div class="t2" style="position: absolute; left: -2%; right: -2%; top: 52%; height: clamp(220px, 24vw, 350px); display: flex; flex-direction: column; justify-content: center; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2));">
-<h1 style="margin: 0; font-weight: 900; font-size: clamp(64px, 10vw, 160px); line-height: 0.8; letter-spacing: -0.05em; text-transform: uppercase;">Dusty Fin</h1>
-<p class="mono" style="margin: 14px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px;"><span>Visual identity</span><span>Curated surf adventures &amp; culture</span><span>2025</span></p>
+<!-- COVER: the logo -->
+<section aria-label="Dusty Fin visual identity" style="position: relative; height: clamp(620px, 60vw, 880px); overflow: hidden; background: var(--d-black); color: var(--white);">
+<img src="assets/bb34233de026.png" alt="Dusty Fin wordmark in white, with the surf fin forming the i" style="position: absolute; left: 50%; top: 42%; width: min(72%, 980px); height: auto; transform: translate(-50%, -50%);">
+<h1 class="big" style="position: absolute; left: clamp(14px, 2vw, 28px); right: clamp(14px, 2vw, 28px); bottom: clamp(18px, 2vw, 30px); font-size: clamp(56px, 10.2vw, 148px); letter-spacing: -0.065em; white-space: nowrap;">Visual identity</h1>
+</section>
+
+<!-- CONCEPT -->
+<section class="wrap" style="padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(56px, 7vw, 104px);">
+<p style="margin: 0; max-width: 1120px; font-family: var(--f-s); font-size: clamp(30px, 3.3vw, 50px); line-height: 1.12;">Dusty Fin curates surf adventures and culture. <i>70s surf posters: soft, swollen letters, and one surf fin in place of the i.</i></p>
+</section>
+
+<!-- LOGO -->
+<section aria-label="Logo" class="wrap" style="padding-bottom: clamp(56px, 7vw, 104px);">
+<div class="ch"><h2>Logo</h2><span class="mono">Primary, symbol, wordmark</span></div>
+<div class="lg">
+<figure style="grid-column: span 2; aspect-ratio: 4 / 3; background: var(--d-sand);"><img src="assets/a3510581fb6d.png" alt="Primary logo: black wordmark with the fin" style="width: 72%;"><figcaption>Primary</figcaption></figure>
+<figure style="grid-column: span 2; aspect-ratio: 4 / 3; background: var(--d-black); color: var(--white);"><img src="assets/5f099088e800.png" alt="Primary logo in negative, white on black" style="width: 72%;"><figcaption>Negative</figcaption></figure>
+<figure style="aspect-ratio: 1 / 1; background: var(--d-rust); color: var(--white);"><img src="assets/3a059bc4770b.png" alt="Dusty Fin symbol, solid white" style="width: 40%;"><figcaption>Symbol</figcaption></figure>
+<figure style="aspect-ratio: 1 / 1; background: var(--d-lav); color: var(--white);"><img src="assets/5879030d68eb.png" alt="Dusty Fin symbol, white outline" style="width: 40%;"><figcaption>Symbol, outline</figcaption></figure>
+<figure style="grid-column: span 2; aspect-ratio: 2 / 1; background: var(--white);"><img src="assets/8996d0902d76.png" alt="Dusty Fin wordmark, stacked, black" style="width: 46%;"><figcaption>Wordmark, stacked</figcaption></figure>
 </div>
 </section>
-<section class="vi-wrap" style="padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(40px, 5vw, 64px);">
-<div class="grain" aria-hidden="true"></div>
-<dl class="vi-meta" style="position: relative; margin: 0;">
-<div><dt>Client</dt><dd>Dusty Fin</dd></div><div><dt>Year</dt><dd>2025</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Tags</dt><dd>Logo, type, colour, scalability</dd></div>
-</dl>
+
+<!-- COLOUR -->
+<section aria-label="Colour">
+<div class="wrap"><div class="ch"><h2>Colour</h2><span class="mono">Two to read, the fin, the dusk</span></div></div>
+<div class="sw">
+<div style="flex: 1; background: var(--d-black); color: var(--white);"><b>Obsidian black</b><span>#1A1A1B</span></div>
+<div style="flex: 1; background: var(--d-sand); color: var(--ink);"><b>Off-white sand</b><span>#F1EEDF</span></div>
+<div style="flex: 1; background: var(--d-rust); color: var(--ink);"><b>Outback rust</b><span>#E87722</span></div>
+<div style="flex: 1; background: var(--d-lav); color: var(--white);"><b>Dusty lavender</b><span>#6A5ACD</span></div>
+</div>
+<div class="wrap"><p style="margin: 18px 0 0; font-family: var(--f-s); font-style: italic; font-size: clamp(24px, 2.2vw, 32px); line-height: 1.15;">Rust for the fin, lavender for the dusk.</p></div>
 </section>
 
-<!-- 02 BRIEF + 03 CONCEPT -->
-<section class="vi-wrap">
-<div class="grain" aria-hidden="true"></div>
-<div class="vi-two" style="position: relative;">
-<div><p class="mono vi-lab"><span>02: Brief</span></p><p class="vi-lead">Dusty Fin curates surf adventures and culture.</p></div>
-<div><p class="mono vi-lab"><span>03: Concept</span></p><p class="vi-lead">70s surf posters: soft, swollen letters, and one surf fin in place of the i.</p></div>
+<!-- TYPE -->
+<section aria-label="Typography" class="wrap" style="padding-top: clamp(56px, 7vw, 104px); padding-bottom: clamp(56px, 7vw, 104px);">
+<div class="ch"><h2>Typography</h2><span class="mono">Retro serif, condensed sans</span></div>
+<div class="stack" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 44px);">
+<div style="background: var(--d-sand); padding: clamp(20px, 2.4vw, 36px); display: flex; flex-direction: column; justify-content: space-between; min-height: 440px;">
+<p class="mono" style="margin: 0; display: flex; justify-content: space-between;"><span>Display</span><span>Cooper / Windsor, retro serif</span></p>
+<img src="assets/a3510581fb6d.png" alt="Dusty Fin wordmark in the retro serif" style="display: block; width: 100%; height: auto; margin: 24px 0; mix-blend-mode: multiply;">
+<p style="margin: 0; font-family: var(--f-s); font-style: italic; font-size: 22px;">Wordmark, headlines, posters.</p>
+</div>
+<div style="background: var(--d-black); color: var(--white); padding: clamp(20px, 2.4vw, 36px); display: flex; flex-direction: column; justify-content: space-between; min-height: 440px;">
+<p class="mono" style="margin: 0; display: flex; justify-content: space-between;"><span>Text</span><span>Condensed sans, regular &amp; bold</span></p>
+<p style="margin: 24px 0; font-family: var(--f-n); font-weight: 700; font-size: clamp(130px, 15vw, 230px); line-height: .8; letter-spacing: -0.02em;">Aa</p>
+<p style="margin: 0; font-family: var(--f-n); font-size: 21px; line-height: 1.35;">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 &amp;?!</p>
+</div>
 </div>
 </section>
 
-<!-- 04 LOGO -->
-<section class="vi-wrap">
-<div class="grain" aria-hidden="true"></div>
-<p class="mono vi-lab"><span>04: Logo</span><span>Primary, short / symbol, positive &amp; negative</span></p>
-<article class="vi-sheet" style="transform: rotate(-0.5deg);">
-<span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -6px; width: 120px; height: 30px; margin-left: -60px; z-index: 2;"></span>
-<p class="mono sh"><span>Sheet 04</span><span>Dusty Fin</span></p>
-<div class="vi-body"><div class="lg"><figure style="background: var(--white);"><img src="assets/a3510581fb6d.png" alt="Primary logo: black wordmark with the fin"><figcaption style="color: var(--ink);">Primary, positive</figcaption></figure><figure style="background: var(--c-1a1a1b);"><img src="assets/5f099088e800.png" alt="Primary logo in negative, white on black"><figcaption style="color: var(--white);">Primary, negative</figcaption></figure><figure style="background: var(--c-1a1a1b); gap: 10%;"><img src="assets/3a059bc4770b.png" alt="Dusty Fin symbol, solid white" style="max-width: 34%; max-height: 60%;" width="257" height="239"><img src="assets/5879030d68eb.png" alt="Dusty Fin symbol, white outline" style="max-width: 34%; max-height: 60%;" width="260" height="242"><figcaption style="color: var(--white);">Symbol, solid &amp; outline</figcaption></figure><figure style="background: var(--white);"><img src="assets/8996d0902d76.png" alt="Dusty Fin wordmark, stacked, black" style="max-width: 56%;"><figcaption style="color: var(--ink);">Wordmark</figcaption></figure></div></div>
-</article>
+<!-- APPLICATIONS -->
+<section aria-label="Applications" class="wrap" style="padding-bottom: clamp(56px, 7vw, 104px);">
+<div class="ch"><h2>Applications</h2><span class="mono">Luggage tag, route book, the place</span></div>
+<div class="stack" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: clamp(12px, 1.6vw, 24px); align-items: end;">
+<figure style="margin: 0;"><img src="assets/517968e05dfe.jpg" alt="Luggage tag with the fin stamp and a Dusty Fin boarding pass" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover;"><figcaption class="mono" style="margin-top: 10px;">Luggage tag</figcaption></figure>
+<figure style="margin: 0;"><img src="assets/caf1409cfe90.jpg" alt="Dusty Fin route book open on a coastal map and an itinerary" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover;"><figcaption class="mono" style="margin-top: 10px;">Route book</figcaption></figure>
+<figure style="margin: 0;"><img src="assets/3c3217f3a719.jpg" alt="Camper van, surfboard and a fire on a clifftop at sunset" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover;"><figcaption class="mono" style="margin-top: 10px;">The place</figcaption></figure>
+</div>
 </section>
 
-<!-- 05 COLOUR -->
-<section class="vi-wrap">
-<div class="grain" aria-hidden="true"></div>
-<p class="mono vi-lab"><span>05: Colour</span><span>4 colours, HEX</span></p>
-<article class="vi-sheet" style="transform: rotate(0.4deg);">
-<span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -6px; width: 120px; height: 30px; margin-left: -60px; z-index: 2;"></span>
-<p class="mono sh"><span>Sheet 05</span><span>Dusty Fin</span></p>
-<div class="vi-body"><div class="cl" style="grid-template-columns: repeat(4, minmax(0, 1fr));"><div style="background: var(--c-1a1a1b); color: var(--c-f1eedf);"><b>Obsidian black</b><span>#1A1A1B</span><i>to read</i></div><div style="background: var(--c-f1eedf); color: var(--ink);"><b>Off-white sand</b><span>#F1EEDF</span><i>to read</i></div><div style="background: var(--c-e87722); color: var(--ink);"><b>Outback rust</b><span>#E87722</span><i>the fin</i></div><div style="background: var(--c-6a5acd); color: var(--c-f1eedf);"><b>Dusty lavender</b><span>#6A5ACD</span><i>the dusk</i></div></div></div>
-</article>
+<nav class="nx2" aria-label="Next" style="position: relative; text-align: left; max-width: 1440px; margin: 0 auto clamp(48px, 6vw, 88px); padding: 0 clamp(16px, 4vw, 56px); box-sizing: border-box;"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); border-top: 2px solid currentColor; border-bottom: 2px solid currentColor;"><a class="nx" href="branding-kalihu.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit;"><span class="mono">Next project</span><span style="display: block; margin-top: 12px; font-family: var(--f-a); font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">KALIHU&nbsp;→</span></a><a class="nx" href="content-philippines.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit; border-left: 1px solid currentColor; padding-left: clamp(16px, 2.4vw, 32px);"><span class="mono">Photography</span><span style="display: block; margin-top: 12px; font-family: var(--f-a); font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Philippines&nbsp;→</span></a></div></nav>
 
-</section>
-
-<!-- 06 TYPOGRAPHY -->
-<section class="vi-wrap">
-<div class="grain" aria-hidden="true"></div>
-<p class="mono vi-lab"><span>06: Typography</span><span>Primary + secondary, hierarchy</span></p>
-<article class="vi-sheet" style="transform: rotate(-0.4deg);">
-<span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -6px; width: 120px; height: 30px; margin-left: -60px; z-index: 2;"></span>
-<p class="mono sh"><span>Sheet 06</span><span>Dusty Fin</span></p>
-<div class="vi-body"><div class="ty6"><div class="ty6-faces"><div class="ty6-face"><p class="mono ty6-k" style="display:flex;justify-content:space-between;"><span>Primary font</span><span>Display</span></p><p class="ty6-name">Cooper / Windsor, retro serif</p><div class="ty6-sp"><p class="ty6-aa" style="font-family:'Cooper Black', 'Cooper Std', 'Windsor', Georgia, serif;font-weight:900;">Aa</p><p class="ty6-abc" style="font-family:'Cooper Black', 'Cooper Std', 'Windsor', Georgia, serif;font-weight:900;">ABCDEFGHIJKLM<br>NOPQRSTUVWXYZ<br>abcdefghijklm<br>nopqrstuvwxyz<br>0123456789 &amp;?!</p></div><p class="ty6-use">Use: wordmark, headlines, posters.</p></div><div class="ty6-face"><p class="mono ty6-k" style="display:flex;justify-content:space-between;"><span>Secondary font</span><span>Regular · Bold</span></p><p class="ty6-name">Condensed sans</p><div class="ty6-sp"><p class="ty6-aa" style="font-family:'Helvetica Neue Condensed', 'Archivo Narrow', 'Arial Narrow', sans-serif;font-weight:700;">Aa</p><p class="ty6-abc" style="font-family:'Helvetica Neue Condensed', 'Archivo Narrow', 'Arial Narrow', sans-serif;font-weight:700;">ABCDEFGHIJKLM<br>NOPQRSTUVWXYZ<br>abcdefghijklm<br>nopqrstuvwxyz<br>0123456789 &amp;?!</p></div><p class="ty6-use">Use: tagline, body copy, labels.</p></div></div><div class="ty6-hier"><p class="mono ty6-k">Type hierarchy (in use)</p><div class="ty6-row"><p class="ty6-tag"><span>[H1 / Headline]</span><span>Cooper · caps</span></p><p style="font-family:'Cooper Black', 'Cooper Std', 'Windsor', Georgia, serif;font-weight:900;font-size:clamp(28px,3.4vw,52px);line-height:.95;text-transform:uppercase;">Curated surf<br>adventures</p></div><div class="ty6-row"><p class="ty6-tag"><span>[Subhead]</span><span>Condensed sans, bold</span></p><p style="font-family:'Helvetica Neue Condensed', 'Archivo Narrow', 'Arial Narrow', sans-serif;font-weight:700;font-size:clamp(17px,1.6vw,24px);line-height:1.15;">Surf, travel and culture, in one place.</p></div><div class="ty6-row"><p class="ty6-tag"><span>[Body]</span><span>Condensed sans, regular</span></p><p style="font-family:'Helvetica Neue Condensed', 'Archivo Narrow', 'Arial Narrow', sans-serif;font-size:clamp(13px,1.1vw,16px);line-height:1.5;max-width:44ch;">Trips, stories and goods from the surf road, picked one by one.</p></div><div class="ty6-row"><p class="ty6-tag"><span>[Meta / tags]</span><span>Condensed sans · caps, tracked</span></p><p style="font-family:'Helvetica Neue Condensed', 'Archivo Narrow', 'Arial Narrow', sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;">Dusty Fin · Est. 2024 · Curated surf adventures &amp; culture</p></div></div></div></div>
-</article>
-
-</section>
-
-<!-- 07 APPLICATIONS -->
-<section class="vi-wrap" style="padding-bottom: clamp(72px, 9vw, 130px);">
-<div class="grain" aria-hidden="true"></div>
-<p class="mono vi-lab" style="margin-bottom: 48px;"><span>07: Applications</span><span>Luggage tag, route book, the place</span></p>
-<div class="ap" style="position: relative;"><figure style="transform: rotate(-2.5deg); "><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/517968e05dfe.jpg" alt="Luggage tag with the fin stamp and a Dusty Fin boarding pass" style="object-fit: cover; object-position: 27% 50%; background: var(--white);"><figcaption>Luggage tag</figcaption></figure><figure style="transform: rotate(2deg); margin-top: clamp(0px, 4vw, 56px);"><span class="tape2" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/caf1409cfe90.jpg" alt="Dusty Fin route book open on a coastal map and an itinerary" style="object-fit: cover; object-position: 34% 50%; background: var(--white);"><figcaption>Route book</figcaption></figure><figure style="transform: rotate(-1deg); "><span class="tape1" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span><img src="assets/3c3217f3a719.jpg" alt="Camper van, surfboard and a fire on a clifftop at sunset" style="object-fit: cover; object-position: 46% 50%; background: var(--white);"><figcaption>The place</figcaption></figure></div>
-</section>
-
-<!-- 08 CLOSING -->
-<section aria-label="Closing" class="vi-wrap">
-<div class="grain" aria-hidden="true"></div>
-<p class="mono vi-lab" style="position: relative;"><span>08: Closing</span></p>
-
-</section>
-
-<nav class="nx2" aria-label="Next" style="position: relative; text-align: left; max-width: 1440px; margin: clamp(48px, 6vw, 88px) auto; padding: 0 clamp(16px, 4vw, 56px); box-sizing: border-box;"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); border-top: 2px solid currentColor; border-bottom: 2px solid currentColor;"><a class="nx" href="branding-kalihu.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit;"><span style="font-family: 'Space Mono', ui-monospace, monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">Next project</span><span style="display: block; margin-top: 12px; font-family: 'Archivo', system-ui, sans-serif; font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">KALIHU&nbsp;→</span></a><a class="nx" href="content-philippines.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit; border-left: 1px solid currentColor; padding-left: clamp(16px, 2.4vw, 32px);"><span style="font-family: 'Space Mono', ui-monospace, monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">Photography</span><span style="display: block; margin-top: 12px; font-family: 'Archivo', system-ui, sans-serif; font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Philippines&nbsp;→</span></a></div></nav>
-
-<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">
-<a href="brand.html" style="text-decoration: none; padding: 12px 0;"> All visual identity</a>
+<footer style="display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: var(--f-m); font-size: 11px; text-transform: uppercase;">
+<a href="brand.html" style="text-decoration: none; padding: 12px 0;">All visual identity</a>
 <a href="mailto:girurre5@gmail.com" style="text-decoration: none; padding: 12px 0;">girurre5@gmail.com</a>
 <span style="padding: 12px 0;">Brand &amp; Creative Designer, Barcelona</span>
 </footer>
@@ -177,6 +122,7 @@ a{color:inherit}a:hover{color:inherit}
 class Component extends DCLogic {
   renderVals() { return {}; }
 }
+
 window.__DCComponent = Component;
 </script>
 </body>

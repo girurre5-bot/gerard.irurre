@@ -5,172 +5,96 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KALIHU | Product design | Gerard Irurre</title>
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,700&amp;family=Courier+Prime:wght@400;700&amp;family=Rock+Salt&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,700&amp;display=swap">
 <style>
-/* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Product KALIHU */
-/* critique: the Product KALIHU page keeps its zine layout; tokens, states, motion and copy brought to the floor */
-/* Hallmark · waive 24b · padding and margins in 2px steps (6, 10, 14px) · the Product KALIHU page keeps the fine zine spacing Gerard set by eye */
-/* Hallmark · waive 83 · photographs of real work fill most of the Product KALIHU page · a design portfolio shows the printed and photographed pieces themselves */
-/* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Product KALIHU page · each card opens a project, it is a picture you click, not a form control */
-/* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Product KALIHU breadcrumb names the poster, folder and number, all three are kept */
-/* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
-:root{--chip:#E2DED5;--chip-2:#D6D1C6;--faint:#6B655B;--ink:#0E0E0E;--ink-a15:rgba(14,14,14,.15);--ink-a18:rgba(14,14,14,.18);--ink-a3:rgba(14,14,14,.3);--ink-soft:#4A453E;--muted:#6A645A;--night:#2A2A2A;--paper:#EEEBE4;--sheet-2:#F4F1EA;--signal:#C8321E;--white:#FFFEFA;--swatch-white:#FFFFFF;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'EB Garamond', Georgia, serif;--f-space-mono:'Space Mono', monospace;}
-:root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
+/* Proposal: Product KALIHU in the magazine layout. */
+:root{--ink:#0E0E0E;--paper:#EEEBE4;--sheet:#FBFAF6;--night:#2A2A2A;--muted:#6A645A;--white:#FFFEFA;--k-black:#231F20;--k-bone:#F1EEEC;--k-grey:#999FA2;--k-orange:#E9521B;--f-a:'Archivo', system-ui, sans-serif;--f-s:'EB Garamond', Georgia, serif;--f-m:'Space Mono', monospace;--f-h:'Helvetica Neue', Helvetica, Arial, sans-serif}
 html,body{overflow-x:clip}
-button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
-a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--signal);outline-offset:4px;transition:none}
-a:active,button:active{opacity:.7}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 body{margin:0;background:var(--paper)}
-a{color:inherit}a:hover{color:inherit}
-.grain{position:absolute;inset:0;pointer-events:none;background-image:url(assets/e985e5adb271.png);background-repeat:repeat;opacity:.55;mix-blend-mode:multiply}
-.t2{background:url(assets/c73f49ea2a15.png) center/100% 100% no-repeat}
-.vmeta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);margin:0}
-.vmeta div{padding:12px 14px 14px 0}
-.vmeta dt{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
-.vmeta dd{margin:6px 0 0;font-weight:700;font-size:15px;text-transform:uppercase;line-height:1.25}
-.plabel{padding-top:8px;border-top:2px solid var(--ink)}
-@media (max-width:900px){.vmeta{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.t1{background:url(assets/0f13f55e5321.png) center/100% 100% no-repeat}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.mono{font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
 .nav a{text-decoration:none;padding:12px 0}
-.nav a:hover,.nav a:focus,.nav a.on{text-decoration:underline;text-underline-offset:4px}
-.mono{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.next:hover .next-t,.next:focus .next-t{text-decoration:underline;text-decoration-thickness:4px}
-.pw{max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,56px)}
-.back{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:999px;background:var(--chip);font-weight:600;font-size:15px;text-decoration:none}
-.back:hover{background:var(--chip-2)}
-.ph-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) auto;gap:32px clamp(24px,4vw,64px);align-items:start;margin-top:clamp(48px,6vw,96px)}
-.ph-head h1{margin:0;font-weight:900;font-size:clamp(56px,7vw,112px);line-height:1;letter-spacing:-0.04em;text-transform:uppercase}
-.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px}
-.meta dt{font-weight:800;font-size:16px}
-.meta dd{margin:6px 0 0;font-weight:500;font-size:15px;line-height:1.45;color:var(--muted)}
-.num{font-weight:500;font-size:clamp(56px,6vw,96px);line-height:.8;letter-spacing:-0.02em}
-.lead{grid-column:2 / 4;max-width:760px}
-.lead .mono{letter-spacing:.18em;color:var(--muted)}
-.lead p{margin:14px 0 0;font-weight:500;font-size:17px;line-height:1.6;color:var(--ink-soft)}
-.piece{margin-top:clamp(80px,10vw,150px)}
-.plabel{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:18px}
-.plabel b{font-weight:700;font-size:clamp(20px,1.8vw,26px)}
-.plabel span{font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
-.panel{background:var(--white);display:grid;gap:clamp(16px,3vw,56px);padding:clamp(24px,5vw,88px);align-items:center;justify-items:center}
-.panel+.panel{margin-top:clamp(12px,1.4vw,20px)}
-.panel img{display:block;max-width:100%;height:auto;max-height:620px;object-fit:contain}
-.panel.photos{padding:0;gap:clamp(8px,1vw,14px);background:transparent}
-.panel.photos img{width:100%;max-height:none;aspect-ratio:4/5;object-fit:cover}
-.empty{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:4/5;background:var(--sheet-2);border:1px dashed var(--ink-a3);font-family:var(--f-caveat); font-style: italic;font-weight:500;font-size:24px;color:var(--faint);text-align:center;box-sizing:border-box;padding:10px}
-.panel .empty{aspect-ratio:auto;min-height:320px}
-.cap{margin:10px 0 0;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
-.links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:18px}
-.links a{font-weight:900;font-size:clamp(18px,1.8vw,24px);text-transform:uppercase;letter-spacing:-.02em;text-decoration:none;border-bottom:3px solid var(--ink)}
-.links a:hover{color:var(--signal);border-color:var(--signal)}
-@media (max-width:900px){.ph-head{grid-template-columns:minmax(0,1fr)}.lead{grid-column:1}.meta{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.num{display:none}.panel{grid-template-columns:minmax(0,1fr)!important}}
-.tape1{background:url(assets/5d264df71453.png) center/100% 100% no-repeat}
-.tape2{background:url(assets/e5c109c687ad.png) center/100% 100% no-repeat}
-.prints{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(40px,5vw,72px) clamp(24px,3vw,48px);align-items:start}
-.pcard{position:relative;display:block;width:100%;margin:0;padding:10px 10px 40px;border:0;background:var(--white);box-shadow:0 10px 26px var(--ink-a18);cursor:pointer;font:inherit;color:var(--ink);text-align:left;transition:transform .3s ease}
-.pcard:hover,.pcard:focus{transform:translateY(-6px) rotate(0deg)!important}
-.pcard img,.pcard .empty{display:flex;width:100%;aspect-ratio:3/4;object-fit:cover}
-.pcard .nm{position:absolute;left:12px;right:12px;bottom:10px;display:flex;justify-content:space-between;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.pcard[aria-pressed="true"]{outline:3px solid var(--signal);outline-offset:4px}
-.detail{margin-top:clamp(56px,7vw,104px)}
-.detail .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.4vw,20px)}
-.detail .cell{position:relative;background:transparent;display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;padding:clamp(20px,4vw,64px);box-sizing:border-box}
-.detail .cell img{max-width:100%;max-height:100%;object-fit:contain;display:block}
-.detail .cell .empty{width:100%;height:100%;aspect-ratio:auto}
-.detail .tag{position:absolute;left:14px;bottom:12px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
-.detail .life{position:relative;margin-top:clamp(12px,1.4vw,20px);background:var(--white)}
-.detail .life img,.detail .life .empty{display:flex;width:100%;aspect-ratio:16/9;object-fit:cover}
-.rowblk+.rowblk{margin-top:clamp(28px,3vw,44px)}
-.rlab{margin:0 0 10px;color:var(--muted)}
-.rowafter{margin-top:clamp(40px,5vw,72px)!important}
-.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.2vw,18px);margin-top:28px}
-.gal figure{margin:0}
-.gal img,.gal .empty{display:flex;width:100%;height:100%;aspect-ratio:4/5;object-fit:cover}
-.gal .big{grid-column:span 2;grid-row:span 2}
-.gal .big img,.gal .big .empty{aspect-ratio:auto;min-height:100%}
-@media (max-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.closex{border:0;background:transparent;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;cursor:pointer;padding:6px 0;text-decoration:underline;text-underline-offset:3px}
-@media (max-width:900px){.prints{grid-template-columns:repeat(2,minmax(0,1fr))}.detail .two{grid-template-columns:minmax(0,1fr)}}
+.nav a:hover,.nav a.on{text-decoration:underline;text-underline-offset:4px}
+.ph{display:block;width:100%;height:100%;object-fit:cover}
+.big{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.06em;line-height:.8;margin:0}
+.wrap{max-width:1440px;margin:0 auto;padding-left:clamp(16px,4vw,56px);padding-right:clamp(16px,4vw,56px);box-sizing:border-box}
+.ch{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-top:3px solid currentColor;padding-top:12px;margin:0 0 clamp(20px,2.4vw,32px)}
+.ch h2{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.04em;font-size:clamp(28px,2.6vw,40px);line-height:1;margin:0}
+.lg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,.8vw,12px)}
+.lg figure{position:relative;margin:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.lg figure img{display:block;height:auto}
+.lg figcaption{position:absolute;left:12px;bottom:10px;font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.sw{display:flex;height:clamp(360px,36vw,520px)}
+.sw div{position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(12px,1.4vw,20px);box-sizing:border-box;min-width:0}
+.sw b{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.03em;font-size:clamp(16px,1.5vw,22px);line-height:1}
+.sw span{display:block;margin-top:6px;font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
 .nx:hover span:last-child,.nx:focus span:last-child{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+@media (max-width:900px){.lg,.stack{grid-template-columns:1fr!important}.lg figure{grid-column:auto!important;aspect-ratio:4/3!important}.sw{flex-direction:column;height:auto}.sw div{flex:none!important;height:120px}}
+.tabs{display:flex;flex-wrap:wrap;gap:0 clamp(20px,3vw,48px)}
+.tabs button{border:0;background:none;padding:0;margin:0;cursor:pointer;font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.06em;line-height:.85;font-size:clamp(72px,10vw,150px);color:inherit}
+.tabs button[aria-pressed="false"]{color:#c9c3b8}
+.tabs button:hover{color:var(--ink)}
+.mk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(6px,.8vw,12px)}
+.mk figure{position:relative;margin:0;background:var(--white);aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.mk img{display:block;width:80%;height:80%;object-fit:contain}
+.mk figcaption{position:absolute;left:12px;right:12px;bottom:10px;display:flex;justify-content:space-between;gap:10px;font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.ga{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(220px,24vw,360px);gap:6px}
+.ga figure{margin:0;overflow:hidden;background:#111}
+.ga figure.big{grid-column:span 2;grid-row:span 2}
+@media (max-width:900px){.mk{grid-template-columns:1fr}.ga{grid-template-columns:1fr}.ga figure.big{grid-column:auto;grid-row:auto}}
 </style>
 <style>html:not(.dc-ready) #dc-root{visibility:hidden}</style>
 </head>
 <body>
 <template id="dc-template">
-<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo); overflow: hidden;">
-<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; border-bottom: 1px solid var(--ink-a15);">
+<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-a); overflow: hidden;">
+
+<header style="position: absolute; left: 0; right: 0; top: 0; z-index: 3; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-m); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--white);">
 <a href="index.html" style="text-decoration: none; padding: 12px 0;">Gerard Irurre</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a class="on" href="brand.html">Brand</a><a href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
 </header>
 
-<section aria-label="KALIHU, product design" style="position: relative; height: clamp(560px, 56vw, 840px); overflow: hidden; background: var(--night);">
-<img src="assets/5978f8b668b4.jpg" alt="White KALIHU hoodie from behind, arms open, the sea below" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%;">
-<div class="t2" style="position: absolute; left: -2%; right: -2%; top: 412px; height: clamp(220px, 24vw, 350px); display: flex; flex-direction: column; justify-content: center; padding: 0 max(clamp(24px, 5vw, 72px), calc((100% - 1440px) / 2))">
-<h1 style="margin: 0; font-weight: 900; font-size: clamp(64px, 10vw, 160px); line-height: 0.8; letter-spacing: -0.05em; text-transform: uppercase;">KALIHU</h1>
-<p class="mono" style="margin: 14px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px;"><span>Product design, collection</span><span>Surf &amp; skate apparel, Maresme</span><span>since 2020</span></p>
-</div>
-</section>
-<section class="pw" style="position: relative; padding-top: clamp(40px, 5vw, 72px);">
-<dl class="vmeta" style="position: relative;"><div><dt>Client</dt><dd>KALIHU (own brand)</dd></div><div><dt>Year</dt><dd>since 2020</dd></div><div><dt>Role</dt><dd>Graphic designer</dd></div><div><dt>Pieces</dt><dd>Tee, hoodie, cap</dd></div></dl>
-<p style="position: relative; margin: clamp(28px, 3vw, 44px) 0 0; max-width: 820px; font-weight: 600; font-size: clamp(19px, 1.8vw, 25px); line-height: 1.4;">The KALIHU range: three pieces for the beach, the skatepark and the road trip.<span style="font-family: var(--f-caveat); font-style: italic; font-weight: 500; font-size: 22px; color: var(--faint);">[1 line: the idea behind the collection]</span></p>
+<!-- COVER -->
+<section aria-label="KALIHU product design" style="position: relative; height: clamp(620px, 60vw, 880px); overflow: hidden; background: #111; color: var(--white);">
+<img class="ph" src="assets/5eb4765a4c86.jpg" alt="A girl on the beach in the KALIHU classic logo tee, holding a sea snake" style="position: absolute; inset: 0; object-position: 50% 32%;">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.3), rgba(0,0,0,0) 28%, rgba(0,0,0,0) 60%, rgba(0,0,0,.45));"></div>
+<h1 class="big" style="position: absolute; left: clamp(14px, 2vw, 28px); right: clamp(14px, 2vw, 28px); bottom: clamp(18px, 2vw, 30px); font-size: clamp(56px, 10.2vw, 148px); letter-spacing: -0.065em; white-space: nowrap;">Product design</h1>
 </section>
 
-<section class="pw" aria-label="The pieces" style="margin-top: clamp(72px, 9vw, 130px);">
-<div class="plabel"><b>The pieces</b><span>{{count}}</span></div>
-<div class="prints" style="margin-top: 36px;">
-<sc-for list="{{pieces}}" as="c" hint-placeholder-count="6">
-<button type="button" class="pcard" onClick="{{c.pick}}" aria-pressed="{{c.pressed}}" aria-label="{{c.aria}}" style="{{c.box}}">
-<span class="{{c.tape}}" aria-hidden="true" style="position: absolute; left: 50%; top: -14px; width: 90px; height: 26px; margin-left: -45px; z-index: 1;"></span>
-<sc-if value="{{c.hasImg}}" hint-placeholder-val="{{true}}"><img src="{{c.img}}" alt="{{c.alt}}"></sc-if>
-<sc-if value="{{c.noImg}}" hint-placeholder-val="{{false}}"><span class="empty">[{{c.low}} photo]</span></sc-if>
-<span class="nm"><span>{{c.name}}</span></span>
-</button>
-</sc-for>
-</div>
-
-<sc-if value="{{hasCur}}" hint-placeholder-val="{{true}}">
-<div class="detail" id="piece-open">
-<div class="plabel"><b>{{cur.name}}</b><span>{{cur.line}} &nbsp;<button type="button" class="closex" onClick="{{close}}">close ×</button></span></div>
-<sc-for list="{{cur.rows}}" as="r" hint-placeholder-count="2">
-<div class="rowblk">
-<sc-if value="{{r.hasTitle}}" hint-placeholder-val="{{true}}"><p class="mono rlab">{{r.title}}</p></sc-if>
-<div class="two">
-<div class="cell" style="{{r.lStyle}}"><sc-if value="{{r.hasL}}" hint-placeholder-val="{{true}}"><img src="{{r.l}}" alt="{{r.lAlt}}"></sc-if><sc-if value="{{r.noL}}" hint-placeholder-val="{{false}}"><span class="empty">{{r.lPh}}</span></sc-if><span class="tag">{{r.lTag}}</span></div>
-<div class="cell" style="{{r.rStyle}}"><sc-if value="{{r.hasR}}" hint-placeholder-val="{{true}}"><img src="{{r.r}}" alt="{{r.rAlt}}"></sc-if><sc-if value="{{r.noR}}" hint-placeholder-val="{{false}}"><span class="empty">{{r.rPh}}</span></sc-if><span class="tag">{{r.rTag}}</span></div>
-</div>
-</div>
-</sc-for>
-
-<sc-for list="{{cur.after}}" as="r" hint-placeholder-count="1">
-<div class="rowblk rowafter">
-<sc-if value="{{r.hasTitle}}" hint-placeholder-val="{{true}}"><p class="mono rlab">{{r.title}}</p></sc-if>
-<div class="two">
-<div class="cell" style="{{r.lStyle}}"><sc-if value="{{r.hasL}}" hint-placeholder-val="{{true}}"><img src="{{r.l}}" alt="{{r.lAlt}}"></sc-if><sc-if value="{{r.noL}}" hint-placeholder-val="{{false}}"><span class="empty">{{r.lPh}}</span></sc-if><span class="tag">{{r.lTag}}</span></div>
-<div class="cell" style="{{r.rStyle}}"><sc-if value="{{r.hasR}}" hint-placeholder-val="{{true}}"><img src="{{r.r}}" alt="{{r.rAlt}}"></sc-if><sc-if value="{{r.noR}}" hint-placeholder-val="{{false}}"><span class="empty">{{r.rPh}}</span></sc-if><span class="tag">{{r.rTag}}</span></div>
-</div>
-</div>
-</sc-for>
-</div>
-</sc-if>
+<!-- CONCEPT -->
+<section class="wrap" style="padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(48px, 6vw, 88px);">
+<p style="margin: 0; max-width: 1120px; font-family: var(--f-s); font-size: clamp(30px, 3.3vw, 50px); line-height: 1.12;">The KALIHU range: <i>three pieces for the beach, the skatepark and the road trip.</i></p>
 </section>
 
-<sc-if value="{{hasGal}}" hint-placeholder-val="{{true}}">
-<section class="pw" aria-label="Gallery" style="margin-top: clamp(80px, 10vw, 150px);">
-<div class="plabel"><b>Gallery</b><span>{{galLabel}}</span></div>
-<div class="gal">
+<!-- PIECES -->
+<section id="piece-open" aria-label="The pieces" class="wrap" style="padding-bottom: clamp(56px, 7vw, 104px);">
+<div class="tabs" role="group" aria-label="Pieces" style="border-top: 3px solid var(--ink); padding-top: 18px; margin-bottom: clamp(28px, 3vw, 44px);">
+<sc-for list="{{pieces}}" as="p" hint-placeholder-count="3"><button type="button" aria-pressed="{{p.pressed}}" onClick="{{p.pick}}">{{p.name}}</button></sc-for>
+</div>
+<div class="mk">
+<sc-for list="{{cells}}" as="m" hint-placeholder-count="6">
+<figure style="{{m.box}}"><img src="{{m.src}}" alt="{{m.alt}}"><figcaption><span>{{m.title}}</span><span>{{m.tag}}</span></figcaption></figure>
+</sc-for>
+</div>
+</section>
+
+<!-- LIFESTYLE -->
+<section aria-label="Lifestyle" style="padding-bottom: clamp(56px, 7vw, 104px);">
+<div class="wrap"><div class="ch"><h2>{{curName}}, worn</h2><span class="mono">Lifestyle</span></div></div>
+<div class="ga">
 <sc-for list="{{gal}}" as="g" hint-placeholder-count="6">
-<figure class="{{g.cls}}"><sc-if value="{{g.has}}" hint-placeholder-val="{{false}}"><img src="{{g.src}}" alt="{{g.alt}}" style="{{g.pos}}"></sc-if><sc-if value="{{g.no}}" hint-placeholder-val="{{true}}"><span class="empty">{{g.ph}}</span></sc-if></figure>
+<figure class="{{g.cls}}"><img class="ph" src="{{g.src}}" alt="{{g.alt}}" style="{{g.pos}}"></figure>
 </sc-for>
 </div>
 </section>
-</sc-if>
 
+<nav class="nx2" aria-label="Next" style="position: relative; text-align: left; max-width: 1440px; margin: 0 auto clamp(48px, 6vw, 88px); padding: 0 clamp(16px, 4vw, 56px); box-sizing: border-box;"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); border-top: 2px solid currentColor; border-bottom: 2px solid currentColor;"><a class="nx" href="ads-kalihu.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit;"><span class="mono">Next in KALIHU</span><span style="display: block; margin-top: 12px; font-family: var(--f-a); font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Ads &amp; creatives&nbsp;→</span></a><a class="nx" href="branding-abril-fox-studio.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit; border-left: 1px solid currentColor; padding-left: clamp(16px, 2.4vw, 32px);"><span class="mono">Next project</span><span style="display: block; margin-top: 12px; font-family: var(--f-a); font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Abril Fox Studio&nbsp;→</span></a></div></nav>
 
-<nav class="nx2" aria-label="Next" style="position: relative; text-align: left; max-width: 1440px; margin: clamp(48px, 6vw, 88px) auto; padding: 0 clamp(16px, 4vw, 56px); box-sizing: border-box;"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); border-top: 2px solid currentColor; border-bottom: 2px solid currentColor;"><a class="nx" href="ads-kalihu.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit;"><span style="font-family: 'Space Mono', ui-monospace, monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">Next in KALIHU</span><span style="display: block; margin-top: 12px; font-family: 'Archivo', system-ui, sans-serif; font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Ads &amp; creatives&nbsp;→</span></a><a class="nx" href="branding-abril-fox-studio.html" style="display: block; padding: clamp(24px, 3vw, 40px) 0; text-decoration: none; color: inherit; border-left: 1px solid currentColor; padding-left: clamp(16px, 2.4vw, 32px);"><span style="font-family: 'Space Mono', ui-monospace, monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">Next project</span><span style="display: block; margin-top: 12px; font-family: 'Archivo', system-ui, sans-serif; font-weight: 900; font-size: clamp(36px, 4.6vw, 72px); line-height: 0.85; letter-spacing: -0.04em; text-transform: uppercase;">Abril Fox Studio&nbsp;→</span></a></div></nav>
-<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">
-<a href="brand.html" style="text-decoration: none; padding: 12px 0;"> All product design</a>
+<footer style="display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: var(--f-m); font-size: 11px; text-transform: uppercase;">
+<a href="brand.html" style="text-decoration: none; padding: 12px 0;">All product design</a>
 <a href="mailto:girurre5@gmail.com" style="text-decoration: none; padding: 12px 0;">girurre5@gmail.com</a>
 <span style="padding: 12px 0;">Brand &amp; Creative Designer, Barcelona</span>
 </footer>
@@ -182,68 +106,59 @@ a{color:inherit}a:hover{color:inherit}
 class Component extends DCLogic {
   constructor(p) { super(p); this.state = { open: 0 }; }
   renderVals() {
-    const B = 'assets/';
+    const B = '';
     const P = [
-      { name: 'Tee', img: 'assets/5eb4765a4c86.jpg', alt: 'KALIHU t-shirt on the beach',
+      { name: 'Tee', img: B+'assets/5eb4765a4c86.jpg', alt: 'KALIHU t-shirt on the beach',
         rows: [
-          { title: 'KALIHU face t-shirt', l: 'assets/3c793d0a5533.png', lAlt: 'KALIHU face tee, front: KALIHU wordmark on the chest', lTag: 'Front', r: 'assets/4091bd067fab.png', rAlt: 'KALIHU face tee, back: large hand-drawn face', rTag: 'Back' },
-          { title: 'Classic logo white t-shirt', l: 'assets/3a62e8dc9dd5.png', lAlt: 'Classic logo white tee, front: small octagon logo on the chest', lTag: 'Front', r: 'assets/72c3b66d454a.png', rAlt: 'Classic logo white tee, back: large KALIHU Surf Community octagon', rTag: 'Back' },
-          { title: 'Photo t-shirts', l: 'assets/08521070f8c0.png', lAlt: 'Getaria black tee: black and white photo of the Getaria coast framed by a hand-drawn kalihu', lTag: 'Getaria', r: 'assets/0b854e7916fe.png', rAlt: 'Tenerife black tee: serif KALIHU over a palm tree silhouette at dusk, Tenerife, 2021', rTag: 'Tenerife' },
-          { title: 'Basic logo t-shirt', l: 'assets/08399fa35bcc.png', lAlt: 'Basic logo black tee: white K symbol and KALIHU on the chest', lTag: 'Black', r: 'assets/fcbb12b6fdb4.png', rAlt: 'Basic logo white tee: black K symbol and KALIHU on the chest', rTag: 'White' },
-          { after: true, title: 'Sweet square, second tee', l: 'assets/3c21b91f1746.png', lAlt: 'Sweet square tee, front: outlined KALIHU on the chest', lTag: 'Front', r: 'assets/3b27de57b0f4.png', rAlt: 'Sweet square tee, back: the K and vertical KALIHU in a square, Community of Maresme surfers', rTag: 'Back' }
+          { title: 'KALIHU face t-shirt', l: B+'assets/3c793d0a5533.png', lAlt: 'KALIHU face tee, front: KALIHU wordmark on the chest', lTag: 'Front', r: B+'assets/4091bd067fab.png', rAlt: 'KALIHU face tee, back: large hand-drawn face', rTag: 'Back' },
+          { title: 'Classic logo white t-shirt', l: B+'assets/3a62e8dc9dd5.png', lAlt: 'Classic logo white tee, front: small octagon logo on the chest', lTag: 'Front', r: B+'assets/72c3b66d454a.png', rAlt: 'Classic logo white tee, back: large KALIHU Surf Community octagon', rTag: 'Back' },
+          { title: 'Photo t-shirts', l: B+'assets/08521070f8c0.png', lAlt: 'Getaria black tee: black and white photo of the Getaria coast framed by a hand-drawn kalihu', lTag: 'Getaria', r: B+'assets/0b854e7916fe.png', rAlt: 'Tenerife black tee: serif KALIHU over a palm tree silhouette at dusk, Tenerife, 2021', rTag: 'Tenerife' },
+          { title: 'Basic logo t-shirt', l: B+'assets/08399fa35bcc.png', lAlt: 'Basic logo black tee: white K symbol and KALIHU on the chest', lTag: 'Black', r: B+'assets/fcbb12b6fdb4.png', rAlt: 'Basic logo white tee: black K symbol and KALIHU on the chest', rTag: 'White' },
+          { after: true, title: 'Sweet square, second tee', l: B+'assets/3c21b91f1746.png', lAlt: 'Sweet square tee, front: outlined KALIHU on the chest', lTag: 'Front', r: B+'assets/3b27de57b0f4.png', rAlt: 'Sweet square tee, back: the K and vertical KALIHU in a square, Community of Maresme surfers', rTag: 'Back' }
         ] },
-      { name: 'Hoodie', img: 'assets/25061bdb2995.jpg', alt: 'White KALIHU hoodie from behind, arms up on a clifftop over the sea',
+      { name: 'Hoodie', img: B+'assets/25061bdb2995.jpg', alt: 'White KALIHU hoodie from behind, arms up on a clifftop over the sea',
         rows: [
-          { title: 'Classic logo black hoodie', l: 'assets/38b457686979.png', lAlt: 'Classic logo black hoodie, front: small octagon logo on the chest', lTag: 'Front', r: 'assets/d4e55b6501ba.png', rAlt: 'Classic logo black hoodie, back: large KALIHU Surf Community octagon', rTag: 'Back' },
-          { title: 'Radical logo black hoodie', l: 'assets/ecb8a110fd71.png', lAlt: 'Radical logo black hoodie, front: small hand-drawn KALIHU octagon on the chest', lTag: 'Front', r: 'assets/ecd53c318051.png', rAlt: 'Radical logo black hoodie, back: large hand-drawn KALIHU in a bold octagon', rTag: 'Back' },
-          { title: 'Six letter white hoodie', l: 'assets/4d995bade1c0.png', lAlt: 'Six letter white hoodie, front: KALIHU on the chest', lTag: 'Front', r: 'assets/6f2cc6ef5ad5.png', rAlt: 'Six letter white hoodie, back: large KALIHU across the shoulders', rTag: 'Back' },
-          { title: 'Surfboard black hoodie', l: 'assets/b45077c58270.png', lAlt: 'Surfboard black hoodie, front: KALIHU on the chest', lTag: 'Front', r: 'assets/62d759e62466.png', rAlt: 'Surfboard black hoodie, back: KALIHU, Med. 2020, a surfboard and Surf Community', rTag: 'Back' },
-          { title: 'Sweet square grey hoodie', l: 'assets/66c9f1dd337a.png', lAlt: 'Sweet square grey hoodie, front: outlined KALIHU on the chest', lTag: 'Front', r: 'assets/35303c64bbd0.png', rAlt: 'Sweet square grey hoodie, back: the K and vertical KALIHU in a square, Community of Maresme surfers', rTag: 'Back' },
-          { title: 'Ocata locals black hoodie', l: 'assets/d1b5db7dc881.png', lAlt: 'Ocata locals black hoodie, front: orange KALIHU on the chest', lTag: 'Front', r: 'assets/5c264bccd8b0.png', rAlt: 'Ocata locals black hoodie, back: orange hand-drawn surfboard and wave, KALIHU Ocata Locals', rTag: 'Back' }
+          { title: 'Classic logo black hoodie', l: B+'assets/38b457686979.png', lAlt: 'Classic logo black hoodie, front: small octagon logo on the chest', lTag: 'Front', r: B+'assets/d4e55b6501ba.png', rAlt: 'Classic logo black hoodie, back: large KALIHU Surf Community octagon', rTag: 'Back' },
+          { title: 'Radical logo black hoodie', l: B+'assets/ecb8a110fd71.png', lAlt: 'Radical logo black hoodie, front: small hand-drawn KALIHU octagon on the chest', lTag: 'Front', r: B+'assets/ecd53c318051.png', rAlt: 'Radical logo black hoodie, back: large hand-drawn KALIHU in a bold octagon', rTag: 'Back' },
+          { title: 'Six letter white hoodie', l: B+'assets/4d995bade1c0.png', lAlt: 'Six letter white hoodie, front: KALIHU on the chest', lTag: 'Front', r: B+'assets/6f2cc6ef5ad5.png', rAlt: 'Six letter white hoodie, back: large KALIHU across the shoulders', rTag: 'Back' },
+          { title: 'Surfboard black hoodie', l: B+'assets/b45077c58270.png', lAlt: 'Surfboard black hoodie, front: KALIHU on the chest', lTag: 'Front', r: B+'assets/62d759e62466.png', rAlt: 'Surfboard black hoodie, back: KALIHU, Med. 2020, a surfboard and Surf Community', rTag: 'Back' },
+          { title: 'Sweet square grey hoodie', l: B+'assets/66c9f1dd337a.png', lAlt: 'Sweet square grey hoodie, front: outlined KALIHU on the chest', lTag: 'Front', r: B+'assets/35303c64bbd0.png', rAlt: 'Sweet square grey hoodie, back: the K and vertical KALIHU in a square, Community of Maresme surfers', rTag: 'Back' },
+          { title: 'Ocata locals black hoodie', l: B+'assets/d1b5db7dc881.png', lAlt: 'Ocata locals black hoodie, front: orange KALIHU on the chest', lTag: 'Front', r: B+'assets/5c264bccd8b0.png', rAlt: 'Ocata locals black hoodie, back: orange hand-drawn surfboard and wave, KALIHU Ocata Locals', rTag: 'Back' }
         ] },
-      { name: 'Cap', img: 'assets/5c57a3b74d49.jpg', alt: 'Mirror selfie in the KALIHU trucker cap, black and white',
+      { name: 'Cap', img: B+'assets/5c57a3b74d49.jpg', alt: 'Mirror selfie in the KALIHU trucker cap, black and white',
         rows: [
-          { title: 'Trucker caps', l: 'assets/de38d00fcdd4.png', lAlt: 'KALIHU pop-up trucker cap: white foam front with a red bubble-letter KALIHU, hand-written Pop up 29, black mesh', lTag: 'Pop-up', r: 'assets/e824505160c5.png', rAlt: 'KALIHU cream and black trucker cap: black outlined bubble-letter KALIHU on a cream front', rTag: 'Cream & black' },
-          { title: 'Camp cap', l: 'assets/a3a11db0d001.png', lAlt: 'Black KALIHU camp cap with the embroidered white octagon logo', lTag: 'Black', single: true, rTag: '' }
+          { title: 'Trucker caps', l: B+'assets/de38d00fcdd4.png', lAlt: 'KALIHU pop-up trucker cap: white foam front with a red bubble-letter KALIHU, hand-written Pop up 29, black mesh', lTag: 'Pop-up', r: B+'assets/e824505160c5.png', rAlt: 'KALIHU cream and black trucker cap: black outlined bubble-letter KALIHU on a cream front', rTag: 'Cream & black' },
+          { title: 'Camp cap', l: B+'assets/a3a11db0d001.png', lAlt: 'Black KALIHU camp cap with the embroidered white octagon logo', lTag: 'Black', single: true, rTag: '' }
         ] }
     ];
     const GAL = {
-      'Tee': ['assets/5eb4765a4c86.jpg|50% 36%', 'assets/f4a3047a9dfc.jpg|50% 40%', 'assets/23f7d39a61fc.jpg|50% 45%', 'assets/73544df53d8e.jpg|50% 75%', 'assets/93adffcea802.jpg|50% 60%', 'assets/327dc2595bba.jpg|40% 50%'],
-      'Hoodie': ['assets/25061bdb2995.jpg|50% 50%', 'assets/7113279885b9.jpg|65% 70%', 'assets/469fc8c56e1a.jpg|50% 40%', 'assets/c42945611e6a.jpg|40% 60%', 'assets/97045845f7eb.jpg|45% 55%', 'assets/d44d0a293029.jpg|45% 60%'],
-      'Cap': ['assets/fbebce784000.jpg|55% 40%', 'assets/aed89dd1d7c9.jpg|50% 30%', 'assets/24b671fc25fd.jpg|50% 30%', 'assets/7ba59363df37.jpg|50% 25%', 'assets/2580b9209a91.jpg|50% 45%', 'assets/bb9e129610a2.png|30% 50%']
+      'Tee': [B+'assets/5eb4765a4c86.jpg|50% 36%', B+'assets/f4a3047a9dfc.jpg|50% 40%', B+'assets/23f7d39a61fc.jpg|50% 45%', B+'assets/73544df53d8e.jpg|50% 75%', B+'assets/93adffcea802.jpg|50% 60%', B+'assets/327dc2595bba.jpg|40% 50%'],
+      'Hoodie': [B+'assets/25061bdb2995.jpg|50% 50%', B+'assets/7113279885b9.jpg|65% 70%', B+'assets/469fc8c56e1a.jpg|50% 40%', B+'assets/c42945611e6a.jpg|40% 60%', B+'assets/97045845f7eb.jpg|45% 55%', B+'assets/d44d0a293029.jpg|45% 60%'],
+      'Cap': [B+'assets/fbebce784000.jpg|55% 40%', B+'assets/aed89dd1d7c9.jpg|50% 30%', B+'assets/24b671fc25fd.jpg|50% 30%', B+'assets/7ba59363df37.jpg|50% 25%', B+'assets/2580b9209a91.jpg|50% 45%', B+'assets/bb9e129610a2.png|30% 50%']
     };
     const ALT = {
       'Tee': ['A girl on the beach in the KALIHU classic logo tee, holding a sea snake', 'A black KALIHU Tenerife tee hung over a white surfboard among palm leaves', 'A black classic logo KALIHU tee held up at a concert, black and white', 'White classic logo tee on a hanger under a pergola, a KALIHU-sprayed surfboard on the beams above', 'The KALIHU face tee and Getaria tee laid on a surfboard on the pavement, black and white', 'An orange classic logo KALIHU tee hung next to a KALIHU surfboard'],
       'Hoodie': ['White KALIHU hoodie from behind, arms up on a clifftop over the sea', 'Orange classic logo hoodie in the tall grass above a beach', 'Grey sweet square hoodie from behind, a surfboard under the arm', 'White KALIHU hoodie looking over Sydney harbour at sunset', 'Two surfers in KALIHU hoodies by a car on a Moroccan coast', 'Grey classic logo hoodie at a petrol station at night'],
       'Cap': ['White KALIHU trucker cap with the bubble-letter logo, signed Pop up 25, at night', 'A dog in the KALIHU trucker cap next to a no-dogs sign, black and white', 'Swirled portrait in the KALIHU trucker cap, black and white', 'Mirror selfie in the KALIHU trucker cap and a black hoodie, black and white', 'A dog in the KALIHU trucker cap in front of a bookshelf, black and white', 'The KALIHU trucker cap on a video camera screen at sunset']
     };
-    const rots = [-2.5, 2, -1, 1.5, -2, 2.5];
     const open = this.state.open;
-    const c = open === null ? null : P[open];
-    const pick = i => () => { this.setState({ open: i }); setTimeout(() => { const el = document.getElementById('piece-open'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); };
-    const mapRow = c => r => ({ title: r.title || '', hasTitle: !!r.title, lStyle: r.single ? 'grid-column: span 2; width: calc(50% - clamp(6px, 0.7vw, 10px)); justify-self: center;' : '', rStyle: r.single ? 'display: none;' : '',
-      l: r.l || '', hasL: !!r.l, noL: !r.l, lAlt: r.lAlt || (c.name + ' mockup'), lTag: r.lTag, lPh: '[' + c.name.toLowerCase() + ', ' + r.lTag.toLowerCase() + ']',
-      r: r.r || '', hasR: !!r.r, noR: !r.r, rAlt: r.rAlt || (c.name + ' design'), rTag: r.rTag, rPh: '[' + c.name.toLowerCase() + ', ' + (r.rTag === 'Design' ? 'the design' : r.rTag.toLowerCase()) + ']' });
+    const c = P[open];
+    const cells = [];
+    c.rows.forEach(r => {
+      if (r.l) cells.push({ src: r.l, alt: r.lAlt || '', title: r.title, tag: r.lTag || '', box: r.single ? 'grid-column: 1 / -1; aspect-ratio: 2 / 1;' : '' });
+      if (r.r && !r.single) cells.push({ src: r.r, alt: r.rAlt || '', title: r.title, tag: r.rTag || '', box: '' });
+    });
+    const L = GAL[c.name] || [];
+    const A = ALT[c.name] || [];
     return {
-      galLabel: 'Lifestyle',
-      hasGal: !!GAL[P[open === null ? 0 : open].name],
-      gal: (() => { const pc = P[open === null ? 0 : open]; const L = GAL[pc.name] || ['', '', '', '', '', '']; const A = ALT[pc.name] || []; return L.slice(0, 6).map((v, k) => ({ src: v.split('|')[0], pos: 'object-position: ' + (v.split('|')[1] || '50% 50%') + ';', has: !!v, no: !v, cls: k === 0 ? 'big' : '', alt: A[k] || (pc.name + ', lifestyle photo ' + (k + 1)), ph: '[' + pc.name.toLowerCase() + ', lifestyle photo]' })); })(),
-      count: String(P.length).padStart(2, '0') + ' pieces',
-      pieces: P.map((x, i) => ({ name: x.name, low: x.name.toLowerCase(), img: x.img || '', alt: x.alt || '', hasImg: !!x.img, noImg: !x.img,
-        tape: i % 2 ? 'tape2' : 'tape1', pressed: i === open ? 'true' : 'false', state: i === open ? 'open ✓' : 'open +',
-        aria: 'Open' + x.name, pick: pick(i),
-        box: 'transform: rotate(' + rots[i % 6] + 'deg);' + (i % 3 === 1 ? ' margin-top: clamp(0px, 4vw, 56px);' : '') })),
-      hasCur: !!c,
-      close: () => this.setState({ open: null }),
-      cur: c ? { name: c.name, low: c.name.toLowerCase(), line: c.line || (c.rows ? '[fabric, technique]' : '[fabric, technique, colours]'),
-        rows: (c.rows || [{ title: '', l: c.mock || '', lTag: 'Mockup', r: c.design || '', rTag: 'Design' }]).filter(r => !r.after).map(mapRow(c)),
-        after: (c.rows || []).filter(r => r.after).map(mapRow(c)),
-        mock: c.mock || '', hasMock: !!c.mock, noMock: !c.mock,
-        design: c.design || '', hasDesign: !!c.design, noDesign: !c.design,
-        life: c.life || '', hasLife: !!c.life, noLife: !c.life } : { name: '', low: '', line: '', mock: '', hasMock: false, noMock: true, design: '', hasDesign: false, noDesign: true, life: '', hasLife: false, noLife: true, rows: [], after: [] }
+      pieces: P.map((x, i) => ({ name: x.name, pressed: i === open ? 'true' : 'false', pick: () => this.setState({ open: i }) })),
+      cells,
+      curName: c.name,
+      gal: L.slice(0, 6).map((v, k) => ({ src: v.split('|')[0], pos: 'object-position: ' + (v.split('|')[1] || '50% 50%') + ';', cls: k === 0 ? 'big' : '', alt: A[k] || '' }))
     };
   }
 }
+
 window.__DCComponent = Component;
 </script>
 </body>

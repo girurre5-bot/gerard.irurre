@@ -7,102 +7,98 @@
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,700&amp;display=swap">
 <style>
-/* Hallmark · polish · built: the project · redesign: polish · genre: editorial · page: Content */
-/* critique: the Content page keeps its zine layout; tokens, states, motion and copy brought to the floor */
-/* Hallmark · waive 24b · padding and margins in 2px steps (6, 10, 14px) · the Content page keeps the fine zine spacing Gerard set by eye */
-/* Hallmark · waive 83 · photographs of real work fill most of the Content page · a design portfolio shows the printed and photographed pieces themselves */
-/* Hallmark · waive 39b · the tall buttons are whole folder and piece cards on the Content page · each card opens a project, it is a picture you click, not a form control */
-/* Hallmark · waive 49b · the masthead breadcrumb wraps on a 320px phone · the Content breadcrumb names the poster, folder and number, all three are kept */
-/* open 67 and 64: uppercase Space Mono labels kept by choice, the house style of the surf-zine portfolio */
-:root{--swatch-white:#FFFFFF;--faint:#6B655B;--ink:#0E0E0E;--ink-a18:rgba(14,14,14,.18);--ink-a35:rgba(14,14,14,.35);--muted:#6A645A;--paper:#EEEBE4;--sheet:#FBFAF6;--signal:#C8321E;--f-archivo:'Archivo', system-ui, sans-serif;--f-caveat:'EB Garamond', Georgia, serif;--f-space-mono:'Space Mono', monospace;--f-garamond:'EB Garamond',Georgia,serif;}
-:root{--font-display:var(--f-archivo);--font-body:var(--f-archivo);--font-label:var(--f-space-mono)}
+/* Proposal: Content hub as a photography issue, magazine layout. */
+:root{--ink:#0E0E0E;--paper:#EEEBE4;--sheet:#FBFAF6;--night:#2A2A2A;--muted:#6A645A;--white:#FFFEFA;--f-a:'Archivo', system-ui, sans-serif;--f-s:'EB Garamond', Georgia, serif;--f-m:'Space Mono', monospace}
 html,body{overflow-x:clip}
-.cw{max-width:1520px;margin-inline:auto}
-button:disabled,[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
-a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--signal);outline-offset:4px;transition:none}
-a:active,button:active{opacity:.7}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 body{margin:0;background:var(--paper)}
-a{color:inherit}a:hover{color:inherit}
-.grain{position:absolute;inset:0;pointer-events:none;background-image:url(assets/e985e5adb271.png);background-repeat:repeat;opacity:.55;mix-blend-mode:multiply}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.mono{font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
 .nav a{text-decoration:none;padding:12px 0}
-.nav a:hover,.nav a:focus,.nav a.on{text-decoration:underline;text-underline-offset:4px}
-.cw{position:relative;display:grid;grid-template-columns:minmax(270px,27%) minmax(0,1fr);border-top:2px solid var(--ink)}
-.side{position:relative;align-self:stretch;box-sizing:border-box;display:flex;flex-direction:column;padding:clamp(28px,3.4vw,48px) clamp(20px,2.6vw,40px) 28px;overflow-y:auto;border-right:2px solid var(--ink)}
-.bar{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.title{margin:clamp(20px,2.4vw,32px) 0 0;transform:rotate(-3deg);transform-origin:left;font-family:var(--f-garamond);font-style:italic;font-weight:500;font-size:clamp(72px,6.4vw,104px);line-height:.8}
-.intro{margin:16px 0 0;font-family:var(--f-space-mono);font-size:11px;line-height:1.6;text-transform:uppercase}
-.lbl{display:flex;justify-content:space-between;margin:clamp(32px,3.6vw,52px) 0 6px;padding-top:8px;border-top:2px solid var(--ink);font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.list{list-style:none;margin:0;padding:0}
-.list li{border-bottom:1px solid var(--ink-a35)}
-.list a,.list span{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;font-weight:900;font-size:clamp(19px,1.6vw,24px);line-height:1;letter-spacing:-0.02em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
-.list span{font-weight:600;font-size:16px;letter-spacing:0;text-transform:none;color:var(--muted)}
-.list a small{font-family:var(--f-space-mono);font-weight:400;font-size:11px;letter-spacing:0;color:var(--muted)}
-.list a:hover,.list a:focus{color:var(--signal)}
-.list.ph a{font-weight:600;font-size:15px;letter-spacing:0;white-space:nowrap}
-.note{margin:22px 0 0;transform:rotate(-2deg);font-family:var(--f-caveat); font-style: italic;font-weight:500;font-size:26px;line-height:1.05;color:var(--signal)}
-.small{margin-top:auto;padding-top:28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase}
-.small a{text-decoration:none;padding:10px 0}
-.small a:hover,.small a:focus{text-decoration:underline}
-.grid{position:relative;display:block;columns:3;column-gap:6px;padding:6px}
-.tile{position:relative;display:block;text-decoration:none;overflow:hidden;background:var(--sheet);break-inside:avoid;margin-bottom:6px}
-.tile img{display:block;width:100%;height:auto;transition:opacity .3s ease}
-.tile .lab{position:absolute;left:14px;bottom:12px;padding:4px 8px;background:var(--sheet);font-family:var(--f-space-mono);font-size:11px;text-transform:uppercase;opacity:0;transition:opacity .25s ease}
-.tile.empty{display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px var(--ink-a18)}
-.tile .ph{font-family:var(--f-caveat); font-style: italic;font-weight:500;font-size:clamp(22px,2vw,30px);color:var(--faint);text-align:center;padding:0 12px}
-.tile:hover img,.tile:focus img{opacity:.85}
-.tile:hover .lab,.tile:focus .lab{opacity:1}
-@media (max-width:900px){.cw{grid-template-columns:minmax(0,1fr)}.side{position:relative;height:auto;border-right:0;border-bottom:2px solid var(--ink)}.grid{columns:2}}
+.nav a:hover,.nav a.on{text-decoration:underline;text-underline-offset:4px}
+.ph{display:block;width:100%;height:100%;object-fit:cover}
+.big{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.06em;line-height:.8;margin:0}
+.wrap{max-width:1440px;margin:0 auto;padding-left:clamp(16px,4vw,56px);padding-right:clamp(16px,4vw,56px);box-sizing:border-box}
+.ch{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-top:3px solid currentColor;padding-top:12px;margin:0 0 clamp(20px,2.4vw,32px)}
+.ch h2{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.04em;font-size:clamp(28px,2.6vw,40px);line-height:1;margin:0}
+.pj{display:block;text-decoration:none;color:inherit}
+.pj .im{display:block;overflow:hidden;background:var(--night)}
+.pj .im img{transition:transform .5s}
+.pj:hover .im img,.pj:focus .im img{transform:scale(1.04)}
+.pj .n{display:block;margin-top:14px;font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.055em;line-height:.85;font-size:clamp(46px,5.6vw,88px)}
+.pj:hover .n,.pj:focus .n{text-decoration:underline;text-decoration-thickness:5px;text-underline-offset:8px}
+.pj .d{display:flex;justify-content:space-between;gap:16px;margin-top:10px;font-family:var(--f-s);font-style:italic;font-size:clamp(19px,1.5vw,23px);color:var(--muted)}
+.bleed{position:relative;display:block;height:clamp(460px,52vw,760px);overflow:hidden;background:#111;color:var(--white);text-decoration:none}
+.bleed img{transition:transform .6s}
+.bleed:hover img{transform:scale(1.03)}
+.bleed .t{position:absolute;left:clamp(14px,2vw,28px);right:clamp(14px,2vw,28px);bottom:clamp(18px,2vw,30px);font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.065em;line-height:.8;font-size:clamp(60px,11vw,160px);white-space:nowrap}
+.bleed .c{position:absolute;right:clamp(14px,2vw,28px);top:clamp(14px,2vw,24px)}
+.bleed .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 60%,rgba(0,0,0,.45))}
+.film{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.2vw,18px)}
+.film figure{margin:0}
+.film .fr{position:relative;aspect-ratio:16/9;overflow:hidden;background:#111}
+.film figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:12px}
+.film figcaption b{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.04em;font-size:clamp(28px,2.6vw,40px);line-height:.9}
+@media (max-width:900px){.stack,.film{grid-template-columns:1fr!important}.bleed .t{white-space:normal}}
+@media (prefers-reduced-motion:reduce){.pj .im img,.bleed img{transition:none}}
 </style>
 <style>html:not(.dc-ready) #dc-root{visibility:hidden}</style>
 </head>
 <body>
 <template id="dc-template">
-<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-archivo);">
-<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
+<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-a); overflow: hidden;">
+
+<header style="display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-m); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
 <a href="index.html" style="text-decoration: none; padding: 12px 0;">Gerard Irurre</a>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a href="brand.html">Brand</a><a href="ads-and-creatives.html">Ads &amp; Creatives</a><a class="on" href="content.html">Content</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
 </nav>
 </header>
-<div class="cw">
-<aside class="side">
-<div class="grain" aria-hidden="true"></div>
-<div style="position: relative; display: flex; flex-direction: column; min-height: 100%;">
-<div class="bar"><span>Content</span><span>Gerard Irurre</span></div>
-<h1 class="title">Content</h1>
-<p class="lbl"><span>Brands</span><span>02</span></p>
-<ul class="list">
-<li><a href="content-kalihu-grid.html">KALIHU<small>Reels, social</small></a></li>
-<li><a href="content-abril-fox-studio.html">Abril Fox Studio<small>Weddings</small></a></li>
-</ul>
-<p class="lbl"><span>Photography</span><span>02</span></p>
-<ul class="list ph">
-<li><a href="content-philippines.html">14,5995° N, 120,9842° E<small>Philippines</small></a></li>
-<li><a href="content-stradbroke-island.html">27,5000° S, 153,4700° E<small>Stradbroke Island</small></a></li>
-</ul>
-<p class="lbl"><span>Videos</span><span>02</span></p>
-<ul class="list ph">
-<li><a>27,5000° S, 153,4700° E<small>Stradbroke Island</small></a></li>
-<li><a>14,5995° N, 120,9842° E<small>Philippines</small></a></li>
-</ul>
 
-<nav class="small" aria-label="More"><a href="ads-and-creatives.html"> Ads &amp; Creatives</a><a href="mailto:girurre5@gmail.com">Contact</a></nav>
+<!-- TITLE -->
+<section class="wrap" style="padding-top: clamp(28px, 4vw, 56px); padding-bottom: clamp(40px, 5vw, 72px);">
+<h1 class="big" style="font-size: clamp(90px, 16vw, 240px); letter-spacing: -0.07em;">Content</h1>
+</section>
+
+<!-- BRANDS -->
+<section aria-label="Brands" class="wrap" style="padding-bottom: clamp(56px, 7vw, 104px);">
+<div class="ch"><h2>Brands</h2><span class="mono">02</span></div>
+<div class="stack" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: clamp(20px, 3vw, 44px); align-items: end;">
+<a class="pj" href="content-kalihu-grid.html"><span class="im" style="aspect-ratio: 4 / 5;"><img class="ph" src="assets/deae0334f4cb.jpg" alt="KALIHU tee over a surfboard among palms" style="object-position: 50% 40%;"></span><span class="n">KALIHU</span><span class="d"><span>Reels, social</span></span></a>
+<a class="pj" href="content-abril-fox-studio.html"><span class="im" style="aspect-ratio: 4 / 3;"><img class="ph" src="assets/7811e77969ac.jpg" alt="A bride in a veil above the sea" style="object-position: 50% 35%;"></span><span class="n">Abril Fox Studio</span><span class="d"><span>Weddings</span></span></a>
 </div>
-</aside>
-<main class="grid" aria-label="Content: one photo per project">
-<a class="tile" href="content-abril-fox-studio.html"><img src="assets/d31814ec7d12.jpg" alt="A bride with flowers on a white terrace" loading="lazy"><span class="lab">Abril Fox Studio</span></a>
-<a class="tile" href="content-stradbroke-island.html"><img src="assets/79051281c742.jpg" alt="A Private Property sign among tall trees" loading="lazy"><span class="lab">Stradbroke Island</span></a><a class="tile" href="content-kalihu-grid.html"><img src="assets/deae0334f4cb.jpg" alt="KALIHU tee over a surfboard among palms" loading="lazy"><span class="lab">KALIHU</span></a><a class="tile" href="content-abril-fox-studio.html"><img src="assets/7811e77969ac.jpg" alt="A bride in a veil above the sea" loading="lazy"><span class="lab">Abril Fox Studio</span></a>
-<a class="tile" href="content-philippines.html"><img src="assets/a937371a0583.jpg" alt="A palm in silhouette at dusk" loading="lazy"><span class="lab">Philippines</span></a>
-<a class="tile" href="content-philippines.html"><img src="assets/22868c3ea889.jpg" alt="A palm-lined white beach" loading="lazy"><span class="lab">Philippines</span></a>
+</section>
 
+<!-- PHOTOGRAPHY -->
+<section aria-label="Photography">
+<div class="wrap"><div class="ch"><h2>Photography</h2><span class="mono">02</span></div></div>
+<a class="bleed" href="content-philippines.html">
+<img class="ph" src="assets/22868c3ea889.jpg" alt="A palm-lined white beach" style="position: absolute; inset: 0;">
+<span class="sh"></span>
+<span class="c mono">14,5995° N, 120,9842° E</span>
+<span class="t">Philippines</span>
+</a>
+<a class="bleed" href="content-stradbroke-island.html" style="margin-top: clamp(6px, .8vw, 12px);">
+<img class="ph" src="assets/e93941f57d88.jpg" alt="A surfer carving a turquoise wave" style="position: absolute; inset: 0;">
+<span class="sh"></span>
+<span class="c mono">27,5000° S, 153,4700° E</span>
+<span class="t" style="font-size: clamp(44px, 8.2vw, 118px);">Stradbroke Island</span>
+</a>
+</section>
 
-<a class="tile" href="content-stradbroke-island.html" style="width: 342px; height: 315px"><span class="lab">Stradbroke Island</span><img src="assets/e93941f57d88.jpg" alt="A surfer carving a turquoise wave" loading="lazy" style="height: 460px; opacity: 0.81; width: 348px; position: sticky; object-fit: cover"></a>
-<a class="tile" href="content-kalihu-grid.html" style="height: 425px"><img src="assets/ed1c24acf335.jpg" alt="Portrait in a white tee and cap" loading="lazy" style="object-fit: cover; object-position: 50% 0%; height: 470px"><span class="lab">KALIHU</span></a>
-</main>
+<!-- VIDEOS -->
+<section aria-label="Videos" style="background: var(--night); color: var(--white); margin-top: clamp(56px, 7vw, 104px);">
+<div class="wrap" style="padding-top: clamp(32px, 4vw, 56px); padding-bottom: clamp(48px, 6vw, 88px);">
+<div class="ch"><h2>Videos</h2><span class="mono">02</span></div>
+<div class="film">
+<figure><a href="video-stradbroke-island.html" style="display:block;color:inherit;text-decoration:none"><div class="fr"><img class="ph" src="assets/79051281c742.jpg" alt="A Private Property sign among tall trees"></div><figcaption><b>Stradbroke Island</b><span class="mono">27,5000° S, 153,4700° E</span></figcaption></a></figure>
+<figure><a href="video-philippines.html" style="display:block;color:inherit;text-decoration:none"><div class="fr"><img class="ph" src="assets/a937371a0583.jpg" alt="A palm in silhouette at dusk"></div><figcaption><b>Philippines</b><span class="mono">14,5995° N, 120,9842° E</span></figcaption></a></figure>
 </div>
-<footer style="position: relative; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; border-top: 2px solid var(--ink); font-family: var(--f-space-mono); font-size: 11px; text-transform: uppercase;">
-<a href="ads-and-creatives.html" style="text-decoration: none; padding: 12px 0;"> Ads &amp; Creatives</a>
+</div>
+</section>
+
+<footer style="display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; padding: 22px clamp(16px, 3vw, 40px) 32px; font-family: var(--f-m); font-size: 11px; text-transform: uppercase;">
+<a href="index.html" style="text-decoration: none; padding: 12px 0;">Gerard Irurre</a>
 <a href="mailto:girurre5@gmail.com" style="text-decoration: none; padding: 12px 0;">girurre5@gmail.com</a>
 <span style="padding: 12px 0;">Brand &amp; Creative Designer, Barcelona</span>
 </footer>
@@ -114,6 +110,7 @@ a{color:inherit}a:hover{color:inherit}
 class Component extends DCLogic {
   renderVals() { return {}; }
 }
+
 window.__DCComponent = Component;
 </script>
 </body>

@@ -7,133 +7,111 @@
 <meta name="description" content="Gerard Irurre — Brand &amp; Creative Designer, Barcelona. Brand identity, ads &amp; creatives, and content.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&amp;family=Space+Mono:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,700&amp;display=swap">
 <style>
-/* Hallmark · polish · built: the project · redesign: polish · genre: editorial */
-/* critique: surf-zine portfolio kept as is; tokens, states, motion and copy brought to the floor */
-/* note: mono caps labels are the zine voice used site-wide; the hero is the name, with the role in the masthead line */
-/* Hallmark · waive 81 · the gradient span sits over the KALIHU cap photo in the ads poster · a scrim so the white Ads & Creatives title reads on the photo */
-/* Hallmark · waive 83 · six photographs on a surf portfolio home · Gerard shows photographed brand work, the pictures are the portfolio itself */
-:root{--paper:#EEEBE4;--ink:#0E0E0E;--white:#FFFFFF;--signal:#C8321E;--night:#2A2A2A;--stone:#8E8E8E;--sheet:#FBFAF6;
---ink-75:rgba(14,14,14,.75);--ink-55:rgba(14,14,14,.55);--ink-18:rgba(14,14,14,.18);--ink-26:rgba(14,14,14,.26);--ink-82:rgba(14,14,14,.82);--ink-0:rgba(14,14,14,0);
---f-display:'Archivo',system-ui,sans-serif;--f-mono:'Space Mono',ui-monospace,monospace;--f-hand:'EB Garamond', Georgia, serif;--f-garamond:'EB Garamond',Georgia,serif}
+/* Proposal: Home in the magazine layout of the Brand proposals. */
+:root{--ink:#0E0E0E;--paper:#EEEBE4;--sheet:#FBFAF6;--night:#2A2A2A;--muted:#6A645A;--white:#FFFEFA;--f-a:'Archivo', system-ui, sans-serif;--f-s:'EB Garamond', Georgia, serif;--f-m:'Space Mono', monospace}
 html,body{overflow-x:clip}
 body{margin:0;background:var(--paper)}
-a{color:inherit}a:hover{color:inherit}
-.grain{position:absolute;inset:0;pointer-events:none;background-image:url(assets/e985e5adb271.png);background-repeat:repeat;opacity:.55;mix-blend-mode:multiply}
-.t1{background:url(assets/0f13f55e5321.png) center/100% 100% no-repeat}
-.t2{background:url(assets/c73f49ea2a15.png) center/100% 100% no-repeat}
-.tape1{background:url(assets/5d264df71453.png) center/100% 100% no-repeat}
-.tape2{background:url(assets/e5c109c687ad.png) center/100% 100% no-repeat}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.mono{font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
 .nav a{text-decoration:none;padding:12px 0}
-.nav a:hover,.nav a:focus{text-decoration:underline;text-underline-offset:4px}
-.lined{background-image:repeating-linear-gradient(to bottom,transparent 0 46px,var(--ink-75) 46px 47px)}
-.posters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,36px)}
-.poster{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;container-type:inline-size;text-decoration:none;box-shadow:0 10px 28px var(--ink-18);transition:transform .35s ease,box-shadow .35s ease}
-.poster:hover,.poster:focus{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 18px 40px var(--ink-26)}
-.plined{background-color:var(--sheet);background-image:repeating-linear-gradient(to bottom,transparent 0 7.4cqw,var(--ink-55) 7.4cqw calc(7.4cqw + 1px))}
-@media (max-width:1000px){.posters{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.posters{grid-template-columns:minmax(0,1fr)}}
-.grain{inset:0 -2000px}
-a:focus-visible,.poster:focus-visible{outline:3px solid var(--signal);outline-offset:4px;transition:none}
-.nav a:active{opacity:.6}
-.poster:active{transform:translateY(-2px);box-shadow:0 8px 20px var(--ink-26)}
-@media (prefers-reduced-motion:reduce){.poster{transition:none}.poster:hover,.poster:focus{transform:none}}
+.nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.ph{display:block;width:100%;height:100%;object-fit:cover}
+.big{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.06em;line-height:.8;margin:0}
+.serif{font-family:var(--f-s)}
+.wrap{max-width:1440px;margin:0 auto;padding-left:clamp(16px,4vw,56px);padding-right:clamp(16px,4vw,56px);box-sizing:border-box}
+.idx{display:grid;grid-template-columns:clamp(40px,5vw,80px) minmax(0,1fr) clamp(140px,16vw,240px);gap:clamp(16px,2vw,32px);align-items:center;padding:clamp(18px,2vw,28px) 0;border-bottom:1px solid var(--ink);text-decoration:none;color:inherit}
+.idx .t{font-family:var(--f-a);font-weight:900;text-transform:uppercase;letter-spacing:-.05em;line-height:.85;font-size:clamp(52px,7.4vw,112px)}
+.idx .s{display:block;margin-top:12px;font-family:var(--f-s);font-style:italic;font-size:clamp(20px,1.7vw,26px);line-height:1.2;color:var(--muted);text-transform:none;letter-spacing:0;font-weight:400}
+.idx .th{aspect-ratio:4/3;overflow:hidden;background:var(--night)}
+.idx .th img{transition:transform .5s}
+.idx:hover .t,.idx:focus .t{text-decoration:underline;text-decoration-thickness:6px;text-underline-offset:10px}
+.idx:hover .th img{transform:scale(1.05)}
+.row{display:grid;grid-template-columns:minmax(110px,180px) minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--ink)}
+.row dt{font-family:var(--f-m);font-size:11px;text-transform:uppercase;letter-spacing:.04em;padding-top:4px}
+.row dd{margin:0;font-family:var(--f-s);font-size:21px;line-height:1.35}
+@media (max-width:900px){.idx{grid-template-columns:40px minmax(0,1fr)}.idx .th{display:none}.stack{grid-template-columns:1fr!important}}
+@media (prefers-reduced-motion:reduce){.idx .th img{transition:none}}
 </style>
 <style>html:not(.dc-ready) #dc-root{visibility:hidden}</style>
 </head>
 <body>
 <template id="dc-template">
-<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-display); overflow: hidden;">
+<div style="position: relative; background: var(--paper); color: var(--ink); font-family: var(--f-a); overflow: hidden;">
 
-<header style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;">
-<span>Gerard Irurre, Brand &amp; Creative Designer</span>
+<header style="position: absolute; left: 0; right: 0; top: 0; z-index: 3; display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: space-between; align-items: center; padding: 8px clamp(16px, 3vw, 40px); font-family: var(--f-m); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--white);">
+<span style="padding: 12px 0;">Brand &amp; Creative Designer, Barcelona</span>
 <nav class="nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px;">
 <a href="brand.html">Brand</a><a href="ads-and-creatives.html">Ads &amp; Creatives</a><a href="content.html">Content</a><a href="#about">About</a><a href="#contact">Contact</a>
 </nav>
 </header>
 
-<section aria-label="Gerard Irurre" style="position: relative; height: clamp(540px, 58vw, 840px); overflow: hidden; background: var(--night);">
-<img src="assets/e46c45916a6e.jpg" alt="A surfer carving through white water, black and white photocopy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%;">
-<div class="t1" style="position: absolute; left: -2%; right: -2%; top: 5%; height: clamp(120px, 15.5vw, 230px); display: flex; align-items: center; overflow: hidden;">
-<h1 style="margin: 0 0 0 max(1%, calc((100% - 1520px) / 2)); font-weight: 900; font-size: clamp(96px, 15vw, 230px); line-height: 0.78; letter-spacing: -0.045em; text-transform: uppercase; white-space: nowrap;">&nbsp;GERARD</h1>
-</div>
-
-<div class="t2" style="position: absolute; left: -2%; right: -2%; bottom: 4%; height: clamp(130px, 16.5vw, 245px); display: flex; align-items: center; justify-content: flex-end; gap: 4vw; overflow: hidden;"><span aria-hidden="true" style="margin-right: max(1%, calc((100% - 1520px) / 2)); font-weight: 900; font-size: clamp(96px, 15vw, 230px); line-height: 0.78; letter-spacing: -0.045em; text-transform: uppercase; white-space: nowrap">IRURRE&nbsp;&nbsp;</span></div>
+<!-- COVER -->
+<section aria-label="Gerard Irurre" style="position: relative; height: clamp(620px, 60vw, 880px); overflow: hidden; background: #111; color: var(--white);">
+<img class="ph" src="assets/78b1a1ebc130.jpg" alt="A surfer on a wave below a headland, black and white film" style="position: absolute; inset: 0; object-position: 50% 60%;">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.3), rgba(0,0,0,0) 25%, rgba(0,0,0,0) 55%, rgba(0,0,0,.45));"></div>
+<h1 class="big" style="position: absolute; left: clamp(14px, 2vw, 28px); right: clamp(14px, 2vw, 28px); bottom: clamp(18px, 2vw, 30px); font-size: clamp(60px, 11.6vw, 168px); letter-spacing: -0.065em; white-space: nowrap;">Gerard Irurre</h1>
 </section>
 
-<section aria-labelledby="inside-h" style="position: relative; max-width: 1440px; margin: 0 auto; padding: clamp(72px, 9vw, 128px) clamp(16px, 4vw, 56px) clamp(80px, 9vw, 128px);">
-<div class="grain" aria-hidden="true"></div>
-<div style="position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 24px; margin-bottom: clamp(28px, 3vw, 44px);">
-<h2 id="inside-h" style="margin: 0; font-weight: 900; font-size: clamp(48px, 6vw, 92px); line-height: 0.82; letter-spacing: -0.04em; text-transform: uppercase;">Inside&nbsp;</h2>
-</div>
+<!-- INTRO -->
+<section class="wrap" style="padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(48px, 6vw, 88px);">
+<p class="serif" style="margin: 0; max-width: 1100px; font-size: clamp(30px, 3.3vw, 50px); line-height: 1.12;">Six years as the designer behind KALIHU: the identity, the product, the photos, the posts and the community around it. <i>Now I do the same for other brands.</i></p>
+</section>
 
-<div class="posters" style="position: relative;">
-
-<a class="poster" href="brand.html" aria-label="01 Brand &amp; Identity, 7 pieces" style="background: var(--stone); color: var(--white);">
-<img src="assets/78b1a1ebc130.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 46% 50%;">
-
-<span style="position: absolute; left: 6cqw; top: 11cqw; display: block; font-weight: 900; font-size: 14.5cqw; line-height: 0.82; letter-spacing: -0.045em; text-transform: uppercase;">Brand &amp;<br>Identity</span>
-<span style="position: absolute; left: 6cqw; top: 40cqw; width: 58cqw; display: block; font-weight: 600; font-size: 2.8cqw; text-transform: uppercase; border-bottom: 0.3cqw solid var(--white); color: var(--white);">
-<span style="display: flex; justify-content: space-between; padding: 1.1cqw 0; border-top: 0.3cqw solid var(--white);"><span>A. Branding</span><span>02</span></span>
-<span style="display: flex; justify-content: space-between; padding: 1.1cqw 0; border-top: 0.15cqw solid var(--white);"><span>B. Visual identity</span><span>02</span></span>
-<span style="display: flex; justify-content: space-between; padding: 1.1cqw 0; border-top: 0.15cqw solid var(--white);"><span>C. Product design</span><span>02</span></span>
-<span style="display: flex; justify-content: space-between; padding: 1.1cqw 0; border-top: 0.15cqw solid var(--white);"><span>D. Web design</span><span>01</span></span>
-</span>
-
+<!-- CONTENTS -->
+<section aria-label="Contents" class="wrap" style="padding-bottom: clamp(64px, 8vw, 120px);">
+<div style="border-top: 3px solid var(--ink);">
+<a class="idx" href="brand.html">
+<span class="big" style="font-size: clamp(28px, 3vw, 44px);">01</span>
+<span class="t">Brand &amp; Identity<span class="s">KALIHU, Abril Fox Studio, Dusty Fin, Nordest</span></span>
+<span class="th"><img class="ph" src="assets/5eb4765a4c86.jpg" alt="A girl on the beach in the KALIHU classic logo tee, holding a sea snake" style="object-position: 50% 36%;"></span>
 </a>
-
-<a class="poster" href="ads-and-creatives.html" aria-label="02 Ads &amp; Creatives, 2 campaigns" style="background: var(--ink); color: var(--white);">
-<img src="assets/97cab5d9365e.png" alt="" aria-hidden="true" style="position: absolute; left: 0; top: 14cqw; width: 100%; height: auto; display: block;">
-<span aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to bottom, var(--ink-55) 0%, var(--ink-0) 22%, var(--ink-0) 45%, var(--ink-82) 100%);"></span>
-<span style="position: absolute; left: 4cqw; right: 4cqw; top: 4cqw; display: flex; align-items: center; gap: 2.4cqw;">
-<span aria-hidden="true" style="flex: 0 0 auto; width: 7cqw; height: 7cqw; border-radius: 50%; background: var(--paper); color: var(--ink); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 3.6cqw;">K</span>
-<span style="display: flex; flex-direction: column; gap: 0.4cqw;"><span style="font-weight: 900; font-size: 3cqw; line-height: 1;">kalihu</span><span style="font-family: var(--f-mono); font-size: 2.8cqw; text-transform: uppercase; opacity: .85;">Sponsored</span></span>
-<span aria-hidden="true" style="margin-left: auto; font-weight: 900; font-size: 4cqw; line-height: 1;">···</span>
-</span>
-<span style="position: absolute; left: 6cqw; right: 6cqw; bottom: 22cqw; display: block; font-weight: 900; font-size: 15cqw; line-height: 0.8; letter-spacing: -0.05em; text-transform: uppercase;">Ads &amp;<br>Creatives</span>
-<span style="position: absolute; left: 6cqw; right: 6cqw; bottom: 15cqw; display: block; font-family: var(--f-mono); font-size: 2.8cqw; line-height: 1.5; text-transform: uppercase;">KALIHU, Nordest</span>
-<span style="position: absolute; left: 0; right: 0; bottom: 0; height: 11cqw; box-sizing: border-box; padding: 0 6cqw; display: flex; align-items: center; justify-content: space-between; background: var(--paper); color: var(--ink); font-weight: 900; font-size: 3.4cqw;"><span>See the campaigns</span></span>
+<a class="idx" href="ads-and-creatives.html">
+<span class="big" style="font-size: clamp(28px, 3vw, 44px);">02</span>
+<span class="t">Ads &amp; Creatives<span class="s">KALIHU, Nordest</span></span>
+<span class="th"><img class="ph" src="assets/97cab5d9365e.png" alt="A KALIHU ad" style="object-position: 50% 30%;"></span>
 </a>
-
-<a class="poster" href="content.html" aria-label="03 Content: brands and photography" style="background: var(--paper); color: var(--ink);">
-<span class="grain" aria-hidden="true"></span>
-<span style="position: absolute; left: 0; top: 0; bottom: 0; width: 34cqw; box-sizing: border-box; padding: 5cqw 3.4cqw; border-right: 0.3cqw solid var(--ink); display: flex; flex-direction: column; font-size: 14px"><span style="display: flex; justify-content: space-between; padding-bottom: 1.2cqw; border-bottom: 0.3cqw solid var(--ink); font-family: var(--f-mono); font-size: 2.8cqw; text-transform: uppercase"><span><br></span></span><span style="display: block; margin-top: 4cqw; font-family: var(--f-garamond); font-style: italic; font-weight: 500; font-size: 8.6cqw; line-height: 0.8; white-space: nowrap">Content</span><span style="display: block; margin-top: 5cqw; padding-top: 1.2cqw; border-top: 0.3cqw solid var(--ink); font-family: var(--f-mono); font-size: 2.8cqw; text-transform: uppercase">Brands</span><span style="display: block; margin-top: 1.4cqw; font-weight: 900; font-size: 2.6cqw; line-height: 1.35; letter-spacing: -0.02em; text-transform: uppercase; white-space: nowrap">KALIHU<br>Abril Fox Studio</span><span style="display: block; margin-top: 4cqw; padding-top: 1.2cqw; border-top: 0.3cqw solid var(--ink); font-family: var(--f-mono); font-size: 2.8cqw; text-transform: uppercase">Photography</span><span style="display: block; margin-top: 1.4cqw; font-weight: 600; font-size: 2.8cqw; line-height: 1.45">14,5995° N<br>27,5000° S</span><span style="display: block; margin-top: 4cqw; padding-top: 1.2cqw; border-top: 0.3cqw solid var(--ink); font-family: var(--f-mono); font-size: 2.8cqw; text-transform: uppercase">Video</span><span style="display: block; margin-top: 1.4cqw; font-weight: 600; font-size: 2.8cqw; line-height: 1.45">14,5995° N<br>27,5000° S</span><span style="margin-top: auto; font-family: var(--f-display); font-weight: 900; font-size: 9cqw; line-height: 0.8"><br></span></span>
-<span style="position: absolute; left: 34cqw; right: 0; top: 0; bottom: 0; box-sizing: border-box; padding: 3cqw; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(0, 1fr)); gap: 1.6cqw;"><img src="assets/d31814ec7d12.jpg" alt="" aria-hidden="true" style="display: block; width: 100%; height: 100%; object-fit: cover;"><img src="assets/7811e77969ac.jpg" alt="" aria-hidden="true" style="display: block; width: 100%; height: 100%; object-fit: cover;"><img src="assets/a937371a0583.jpg" alt="" aria-hidden="true" style="display: block; width: 100%; height: 100%; object-fit: cover;"><img src="assets/22868c3ea889.jpg" alt="" aria-hidden="true" style="display: block; width: 100%; height: 100%; object-fit: cover;"><img src="assets/79051281c742.jpg" alt="" aria-hidden="true" style="display: block; width: 100%; height: 100%; object-fit: cover;"><img src="assets/deae0334f4cb.jpg" alt="" aria-hidden="true" style="display: block; width: 100%; height: 100%; object-fit: cover;"><img src="assets/e93941f57d88.jpg" alt="" aria-hidden="true" style="display: block; width: 100%; height: 100%; object-fit: cover;"><img src="assets/ed1c24acf335.jpg" alt="" aria-hidden="true" style="display: block; width: 100%; height: 100%; object-fit: cover;"></span>
+<a class="idx" href="content.html">
+<span class="big" style="font-size: clamp(28px, 3vw, 44px);">03</span>
+<span class="t">Content<span class="s">KALIHU, Abril Fox Studio, Philippines, Stradbroke</span></span>
+<span class="th"><img class="ph" src="assets/a937371a0583.jpg" alt="A palm tree in silhouette over the sea at dusk, colour film" style="object-position: 50% 40%;"></span>
 </a>
 </div>
 </section>
 
-<section aria-label="Note" style="position: relative; height: clamp(560px, 58vw, 860px); overflow: hidden;">
-<img src="assets/08960b2534cc.jpg" alt="An empty beach with a light leak, shot on colour film" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
-<div class="lined" style="position: absolute; left: clamp(16px, 8vw, 120px); right: clamp(16px, 8vw, 120px); top: 8%; max-width: 760px; padding-top: 2px;">
-<p style="margin: 0; font-family: var(--f-garamond); font-style: italic; font-weight: 400; font-size: clamp(26px, 2.5vw, 35px); line-height: 47px; color: var(--ink);">Six years as the designer behind KALIHU: the identity, the product, the photos, the posts and the community around it. Now I do the same for other brands.</p>
-<p style="margin: 0; font-family: var(--f-garamond); font-style: italic; font-weight: 400; font-size: clamp(26px, 2.5vw, 35px); line-height: 47px; color: var(--ink); text-align: right;">Gerard</p>
-</div>
+<!-- PHOTO BREAK -->
+<section aria-hidden="true" style="height: clamp(380px, 40vw, 600px); overflow: hidden; background: var(--night);">
+<img class="ph" src="assets/08960b2534cc.jpg" alt="" style="object-position: 50% 55%;">
 </section>
 
-<section id="about" aria-labelledby="about-h" style="position: relative; max-width: 1440px; margin: 0 auto; padding: clamp(80px, 9vw, 128px) clamp(16px, 4vw, 56px) 0; display: flex; flex-wrap: wrap; gap: 32px clamp(32px, 5vw, 80px); align-items: flex-start;">
-<div class="grain" aria-hidden="true"></div>
-<h2 id="about-h" style="position: relative; flex: 1 1 300px; margin: 0; font-weight: 900; font-size: clamp(48px, 6vw, 88px); line-height: 0.82; letter-spacing: -0.04em; text-transform: uppercase;">About</h2>
-<div style="position: relative; flex: 2 1 520px; min-width: 0;">
-<p style="margin: 0; font-weight: 600; font-size: clamp(18px, 1.6vw, 23px); line-height: 1.5;">Brand &amp; creative designer based in Barcelona. I take a brand from the idea to everything people see: identity, product, campaigns and content. Hands-on: sketch, print, shoot, edit.</p>
-<dl style="margin: 36px 0 0; border-top: 2px solid var(--ink); font-weight: 600; font-size: clamp(14px, 1.3vw, 18px); text-transform: uppercase;">
-<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--ink);"><dt>Education</dt><dd style="margin: 0; text-align: right;">Graduate in Design, Elisava (Universitat Pompeu Fabra), 2023<br>Final project: The show of KALIHU</dd></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--ink);"><dt>Experience</dt><dd style="margin: 0; text-align: right;">Brand &amp; creative designer, since 2023<br>KALIHU designer, since 2020</dd></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 2px solid var(--ink);"><dt>Tools</dt><dd style="margin: 0; text-align: right;">Adobe Creative Suite, Figma, CapCut, AI (Midjourney, Runway)</dd></div>
+<!-- ABOUT -->
+<section id="about" aria-label="About" class="wrap" style="padding-top: clamp(64px, 8vw, 120px); padding-bottom: clamp(64px, 8vw, 120px);">
+<div class="stack" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 80px); align-items: start;">
+<div>
+<h2 class="big" style="font-size: clamp(80px, 10vw, 150px);">About</h2>
+<p class="serif" style="margin: 28px 0 0; font-size: clamp(24px, 2.2vw, 32px); line-height: 1.25;">Brand &amp; creative designer based in Barcelona. I take a brand from the idea to everything people see: identity, product, campaigns and content. <i>Hands-on: sketch, print, shoot, edit.</i></p>
+</div>
+<dl style="margin: 0; border-top: 3px solid var(--ink);">
+<div class="row"><dt>Education</dt><dd>Graduate in Design, Elisava (Universitat Pompeu Fabra), 2023. Final project: The show of KALIHU</dd></div>
+<div class="row"><dt>Experience</dt><dd>Brand &amp; creative designer, since 2023<br>KALIHU designer, since 2020</dd></div>
+<div class="row"><dt>Tools</dt><dd>Adobe Creative Suite, Figma, CapCut, AI (Midjourney, Runway)</dd></div>
 </dl>
 </div>
 </section>
 
-<footer id="contact" style="position: relative; max-width: 1440px; margin: 0 auto; padding: clamp(96px, 10vw, 144px) clamp(16px, 4vw, 56px) 40px; display: flex; flex-wrap: wrap; gap: 32px clamp(32px, 5vw, 80px); align-items: flex-start;">
-<div class="grain" aria-hidden="true"></div>
-<h2 style="position: relative; flex: 1 1 300px; margin: 0; font-weight: 900; font-size: clamp(48px, 6vw, 88px); line-height: 0.82; letter-spacing: -0.04em; text-transform: uppercase;">Let’s<br>talk</h2>
-<dl style="position: relative; flex: 2 1 520px; min-width: 0; margin: 0; border-top: 2px solid var(--ink); font-weight: 600; font-size: clamp(14px, 1.3vw, 18px); text-transform: uppercase;">
-<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--ink);"><dt>Role</dt><dd style="margin: 0;">Brand &amp; Creative Designer</dd></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--ink);"><dt>Email</dt><dd style="margin: 0;"><a href="mailto:girurre5@gmail.com" style="text-decoration: none;">girurre5@gmail.com</a></dd></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--ink);"><dt>Instagram</dt><dd style="margin: 0;"><a href="https://www.instagram.com/gerard.irurre/" style="text-decoration: none;">@gerard.irurre</a></dd></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--ink);"><dt>Based</dt><dd style="margin: 0;">Barcelona, ES</dd></div>
-<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 2px solid var(--ink);"><dt>Status</dt><dd style="margin: 0;">Available: remote or Barcelona</dd></div>
-</dl>
-</footer>
+<!-- CONTACT -->
+<section id="contact" aria-label="Contact" style="background: var(--night); color: var(--white);">
+<div class="wrap" style="padding-top: clamp(56px, 7vw, 104px); padding-bottom: clamp(40px, 5vw, 64px);">
+<h2 class="big" style="font-size: clamp(90px, 13vw, 200px);">Let's talk</h2>
+<a href="mailto:girurre5@gmail.com" style="display: inline-block; margin-top: clamp(24px, 3vw, 40px); font-family: var(--f-s); font-style: italic; font-size: clamp(34px, 4.2vw, 64px); line-height: 1; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px;">girurre5@gmail.com</a>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin-top: clamp(40px, 5vw, 72px); border-top: 1px solid var(--white);">
+<div style="padding: 14px 14px 0 0;"><p class="mono" style="margin: 0; color: #bdb8ae;">Instagram</p><a href="https://www.instagram.com/gerard.irurre/" style="display: block; margin-top: 6px; font-weight: 800; text-transform: uppercase; text-decoration: none;">@gerard.irurre</a></div>
+<div style="padding: 14px 14px 0 0;"><p class="mono" style="margin: 0; color: #bdb8ae;">Based</p><p style="margin: 6px 0 0; font-weight: 800; text-transform: uppercase;">Barcelona, ES</p></div>
+<div style="padding: 14px 14px 0 0;"><p class="mono" style="margin: 0; color: #bdb8ae;">Status</p><p style="margin: 6px 0 0; font-weight: 800; text-transform: uppercase;">Available: remote or Barcelona</p></div>
+</div>
+</div>
+</section>
+
 </div>
 </template>
 <div id="dc-root"></div>
@@ -142,6 +120,7 @@ a:focus-visible,.poster:focus-visible{outline:3px solid var(--signal);outline-of
 class Component extends DCLogic {
   renderVals() { return {}; }
 }
+
 window.__DCComponent = Component;
 </script>
 </body>
