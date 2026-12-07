@@ -33,6 +33,19 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 @media (max-width:900px){.idx{grid-template-columns:minmax(0,1fr)}.idx .th{display:none}.stack{grid-template-columns:1fr!important}}
 @media (prefers-reduced-motion:reduce){.idx .th img{transition:none}}
 </style>
+<style>/* mobile-fit */
+@media (max-width:900px){.stack.trio{grid-template-columns:1.2fr 1fr 1fr!important;height:62vw!important}}
+@media (max-width:600px){
+header{flex-direction:column!important;align-items:flex-start!important;gap:0!important;font-size:10px!important;letter-spacing:.02em!important;padding:4px 14px!important}
+header>*{padding-top:6px!important;padding-bottom:4px!important}
+header nav{flex-wrap:nowrap!important;gap:0 13px!important;white-space:nowrap}
+header nav a{padding-top:6px!important;padding-bottom:6px!important}
+h1.big,h2.big,p.big,.big{white-space:normal!important;overflow-wrap:normal}
+h1.big{font-size:min(13vw,60px)!important}
+.camp .name{font-size:15vw!important}
+.stack>*{min-width:0}
+}
+</style>
 <style>html:not(.dc-ready) #dc-root{visibility:hidden}</style>
 </head>
 <body>

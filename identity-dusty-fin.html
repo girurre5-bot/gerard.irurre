@@ -32,6 +32,19 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .nx:hover span:last-child,.nx:focus span:last-child{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 @media (max-width:900px){.lg,.stack{grid-template-columns:1fr!important}.lg figure{grid-column:auto!important;aspect-ratio:4/3!important}.sw{flex-direction:column;height:auto}.sw div{flex:none!important;height:120px}}
 </style>
+<style>/* mobile-fit */
+@media (max-width:900px){.stack.trio{grid-template-columns:1.2fr 1fr 1fr!important;height:62vw!important}}
+@media (max-width:600px){
+header{flex-direction:column!important;align-items:flex-start!important;gap:0!important;font-size:10px!important;letter-spacing:.02em!important;padding:4px 14px!important}
+header>*{padding-top:6px!important;padding-bottom:4px!important}
+header nav{flex-wrap:nowrap!important;gap:0 13px!important;white-space:nowrap}
+header nav a{padding-top:6px!important;padding-bottom:6px!important}
+h1.big,h2.big,p.big,.big{white-space:normal!important;overflow-wrap:normal}
+h1.big{font-size:min(13vw,60px)!important}
+.camp .name{font-size:15vw!important}
+.stack>*{min-width:0}
+}
+</style>
 <style>html:not(.dc-ready) #dc-root{visibility:hidden}</style>
 </head>
 <body>
@@ -85,14 +98,14 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 <div class="ch"><h2>Typography</h2><span class="mono">Retro serif, condensed sans</span></div>
 <div class="stack" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 44px);">
 <div style="background: var(--d-sand); padding: clamp(20px, 2.4vw, 36px); display: flex; flex-direction: column; justify-content: space-between; min-height: 440px;">
-<p class="mono" style="margin: 0; display: flex; justify-content: space-between;"><span>Display</span><span>Cooper / Windsor, retro serif</span></p>
+<p class="mono" style="margin: 0; display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between;"><span>Display</span><span>Cooper / Windsor, retro serif</span></p>
 <img src="assets/a3510581fb6d.png" alt="Dusty Fin wordmark in the retro serif" style="display: block; width: 100%; height: auto; margin: 24px 0; mix-blend-mode: multiply;">
 <p style="margin: 0; font-family: var(--f-s); font-style: italic; font-size: 22px;">Wordmark, headlines, posters.</p>
 </div>
 <div style="background: var(--d-black); color: var(--white); padding: clamp(20px, 2.4vw, 36px); display: flex; flex-direction: column; justify-content: space-between; min-height: 440px;">
-<p class="mono" style="margin: 0; display: flex; justify-content: space-between;"><span>Text</span><span>Condensed sans, regular &amp; bold</span></p>
+<p class="mono" style="margin: 0; display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between;"><span>Text</span><span>Condensed sans, regular &amp; bold</span></p>
 <p style="margin: 24px 0; font-family: var(--f-n); font-weight: 700; font-size: clamp(130px, 15vw, 230px); line-height: .8; letter-spacing: -0.02em;">Aa</p>
-<p style="margin: 0; font-family: var(--f-n); font-size: 21px; line-height: 1.35;">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 &amp;?!</p>
+<p style="margin: 0; font-family: var(--f-n); font-size: 21px; line-height: 1.35; overflow-wrap: anywhere;">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 &amp;?!</p>
 </div>
 </div>
 </section>
